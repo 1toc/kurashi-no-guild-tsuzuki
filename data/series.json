@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "title": "それでも僕は、明日の予定を考える",
+  "subtitle": "― 暮らしのギルド「つづき」の帳簿より ―",
+  "former_title": "人生のつづき",
+  "credits": {
+    "original": "1TOC",
+    "supervision": "1TOC",
+    "writing_assistance": "ChatGPT",
+    "writing_assistance_status": "proposed"
+  },
+  "source_status": "author_review_pending",
+  "episodes": [
+    {
+      "id": "ep01",
+      "number": 1,
+      "title": "もう一度、海へ。",
+      "client": "バルド",
+      "theme": "能力と目的",
+      "item": "白い貝殻",
+      "next_plans": [
+        "孫に釣りの仕掛けを教えること"
+      ],
+      "request": "魔導車の運転再開",
+      "file": "episodes/ep01.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep02",
+      "number": 2,
+      "title": "誰のためのパン。",
+      "client": "エレナ",
+      "theme": "役割と自己価値",
+      "item": "小さな絵",
+      "next_plans": [
+        "運河のほとりで、花の絵を描くこと"
+      ],
+      "request": null,
+      "file": "episodes/ep02.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep03",
+      "number": 3,
+      "title": "捨てられないもの。",
+      "client": "オルド",
+      "theme": "死別と過去",
+      "item": "置き時計",
+      "next_plans": [
+        "孫たちと時計を作ること"
+      ],
+      "request": "妻の遺品の整理",
+      "file": "episodes/ep03.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep04",
+      "number": 4,
+      "title": "それでも、剣を取りたい。",
+      "client": "カイル",
+      "theme": "自己決定と挑戦",
+      "item": "未完成の地図",
+      "next_plans": [
+        "仲間とともに、もう一度森へ行くこと"
+      ],
+      "request": "冒険者になること",
+      "file": "episodes/ep04.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep05",
+      "number": 5,
+      "title": "忘れてしまっても。",
+      "client": "ルーシア",
+      "theme": "記憶と存在",
+      "item": "青い敷物",
+      "next_plans": [
+        "木曜日、みんなとお茶を飲むこと"
+      ],
+      "request": "忘れないようにすること",
+      "file": "episodes/ep05.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep06",
+      "number": 6,
+      "title": "何もなくなった場所から。",
+      "client": "レオン",
+      "theme": "環境と生活再建",
+      "item": "扉のない小さな家",
+      "next_plans": [
+        "家族三人で、これから住みたい家について話し合うこと"
+      ],
+      "request": null,
+      "file": "episodes/ep06.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep07",
+      "number": 7,
+      "title": "最後の予定。",
+      "client": "ヴィクトル",
+      "theme": "死と生きる時間",
+      "item": "革の栞",
+      "next_plans": [],
+      "request": "残された時間の過ごし方",
+      "file": "episodes/ep07.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep08",
+      "number": 8,
+      "title": "救えなかった人たち。",
+      "client": "イリア",
+      "theme": "支援者の限界",
+      "item": "銀色の紋章",
+      "next_plans": [
+        "広場で音楽を聞くこと"
+      ],
+      "request": "以前のように、人を助けたいと思えるようになること",
+      "file": "episodes/ep08.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep09",
+      "number": 9,
+      "title": "ひとりで生きるということ。",
+      "client": "グレイ",
+      "theme": "自立と相互依存",
+      "item": "古い絵葉書",
+      "next_plans": [
+        "カップを一つ買うこと"
+      ],
+      "request": "死後の手続きと身辺整理",
+      "file": "episodes/ep09.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep10",
+      "number": 10,
+      "title": "私の人生は、誰のもの。",
+      "client": "フィーネ・ロザ",
+      "theme": "家族介護と自己決定",
+      "item": "小さな魔導灯",
+      "next_plans": [
+        "王都で、魔導技術を学ぶこと",
+        "友人たちと、花の種を植えること"
+      ],
+      "request": null,
+      "file": "episodes/ep10.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep11",
+      "number": 11,
+      "title": "彼女がいた世界。",
+      "client": "ミオ",
+      "theme": "喪失と生活再建",
+      "item": "古い鍵",
+      "next_plans": [
+        "新しい本屋へ行くこと"
+      ],
+      "request": "元の世界へ帰ること",
+      "file": "episodes/ep11.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    },
+    {
+      "id": "ep12",
+      "number": 12,
+      "title": "人生のつづき。",
+      "client": "セオ",
+      "theme": "自分自身の人生",
+      "item": "小さな木の船",
+      "next_plans": [
+        "船を直すこと",
+        "バルドさんと釣りに行くこと",
+        "父と夕食を食べること"
+      ],
+      "request": null,
+      "file": "episodes/ep12.md",
+      "source_status": "author_review_pending",
+      "reveal_after_reading": true
+    }
+  ]
+}

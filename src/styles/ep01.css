@@ -1,0 +1,122 @@
+.ep01-plate .novel-character-slot { visibility:hidden }
+.ep01-plate .novel-visual-layer { overflow:hidden }
+.ep01-plate .novel-visual-layer::before {
+  content:""; position:absolute; inset:-24px; background:var(--scene) center/cover;
+  filter:blur(16px) brightness(.48);
+}
+.ep01-plate .novel-bg-media { position:relative; object-fit:contain }
+.ep01-plate .novel-visual-layer::after { background:none }
+.novel-stage:not(.is-sound-novel) > .ep01-plate {
+  position:relative; inset:auto; flex:1 1 auto; min-height:0;
+}
+@media(max-width:768px) {
+  .novel-stage:not(.is-sound-novel) > .ep01-plate { flex:none; height:auto; aspect-ratio:16/9 }
+}
+.visit-speaker { float:right; height:clamp(120px,14vw,175px); aspect-ratio: .75; margin:0 0 .6rem .6rem; overflow:hidden }
+.visit .ledger-cards { clear:both }
+.visit-guide,.selection-note {
+  color:#50341e; background:#f6e6c7; border-left:3px solid #926631; padding:.55rem .75rem;
+  font-size:.92rem; line-height:1.65; margin:.55rem 0; overflow-wrap:anywhere
+}
+.visit .inv-hotspot[aria-pressed=true],.visit .inv-object-list .btn[aria-pressed=true] {
+  background:#7a421e; color:#fff4dc; outline:3px solid #ffda86; outline-offset:1px
+}
+.consultation .novel-character-slot { bottom:0 !important }
+.inv-frame > * { min-width:0 }
+@media(min-width:930px) {
+  .inv-frame.consultation,.inv-frame.visit { grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); align-items:start }
+  .consultation > .novel-top-bar,.visit > .novel-top-bar { grid-column:1/-1 }
+  .consultation > .novel-stage { position:sticky; top:1rem; aspect-ratio:auto; height:clamp(335px,39vw,475px); max-height:none!important }
+  .visit .inv-panel-grid { display:contents }
+  .visit .inv-stage { grid-column:1; grid-row:2 }
+  .visit .inv-panel-grid > :first-child { grid-column:1; grid-row:3; align-self:start }
+  .visit .inv-panel-grid > :last-child { grid-column:2; grid-row:2/4 }
+  .visit { grid-template-rows:auto auto 1fr }
+}
+
+.title-menu .title-menu-btn:last-child:nth-child(even) { grid-column:1/-1 }
+
+.ep01-narration { font:inherit; line-height:1.75; margin:0 0 .55rem; }
+.ep01-stage .novel-speaker-row[hidden] { display:none }
+.consultation .actor[data-person="receptionist"] { top:16%; scale:1.08; }
+@media(max-width:768px) {
+  .ep01-stage .actor[data-person="receptionist"] { top:16%; scale:1.08; }
+  .ep01-stage .novel-character-slot { bottom:-2px }
+  .ep01-stage .novel-portrait-frame.is-speaking { transform:none }
+  .ep01-stage .novel-media-frame { overflow:hidden }
+}
+.ep01-stage .actor[data-person="noah"] { filter:brightness(.98) saturate(.91) }
+.ep01-stage .actor[data-person="fishing_friend"] { filter:contrast(.96) }
+.ep01-stage .ep01-plate .scene-arrival[src$="/craft.webp"] { filter:saturate(.9) contrast(.96) }
+.consultation .novel-portrait-frame.is-speaking { transform:none; }
+@media(max-width:768px) {
+  .ep01-stage:not(.is-sound-novel) > .novel-media-frame {
+    height:clamp(210px,46dvh,98vw); flex:none; aspect-ratio:auto
+  }
+  .ep01-stage:not(.is-sound-novel) > .ep01-plate { height:clamp(200px,40dvh,78vw) }
+  .ep01-stage:not(.is-sound-novel) .ep01-plate .novel-bg-media { object-fit:cover }
+  .ep01-stage .novel-character-slot { height:min(94%,69vw); padding:0; gap:0 }
+  .ep01-stage:not(.is-sound-novel) .novel-media-frame:not(.ep01-plate):has(.novel-portrait-frame:nth-child(3)) {
+    height:clamp(200px,36dvh,62vw)
+  }
+  .ep01-stage .novel-character-slot:has(:nth-child(3).novel-portrait-frame) { height:min(95%,46vw) }
+  .ep01-stage:not(.is-sound-novel) .novel-dialogue-dock { justify-content:flex-start; gap:.55rem; }
+  .ep01-stage:not(.is-sound-novel) .novel-text-area { flex:1; min-height:4em }
+}
+@media(prefers-reduced-motion:no-preference) {
+  [data-animations="on"] .actor[data-person="fishing_friend"]::after {
+    mask-image:radial-gradient(ellipse 4% 1.9% at 36.5% 29.7%,black 72%,transparent),
+      radial-gradient(ellipse 5% 2% at 49.1% 29.7%,black 72%,transparent);
+  }
+  [data-animations="on"] .actor[data-person="fishing_friend"][data-expression="smile"]::after { display:none }
+  [data-animations="on"] .scene-arrival { animation:ep01-arrive .34s ease-out }
+  [data-animations="on"] .ep01-stage .story-object:not([hidden]) { animation:ep01-arrive .45s ease-out }
+  [data-animations="on"] .ink-entry { position:relative }
+  [data-animations="on"] .ink-entry::before {
+    content:''; position:absolute; top:0; left:0; right:0; height:3px;
+    background:#466e70; transform-origin:left; animation:ep01-write .75s ease-out;
+  }
+}
+@keyframes ep01-write { from { transform:scaleX(0) } to { transform:scaleX(1) } }
+@keyframes ep01-arrive { from { opacity:.25 } to { opacity:1 } }
+
+/* Keep page controls in view on short landscape screens. */
+@media (orientation:landscape) and (max-height:500px) {
+  .novel-shell { padding:0 }
+  .novel-shell .novel-stage {
+    width:100%; height:100dvh; min-height:0; max-height:100dvh; aspect-ratio:auto;
+    display:grid; grid-template-columns:52% 48%; grid-template-rows:auto minmax(0,1fr);
+    border:none; border-radius:0;
+  }
+  .novel-stage .novel-top-bar { grid-column:1/-1; padding:.22rem .55rem; gap:.3rem; flex-wrap:nowrap }
+  .novel-stage .novel-location-meta { min-width:0; flex-wrap:nowrap; overflow:hidden }
+  .novel-stage .novel-ep-badge { white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+  .novel-stage .novel-top-actions { flex:none }
+  .novel-stage .hud-desktop-only { display:none }
+  .novel-shell .novel-stage:not(.is-sound-novel) > .novel-media-frame {
+    position:relative; grid-column:1; grid-row:2; width:100%; height:100% !important;
+    overflow:hidden; aspect-ratio:auto; inset:auto;
+  }
+  .novel-shell .novel-stage .ep01-plate .novel-bg-media { object-fit:contain }
+  .novel-stage .novel-media-frame .novel-character-slot {
+    bottom:-3px; padding:0; gap:0; height:min(95%,34vw)
+  }
+  .novel-stage .novel-media-frame .novel-character-slot:has(.novel-portrait-frame:nth-child(3)) { height:min(93%,23vw) }
+  .novel-stage .story-object { top:50%; height:65% }
+  .novel-shell .novel-stage .novel-dialogue-dock {
+    grid-column:2; grid-row:2; margin:0; padding:.6rem .75rem; border:none; border-radius:0;
+    min-height:0; display:flex; flex-direction:column; gap:.25rem; overflow:auto;
+  }
+  .novel-shell .novel-stage.is-sound-novel .novel-dialogue-dock { grid-column:1/-1 }
+  .novel-shell .novel-stage .novel-dialogue-dock .novel-text-area {
+    min-height:0; max-height:none; flex:1; overflow:auto; line-height:1.65;
+  }
+  .novel-stage .novel-bottom-controls { flex:none; margin:0; padding-top:.32rem }
+  .novel-stage .novel-speaker-row { margin:0 }
+  .ep01-narration { margin:0; line-height:1.5 }
+  .novel-stage .novel-act-label,.novel-stage .novel-place-label { display:none }
+}
+@media (orientation:landscape) and (max-height:500px) and (max-width:800px) {
+  .novel-stage .novel-progress-counter { display:none }
+  .novel-stage .novel-bottom-controls { justify-content:flex-end }
+}

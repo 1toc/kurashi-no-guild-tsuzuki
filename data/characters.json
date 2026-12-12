@@ -1,0 +1,357 @@
+{
+  "schema_version": 2,
+  "characters": [
+    {
+      "id": "protagonist",
+      "displayName": "僕",
+      "revealName": "セオ",
+      "revealAfterEpisode": "ep12",
+      "age": "未確定",
+      "occupation": "暮らしのギルド「つづき」新人ギルド員",
+      "background": "暮らしのギルドで働き始めたばかりの新人。",
+      "revealBackground": "父は魔導具の修理職人。子どもの頃、運河に浮かべる小さな木の船を作るのが好きだった。",
+      "assetId": null,
+      "colorToken": "#6594AA",
+      "expressions": [
+        "normal",
+        "smile",
+        "confused",
+        "serious",
+        "anxious",
+        "surprised"
+      ]
+    },
+    {
+      "id": "receptionist",
+      "displayName": "受付嬢",
+      "revealName": "ミオ",
+      "revealAfterEpisode": "ep11",
+      "age": "未確定",
+      "occupation": "暮らしのギルド「つづき」受付・設立者",
+      "background": "温かいお茶を淹れ、穏やかな問いかけで依頼人と僕を支える受付嬢。",
+      "revealBackground": "元の魔法のない世界で作業療法士をしていた。十年以上前にこの世界へ来て、ルーベンの支援を受けながらギルドを設立した。",
+      "assetId": "char_receptionist",
+      "expressionAssets": {
+        "normal": "char_receptionist",
+        "smile": "char_receptionist_smile",
+        "serious": "char_receptionist_serious",
+        "sad": "char_receptionist_sad",
+        "surprised": "char_receptionist_surprised",
+        "confused": "char_receptionist_confused",
+        "anxious": "char_receptionist_anxious",
+        "angry": "char_receptionist_angry"
+      },
+      "colorToken": "#526450",
+      "expressions": [
+        "normal",
+        "smile",
+        "serious",
+        "sad",
+        "surprised",
+        "confused",
+        "anxious",
+        "angry"
+      ],
+      "blinkAsset": "char_receptionist_blink"
+    },
+    {
+      "id": "baldo",
+      "displayName": "バルド",
+      "episodeId": "ep01",
+      "age": "68歳",
+      "occupation": "元・魔導車の運転手",
+      "background": "40年以上魔導車を運転してきたが、半年前の病で左足を引きずるようになり疲れやすさも残る。妻ミラ、孫ノア、釣り仲間がいる。",
+      "assetId": "char_baldo",
+      "expressionAssets": {
+        "normal": "char_baldo",
+        "smile": "char_baldo_smile",
+        "serious": "char_baldo_serious",
+        "sad": "char_baldo_sad",
+        "surprised": "char_baldo_surprised",
+        "confused": "char_baldo_confused",
+        "anxious": "char_baldo_anxious",
+        "angry": "char_baldo_angry"
+      },
+      "colorToken": "#79583F",
+      "expressions": [
+        "normal",
+        "smile",
+        "serious",
+        "sad",
+        "surprised",
+        "confused",
+        "anxious",
+        "angry"
+      ],
+      "blinkAsset": "char_baldo_blink"
+    },
+    {
+      "id": "mira",
+      "displayName": "ミラ",
+      "episodeId": "ep01",
+      "age": "60代",
+      "occupation": "バルドの妻",
+      "background": "夫の外出を願いながらも一人での運転に不安を抱え、どう接すべきか悩んでいる。",
+      "assetId": "char_mira",
+      "colorToken": "#526450",
+      "expressions": [
+        "normal",
+        "smile",
+        "serious",
+        "sad",
+        "surprised",
+        "confused",
+        "anxious",
+        "angry"
+      ],
+      "expressionAssets": {
+        "normal": "char_mira",
+        "smile": "char_mira_smile",
+        "serious": "char_mira_serious",
+        "sad": "char_mira_sad",
+        "surprised": "char_mira_surprised",
+        "confused": "char_mira_confused",
+        "anxious": "char_mira_anxious",
+        "angry": "char_mira_angry"
+      },
+      "blinkAsset": "char_mira_blink"
+    },
+    {
+      "id": "noah",
+      "displayName": "ノア",
+      "episodeId": "ep01",
+      "age": "少年",
+      "occupation": "バルドの孫",
+      "background": "祖父に初めて釣りを教えてもらい、また一緒に海へ行く日を楽しみにしている。",
+      "assetId": "char_noah",
+      "colorToken": "#6594AA",
+      "expressions": [
+        "normal",
+        "smile",
+        "serious",
+        "sad",
+        "surprised",
+        "confused",
+        "anxious",
+        "angry"
+      ],
+      "expressionAssets": {
+        "normal": "char_noah",
+        "smile": "char_noah_smile",
+        "serious": "char_noah_serious",
+        "sad": "char_noah_sad",
+        "surprised": "char_noah_surprised",
+        "confused": "char_noah_confused",
+        "anxious": "char_noah_anxious",
+        "angry": "char_noah_angry"
+      },
+      "blinkAsset": "char_noah_blink"
+    },
+    {
+      "id": "fishing_friend",
+      "displayName": "釣り仲間",
+      "episodeId": "ep01",
+      "age": "60代",
+      "occupation": "バルドの長年の釣り仲間",
+      "background": "魚を釣るためではなく「お前と行きたいから」と何度もバルドを迎えに来る友人。",
+      "assetId": "char_fishing_friend",
+      "colorToken": "#79583F",
+      "expressions": [
+        "normal",
+        "smile",
+        "confused"
+      ],
+      "expressionAssets": {
+        "normal": "char_fishing_friend",
+        "smile": "char_fishing_friend_smile",
+        "confused": "char_fishing_friend_confused"
+      }
+    },
+    {
+      "id": "visitor",
+      "displayName": "来訪者",
+      "episodeId": "ep01",
+      "age": "未確定",
+      "occupation": "新たな相談者",
+      "background": "第1話の最後にギルドの扉を叩いた次の依頼人。",
+      "assetId": "char_visitor",
+      "colorToken": "#B49A63",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "elena",
+      "displayName": "エレナ",
+      "episodeId": "ep02",
+      "age": "40代半ば",
+      "occupation": "パン屋",
+      "background": "働き者のパン屋だったが左手首の痛みが残る。娘リナと共に店と自分の暮らしを見つめ直す。",
+      "assetId": "char_elena",
+      "colorToken": "#B49A63",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "oldo",
+      "displayName": "オルド",
+      "episodeId": "ep03",
+      "age": "50代後半",
+      "occupation": "時計の知識を持つ父・祖父",
+      "background": "妻セシルを亡くし、遺品の整理を相談に訪れる。娘ティナと孫たちがいる。",
+      "assetId": "char_oldo",
+      "colorToken": "#79583F",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "kyle",
+      "displayName": "カイル",
+      "episodeId": "ep04",
+      "age": "16歳",
+      "occupation": "冒険者志望の青年",
+      "background": "右肘から先を欠損し魔導義手を使う。母マルタに心配されながらも、仲間と森や地図の世界へ踏み出そうとしている。",
+      "assetId": "char_kyle",
+      "colorToken": "#6594AA",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "lucia",
+      "displayName": "ルーシア",
+      "episodeId": "ep05",
+      "age": "76歳",
+      "occupation": "元・仕立屋",
+      "background": "もの忘れが増える中でも、縫い物の手と誰かを喜ばせたい気持ちを大切にしている。娘アンナと暮らす。",
+      "assetId": "char_lucia",
+      "colorToken": "#526450",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "leon",
+      "displayName": "レオン",
+      "episodeId": "ep06",
+      "age": "38歳",
+      "occupation": "木工職人",
+      "background": "大水害で家と工房を失い、仮住居で妻セラ、8歳の娘リリィと暮らす。共同工房での作業を通じて新しい家を考え始める。",
+      "assetId": "char_leon",
+      "colorToken": "#79583F",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "victor",
+      "displayName": "ヴィクトル",
+      "episodeId": "ep07",
+      "age": "72歳",
+      "occupation": "無職（余命限られた相談者）",
+      "background": "治癒術師から余命半年ほどと告げられ、残された時間の過ごし方を相談に訪れる。北の街で食堂を営む息子ユリウスがいる。",
+      "assetId": "char_victor",
+      "colorToken": "#79583F",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "ilia",
+      "displayName": "イリア",
+      "episodeId": "ep08",
+      "age": "34歳",
+      "occupation": "治癒術師",
+      "background": "療養院で多くの患者を診てきたが、救えなかった人たちの記憶を抱えて働き続けられなくなっていた。",
+      "assetId": "char_ilia",
+      "colorToken": "#6594AA",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "gray",
+      "displayName": "グレイ",
+      "episodeId": "ep09",
+      "age": "78歳",
+      "occupation": "元・郵便局員",
+      "background": "誰にも頼らず一人で暮らしてきた。死後の手続きと身辺整理の相談をきっかけに、かつての同僚ハンスへ手紙を書く。",
+      "assetId": "char_gray",
+      "colorToken": "#526450",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "fine_rosa",
+      "displayName": "フィーネ・ロザ",
+      "episodeId": "ep10",
+      "age": "フィーネ20歳／母ロザ",
+      "occupation": "魔導技術志望／母",
+      "background": "8年間母の世話をしてきた娘フィーネと、病を抱えながら娘の未来を案じる母ロザ。",
+      "assetId": "char_fine_rosa",
+      "colorToken": "#B49A63",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "ruben",
+      "displayName": "ルーベン",
+      "episodeId": "ep11",
+      "revealAfterEpisode": "ep10",
+      "age": "年配の男性",
+      "occupation": "元・行政職員",
+      "background": "ミオがこの世界に来た当初の生活再建と、暮らしのギルド「つづき」の設立を支えた人物。",
+      "assetId": "char_ruben",
+      "colorToken": "#79583F",
+      "expressions": [
+        "normal"
+      ]
+    },
+    {
+      "id": "engineer",
+      "displayName": "魔導技師",
+      "age": "未確定",
+      "occupation": "街の魔導技師",
+      "background": "魔導車や魔導義手など、生活を支える道具の調整・修理に協力する職人。",
+      "assetId": "char_engineer",
+      "expressionAssets": {
+        "normal": "char_engineer",
+        "smile": "char_engineer_smile",
+        "serious": "char_engineer_serious",
+        "sad": "char_engineer_sad",
+        "surprised": "char_engineer_surprised",
+        "confused": "char_engineer_confused",
+        "anxious": "char_engineer_anxious",
+        "angry": "char_engineer_angry"
+      },
+      "colorToken": "#6594AA",
+      "expressions": [
+        "normal",
+        "smile",
+        "serious",
+        "sad",
+        "surprised",
+        "confused",
+        "anxious",
+        "angry"
+      ],
+      "blinkAsset": "char_engineer_blink"
+    },
+    {
+      "id": "healer",
+      "displayName": "治癒術師",
+      "age": "未確定",
+      "occupation": "療養院の治癒術師",
+      "background": "病や怪我、苦痛緩和、経過確認を担う専門家。",
+      "assetId": "char_healer",
+      "colorToken": "#526450",
+      "expressions": [
+        "normal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "locations": [
+    {
+      "id": "guild",
+      "name": "暮らしのギルド「つづき」",
+      "shortName": "暮らしのギルド",
+      "description": "商店街の外れにある古い木造建築。小さな木の看板、相談机、帳簿、温かいお茶、依頼人から贈られた品々が並ぶ。",
+      "bgAssetId": "bg_guild_interior",
+      "mapPos": { "x": 38, "y": 54 },
+      "keywords": ["ギルド", "つづき", "受付", "帳簿", "看板"]
+    },
+    {
+      "id": "shopping_street",
+      "name": "東の商店街",
+      "shortName": "商店街",
+      "description": "パン屋や仕立屋、新しくできた本屋などが並ぶ、石畳の生活通り。",
+      "bgAssetId": "bg_guild_exterior",
+      "mapPos": { "x": 52, "y": 50 },
+      "keywords": ["商店街", "パン屋", "本屋", "仕立屋", "店"]
+    },
+    {
+      "id": "market",
+      "name": "市場",
+      "shortName": "市場",
+      "description": "食材や日用品が並び、広場では楽師が演奏することもある賑やかな場所。",
+      "bgAssetId": "bg_canal_town",
+      "mapPos": { "x": 58, "y": 64 },
+      "keywords": ["市場", "食材", "カップ", "買い物"]
+    },
+    {
+      "id": "hospital",
+      "name": "療養院",
+      "shortName": "療養院",
+      "description": "治癒術師たちが病や怪我を診て、苦痛を和らげる医療施設。",
+      "bgAssetId": "bg_hospital",
+      "mapPos": { "x": 28, "y": 32 },
+      "keywords": ["療養院", "院長", "病室", "患者"]
+    },
+    {
+      "id": "workshop",
+      "name": "魔導技師の工房",
+      "shortName": "工房",
+      "description": "浮遊灯の下に大小の魔導具や木工道具が並ぶ、ものづくりの場。",
+      "bgAssetId": "bg_workshop",
+      "mapPos": { "x": 66, "y": 40 },
+      "keywords": ["工房", "魔導技師", "共同工房", "修理", "義手"]
+    },
+    {
+      "id": "adventurer_guild",
+      "name": "冒険者ギルド",
+      "shortName": "冒険者ギルド",
+      "description": "依頼の掲示板や訓練場を備え、実地試験なども行われる施設。",
+      "bgAssetId": "bg_adventurer_guild",
+      "mapPos": { "x": 74, "y": 28 },
+      "keywords": ["冒険者", "訓練", "試験"]
+    },
+    {
+      "id": "government_office",
+      "name": "行政庁舎",
+      "shortName": "行政庁舎",
+      "description": "街の制度や登録、住居・生活支援の手続きを扱う庁舎。",
+      "bgAssetId": "bg_government_office",
+      "mapPos": { "x": 45, "y": 24 },
+      "keywords": ["行政", "役所", "登録", "手続き", "契約"]
+    },
+    {
+      "id": "community_center",
+      "name": "交流所",
+      "shortName": "交流所",
+      "description": "地域の人々が集まり、縫い物やお茶を楽しむ穏やかな居場所。",
+      "bgAssetId": "bg_community_center",
+      "mapPos": { "x": 22, "y": 62 },
+      "keywords": ["交流所", "縫い物", "木曜日"]
+    },
+    {
+      "id": "residential",
+      "name": "住宅街",
+      "shortName": "住宅街",
+      "description": "運河の近くに石造りや木造の家々が立ち並ぶ、静かな暮らしの区画。",
+      "bgAssetId": "bg_canal_town",
+      "mapPos": { "x": 34, "y": 72 },
+      "keywords": ["家", "自宅", "玄関", "居間", "部屋", "台所"]
+    },
+    {
+      "id": "temporary_housing",
+      "name": "仮住居地区",
+      "shortName": "仮住居地区",
+      "description": "大水害で家を失った人々が当面の暮らしを営む仮設の住まい。",
+      "bgAssetId": "bg_temporary_housing",
+      "mapPos": { "x": 18, "y": 42 },
+      "keywords": ["仮住居", "水害", "避難"]
+    },
+    {
+      "id": "canal_plaza",
+      "name": "運河沿いの広場",
+      "shortName": "運河沿いの広場",
+      "description": "水面を眺めながら歩いたり、音楽に耳を傾けたりできる広場。",
+      "bgAssetId": "bg_canal_town",
+      "mapPos": { "x": 47, "y": 62 },
+      "keywords": ["広場", "運河", "楽師", "音楽", "ベンチ"]
+    },
+    {
+      "id": "forest",
+      "name": "森",
+      "shortName": "森",
+      "description": "街の外れに広がる静かな森。薬草採集や小さな探索の舞台。",
+      "bgAssetId": "bg_forest",
+      "mapPos": { "x": 85, "y": 46 },
+      "keywords": ["森", "薬草", "道", "地図"]
+    },
+    {
+      "id": "sea",
+      "name": "海",
+      "shortName": "海",
+      "description": "街道を抜けた先にある穏やかな海辺。潮風と波の音が広がる場所。",
+      "bgAssetId": "bg_sea",
+      "mapPos": { "x": 86, "y": 78 },
+      "keywords": ["海", "釣り", "潮", "貝殻"]
+    }
+  ]
+}

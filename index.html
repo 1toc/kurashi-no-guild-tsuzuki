@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light" data-animations="on">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="edition" content="tsuzuki-1.9">
+  <title>それでも僕は、明日の予定を考える ― 暮らしのギルド「つづき」の帳簿より ―</title>
+  <meta name="description" content="生活再構築アドベンチャー『それでも僕は、明日の予定を考える ― 暮らしのギルド「つづき」の帳簿より ―』">
+  <link rel="stylesheet" href="src/styles/tokens.css?v=1.9">
+  <link rel="stylesheet" href="src/styles/base.css?v=1.9">
+  <link rel="stylesheet" href="src/styles/screens.css?v=1.9">
+  <link rel="stylesheet" href="src/styles/novel.css?v=1.9">
+  <script type="importmap">
+    {
+      "imports": {
+        "./src/components/backlog-modal.js": "./src/components/backlog-modal.js?v=1.9",
+        "./src/components/load-modal.js": "./src/components/load-modal.js?v=1.9",
+        "./src/components/modal.js": "./src/components/modal.js?v=1.9",
+        "./src/components/scene-canvas.js": "./src/components/scene-canvas.js?v=1.9",
+        "./src/components/text-render.js": "./src/components/text-render.js?v=1.9",
+        "./src/components/transition.js": "./src/components/transition.js?v=1.9",
+        "./src/core/asset-manager.js": "./src/core/asset-manager.js?v=1.9",
+        "./src/core/audio-manager.js": "./src/core/audio-manager.js?v=1.9",
+        "./src/core/playback-controller.js": "./src/core/playback-controller.js?v=1.9",
+        "./src/core/save-manager.js": "./src/core/save-manager.js?v=1.9",
+        "./src/core/scenario-engine.js": "./src/core/scenario-engine.js?v=1.9",
+        "./src/core/state-manager.js": "./src/core/state-manager.js?v=1.9",
+        "./src/screens/credits-screen.js": "./src/screens/credits-screen.js?v=1.9",
+        "./src/screens/epilogue-screen.js": "./src/screens/epilogue-screen.js?v=1.9",
+        "./src/screens/episodes-screen.js": "./src/screens/episodes-screen.js?v=1.9",
+        "./src/screens/guild-hub-screen.js": "./src/screens/guild-hub-screen.js?v=1.9",
+        "./src/screens/investigation-screen.js": "./src/screens/investigation-screen.js?v=1.9",
+        "./src/screens/ledger-screen.js": "./src/screens/ledger-screen.js?v=1.9",
+        "./src/screens/map-screen.js": "./src/screens/map-screen.js?v=1.9",
+        "./src/screens/novel-screen.js": "./src/screens/novel-screen.js?v=1.9",
+        "./src/screens/proposal-screen.js": "./src/screens/proposal-screen.js?v=1.9",
+        "./src/screens/settings-screen.js": "./src/screens/settings-screen.js?v=1.9",
+        "./src/screens/shelf-screen.js": "./src/screens/shelf-screen.js?v=1.9",
+        "./src/screens/title-screen.js": "./src/screens/title-screen.js?v=1.9"
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="src/styles/ep01.css?v=1.9">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">本文へスキップ</a>
+
+  <div id="app" class="app-shell">
+    <header class="game-header" role="banner">
+      <div class="game-header-inner">
+        <button type="button" class="brand-btn" id="nav-home" aria-label="タイトル画面へ戻る">
+          暮らしのギルド「つづき」
+        </button>
+        <nav class="header-nav" aria-label="主要メニュー">
+          <button type="button" class="header-nav-btn" data-route="hub">ギルド拠点</button>
+          <button type="button" class="header-nav-btn" data-route="episodes">物語一覧</button>
+          <button type="button" class="header-nav-btn" data-route="ledger">帳簿</button>
+          <button type="button" class="header-nav-btn" data-route="shelf">棚</button>
+          <button type="button" class="header-nav-btn" data-route="settings">設定</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="main-stage" tabindex="-1">
+      <div class="screen-frame">
+        <div class="parchment-panel" role="status" aria-live="polite">
+          <p style="margin:0;">帳簿を開いています…</p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="game-footer" role="contentinfo">
+      <p>それでも僕は、明日の予定を考える ― 暮らしのギルド「つづき」の帳簿より ―</p>
+      <p>原作：1TOC ／ 監修：1TOC ／ 構成・執筆協力：ChatGPT</p>
+    </footer>
+  </div>
+
+  <div id="modal-root" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h2 id="modal-title" class="modal-title"></h2>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-actions" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <div id="toast-banner" class="toast-banner" hidden role="status" aria-live="polite"></div>
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <script>
+    if (window.location.protocol === 'file:') {
+      const stage = document.getElementById('main-content');
+      if (stage) {
+        stage.innerHTML = [
+          '<div class="screen-frame"><div class="parchment-panel" role="alert">',
+          '<h1 style="margin-top:0;">直接ファイルを開く方法（file://）では動作しません</h1>',
+          '<p>ブラウザのセキュリティ制限により、<code>index.html</code> を直接ダブルクリックしてもスクリプトやデータ（JSON）を読み込めません。</p>',
+          '<p>同じフォルダにある <strong>起動.bat</strong> をダブルクリックするか、すでにサーバーを起動済みの場合は <strong>http://127.0.0.1:9165/</strong> をブラウザで開いてください。</p>',
+          '<p style="margin-bottom:0;font-size:0.9rem;opacity:0.85;">手動コマンド：<code>cd tsuzuki_antigravity</code> → <code>python tools/serve_nocache.py</code></p>',
+          '</div></div>'
+        ].join('');
+      }
+    }
+  </script>
+  <script type="module" src="src/main.js?v=1.9"></script>
+</body>
+</html>

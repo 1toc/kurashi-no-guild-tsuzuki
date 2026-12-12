@@ -1,0 +1,3837 @@
+{
+  "schema_version": 1,
+  "episodeId": "ep01",
+  "title": "もう一度、海へ。",
+  "scenes": {
+    "ep01-s01": {
+      "sceneId": "ep01-s01",
+      "episodeId": "ep01",
+      "locationId": "guild",
+      "events": [
+        {
+          "id": "ep01-s01-e001",
+          "type": "background",
+          "assetId": "bg_guild_interior",
+          "locationId": "guild",
+          "ambient": "guild_dusk"
+        },
+        {
+          "id": "ep01-s01-e002",
+          "type": "character",
+          "characterId": "receptionist",
+          "position": "left",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s01-e003",
+          "type": "narration",
+          "style": "prose",
+          "text": "この世界には、たいていのものを直す職人がいる。",
+          "sourceRef": "ep01-s01-p001"
+        },
+        {
+          "id": "ep01-s01-e004",
+          "type": "narration",
+          "style": "prose",
+          "text": "折れた剣は鍛冶師が直す。壊れた魔導具は魔導技師が直す。傷ついた身体は治癒術師が癒やす。",
+          "sourceRef": "ep01-s01-p002"
+        },
+        {
+          "id": "ep01-s01-e005",
+          "type": "narration",
+          "style": "prose",
+          "text": "けれど、壊れてしまった暮らしは、誰が直すのだろう。",
+          "sourceRef": "ep01-s01-p003"
+        },
+        {
+          "id": "ep01-s01-e006",
+          "type": "narration",
+          "style": "prose",
+          "text": "王都から少し離れた、運河の流れる街。その商店街の外れに、古びた木造の建物がある。",
+          "sourceRef": "ep01-s01-p004"
+        },
+        {
+          "id": "ep01-s01-e007",
+          "type": "narration",
+          "style": "prose",
+          "text": "入り口には、小さな木の看板が掛けられていた。",
+          "sourceRef": "ep01-s01-p005"
+        },
+        {
+          "id": "ep01-s01-e008",
+          "type": "narration",
+          "style": "inscription",
+          "text": "――暮らしのギルド「つづき」。",
+          "sourceRef": "ep01-s01-p006"
+        },
+        {
+          "id": "ep01-s01-e009",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕がここで働き始めて、まだひと月も経っていない。",
+          "sourceRef": "ep01-s01-p007"
+        },
+        {
+          "id": "ep01-s01-e010",
+          "type": "narration",
+          "style": "prose",
+          "text": "冒険者ギルドのように魔物を討伐するわけでもなく、商業ギルドのように珍しい品を扱うわけでもない。",
+          "sourceRef": "ep01-s01-p008"
+        },
+        {
+          "id": "ep01-s01-e011",
+          "type": "narration",
+          "style": "prose",
+          "text": "そもそも、このギルドが何をする場所なのか、僕自身、まだよくわかっていなかった。",
+          "sourceRef": "ep01-s01-p009"
+        },
+        {
+          "id": "ep01-s01-e012",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "normal",
+          "text": "「依頼ですよ」",
+          "sourceRef": "ep01-s01-p010"
+        },
+        {
+          "id": "ep01-s01-e013",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢の声に、僕は読みかけの本を閉じた。",
+          "sourceRef": "ep01-s01-p011"
+        },
+        {
+          "id": "ep01-s01-e014",
+          "type": "character",
+          "characterId": "baldo",
+          "position": "right",
+          "expression": "serious",
+          "visible": true,
+          "priority": 2
+        },
+        {
+          "id": "ep01-s01-e015",
+          "type": "narration",
+          "style": "prose",
+          "text": "入り口に立っていたのは、白髪の老人だった。",
+          "sourceRef": "ep01-s01-p012"
+        },
+        {
+          "id": "ep01-s01-e016",
+          "type": "narration",
+          "style": "prose",
+          "text": "右手に杖を持ち、左足をわずかに引きずっている。日に焼けた顔と、節くれだった指が印象的だった。",
+          "sourceRef": "ep01-s01-p013"
+        },
+        {
+          "id": "ep01-s01-e017",
+          "type": "narration",
+          "style": "prose",
+          "text": "老人は僕の向かいに腰を下ろすと、革袋から青い石を取り出した。",
+          "sourceRef": "ep01-s01-p014"
+        },
+        {
+          "id": "ep01-s01-e018",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導車の起動石だ。",
+          "sourceRef": "ep01-s01-p015"
+        },
+        {
+          "id": "ep01-s01-e019",
+          "type": "narration",
+          "style": "prose",
+          "text": "長年使い込まれたのだろう。角は丸くなり、表面には細かな傷がいくつも刻まれていた。",
+          "sourceRef": "ep01-s01-p016"
+        },
+        {
+          "id": "ep01-s01-e020",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「これを、また使えるようにしてほしい」",
+          "sourceRef": "ep01-s01-p017"
+        },
+        {
+          "id": "ep01-s01-e021",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は石を手に取り、光に透かしてみた。",
+          "sourceRef": "ep01-s01-p018"
+        },
+        {
+          "id": "ep01-s01-e022",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "confused",
+          "text": "「魔力が切れているんですか？」",
+          "sourceRef": "ep01-s01-p019"
+        },
+        {
+          "id": "ep01-s01-e023",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「いや」",
+          "sourceRef": "ep01-s01-p020"
+        },
+        {
+          "id": "ep01-s01-e024",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "confused",
+          "text": "「では、魔導車の故障でしょうか」",
+          "sourceRef": "ep01-s01-p021"
+        },
+        {
+          "id": "ep01-s01-e025",
+          "type": "narration",
+          "style": "prose",
+          "text": "老人は首を横に振った。",
+          "sourceRef": "ep01-s01-p022"
+        },
+        {
+          "id": "ep01-s01-e026",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「壊れたのは、こっちだ」",
+          "sourceRef": "ep01-s01-p023"
+        },
+        {
+          "id": "ep01-s01-e027",
+          "type": "narration",
+          "style": "prose",
+          "text": "そう言って、自分の胸を指さした。",
+          "sourceRef": "ep01-s01-p024"
+        },
+        {
+          "id": "ep01-s01-e028",
+          "type": "narration",
+          "style": "prose",
+          "text": "老人の名前はバルド。六十八歳。",
+          "sourceRef": "ep01-s01-p025"
+        },
+        {
+          "id": "ep01-s01-e029",
+          "type": "narration",
+          "style": "prose",
+          "text": "若い頃から魔導車の運転手として働き、街から街へ、人や荷物を運んできたという。",
+          "sourceRef": "ep01-s01-p026"
+        },
+        {
+          "id": "ep01-s01-e030",
+          "type": "narration",
+          "style": "prose",
+          "text": "半年前、突然病に倒れた。",
+          "sourceRef": "ep01-s01-p027"
+        },
+        {
+          "id": "ep01-s01-e031",
+          "type": "narration",
+          "style": "prose",
+          "text": "治癒術師のもとで長い療養生活を送り、どうにか自分の足で歩けるようになった。しかし、身体の動きは以前とは違い、疲れやすさも残っていた。",
+          "sourceRef": "ep01-s01-p028"
+        },
+        {
+          "id": "ep01-s01-e032",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「四十年以上、魔導車に乗ってきたんだ。今さら乗れなくなるなんて、冗談じゃない」",
+          "sourceRef": "ep01-s01-p029"
+        },
+        {
+          "id": "ep01-s01-e033",
+          "type": "narration",
+          "style": "prose",
+          "text": "老人は起動石を握りしめた。",
+          "sourceRef": "ep01-s01-p030"
+        },
+        {
+          "id": "ep01-s01-e034",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「もう一度、こいつに乗れるようにしてほしい」",
+          "sourceRef": "ep01-s01-p031"
+        },
+        {
+          "id": "ep01-s01-e035",
+          "type": "narration",
+          "style": "prose",
+          "text": "依頼は明確だった。",
+          "sourceRef": "ep01-s01-p032"
+        },
+        {
+          "id": "ep01-s01-e036",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は帳簿を開き、羽根ペンを走らせた。",
+          "sourceRef": "ep01-s01-p033"
+        },
+        {
+          "id": "ep01-s01-e037",
+          "type": "narration",
+          "style": "inscription",
+          "text": "『依頼内容――魔導車の運転再開』",
+          "sourceRef": "ep01-s01-p034"
+        },
+        {
+          "id": "ep01-s01-e038",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "normal",
+          "text": "「わかりました。やってみましょう」",
+          "sourceRef": "ep01-s01-p035"
+        },
+        {
+          "id": "ep01-s01-e039",
+          "type": "expression",
+          "characterId": "baldo",
+          "expression": "smile"
+        },
+        {
+          "id": "ep01-s01-e040",
+          "type": "narration",
+          "style": "prose",
+          "text": "老人の顔に、わずかな笑みが浮かんだ。",
+          "sourceRef": "ep01-s01-p036"
+        },
+        {
+          "id": "ep01-s01-e041",
+          "type": "sound",
+          "assetId": "se_tea"
+        },
+        {
+          "id": "ep01-s01-e042",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢は何も言わず、二人分のお茶を机に置いた。",
+          "sourceRef": "ep01-s01-p037"
+        }
+      ]
+    },
+    "ep01-s02": {
+      "sceneId": "ep01-s02",
+      "episodeId": "ep01",
+      "locationId": "workshop",
+      "events": [
+        {
+          "id": "ep01-s02-e001",
+          "type": "background",
+          "assetId": "bg_workshop",
+          "locationId": "workshop",
+          "ambient": null
+        },
+        {
+          "id": "ep01-s02-e002",
+          "type": "character",
+          "characterId": "baldo",
+          "position": "left",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s02-e003",
+          "type": "character",
+          "characterId": "engineer",
+          "position": "right",
+          "expression": "normal",
+          "visible": true,
+          "priority": 2
+        },
+        {
+          "id": "ep01-s02-e004",
+          "type": "narration",
+          "style": "prose",
+          "text": "翌日、僕はバルドを連れて、街の魔導技師を訪ねた。",
+          "sourceRef": "ep01-s02-p001"
+        },
+        {
+          "id": "ep01-s02-e005",
+          "type": "narration",
+          "style": "prose",
+          "text": "工房には大小さまざまな魔導具が並び、天井から吊るされた浮遊灯が、青白い光を放っていた。",
+          "sourceRef": "ep01-s02-p002"
+        },
+        {
+          "id": "ep01-s02-e006",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドの魔導車は、ずいぶん古い型だった。",
+          "sourceRef": "ep01-s02-p003"
+        },
+        {
+          "id": "ep01-s02-e007",
+          "type": "narration",
+          "style": "prose",
+          "text": "深緑色の車体。革張りの座席。ところどころ塗装が剥げていたが、内部は驚くほどきれいに手入れされている。",
+          "sourceRef": "ep01-s02-p004"
+        },
+        {
+          "id": "ep01-s02-e008",
+          "type": "dialogue",
+          "speakerId": "engineer",
+          "expression": "smile",
+          "text": "「こいつはいい車だ」",
+          "sourceRef": "ep01-s02-p005"
+        },
+        {
+          "id": "ep01-s02-e009",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導技師は感心したように言った。",
+          "sourceRef": "ep01-s02-p006"
+        },
+        {
+          "id": "ep01-s02-e010",
+          "type": "dialogue",
+          "speakerId": "engineer",
+          "expression": "normal",
+          "text": "「魔力炉もまだ生きている。操作盤を少し変えれば、身体への負担は減らせそうだな」",
+          "sourceRef": "ep01-s02-p007"
+        },
+        {
+          "id": "ep01-s02-e011",
+          "type": "narration",
+          "style": "prose",
+          "text": "数日かけて、僕たちは魔導車にいくつかの調整を加えた。",
+          "sourceRef": "ep01-s02-p008"
+        },
+        {
+          "id": "ep01-s02-e012",
+          "type": "narration",
+          "style": "prose",
+          "text": "操作輪を片手でも扱いやすくし、足元の操作装置の位置を変えた。座席にも身体を支えるための部品を取り付けた。",
+          "sourceRef": "ep01-s02-p009"
+        },
+        {
+          "id": "ep01-s02-e013",
+          "type": "narration",
+          "style": "prose",
+          "text": "試運転の日、バルドは嬉しそうだった。",
+          "sourceRef": "ep01-s02-p010"
+        },
+        {
+          "id": "ep01-s02-e014",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「懐かしいな、この感じは」",
+          "sourceRef": "ep01-s02-p011"
+        },
+        {
+          "id": "ep01-s02-e015",
+          "type": "narration",
+          "style": "prose",
+          "text": "起動石を差し込むと、魔力炉が低く唸り始めた。",
+          "sourceRef": "ep01-s02-p012"
+        },
+        {
+          "id": "ep01-s02-e016",
+          "type": "background",
+          "assetId": "bg_vehicle_course",
+          "locationId": "workshop",
+          "ambient": null
+        },
+        {
+          "id": "ep01-s02-e017",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕たちは工房の裏にある、一般の車両が入れない練習場へ向かった。",
+          "sourceRef": "ep01-s02-p013"
+        },
+        {
+          "id": "ep01-s02-e018",
+          "type": "narration",
+          "style": "prose",
+          "text": "最初は順調だった。",
+          "sourceRef": "ep01-s02-p014"
+        },
+        {
+          "id": "ep01-s02-e019",
+          "type": "narration",
+          "style": "prose",
+          "text": "発進。停止。方向転換。",
+          "sourceRef": "ep01-s02-p015"
+        },
+        {
+          "id": "ep01-s02-e020",
+          "type": "narration",
+          "style": "prose",
+          "text": "さすがは長年の運転手だ。操作に迷いはない。",
+          "sourceRef": "ep01-s02-p016"
+        },
+        {
+          "id": "ep01-s02-e021",
+          "type": "narration",
+          "style": "prose",
+          "text": "しかし、いくつかの課題を組み合わせると、様子が変わった。",
+          "sourceRef": "ep01-s02-p017"
+        },
+        {
+          "id": "ep01-s02-e022",
+          "type": "narration",
+          "style": "prose",
+          "text": "左側に現れた光の標識に気づくのが遅れた。",
+          "sourceRef": "ep01-s02-p018"
+        },
+        {
+          "id": "ep01-s02-e023",
+          "type": "narration",
+          "style": "prose",
+          "text": "前方の障害物を避けようとするあまり、進路を示す合図を見落とした。",
+          "sourceRef": "ep01-s02-p019"
+        },
+        {
+          "id": "ep01-s02-e024",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導技師が安全装置を作動させ、車を止める場面もあった。",
+          "sourceRef": "ep01-s02-p020"
+        },
+        {
+          "id": "ep01-s02-e025",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "anxious",
+          "text": "「今の合図、見えていましたか？」",
+          "sourceRef": "ep01-s02-p021"
+        },
+        {
+          "id": "ep01-s02-e026",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕が尋ねると、バルドは眉をひそめた。",
+          "sourceRef": "ep01-s02-p022"
+        },
+        {
+          "id": "ep01-s02-e027",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "confused",
+          "text": "「見えていたさ」",
+          "sourceRef": "ep01-s02-p023"
+        },
+        {
+          "id": "ep01-s02-e028",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "serious",
+          "text": "「でも、少し遅れていました」",
+          "sourceRef": "ep01-s02-p024"
+        },
+        {
+          "id": "ep01-s02-e029",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "angry",
+          "text": "「久しぶりだからな。もう一回やればいい」",
+          "sourceRef": "ep01-s02-p025"
+        },
+        {
+          "id": "ep01-s02-e030",
+          "type": "narration",
+          "style": "prose",
+          "text": "もう一度。",
+          "sourceRef": "ep01-s02-p026"
+        },
+        {
+          "id": "ep01-s02-e031",
+          "type": "narration",
+          "style": "prose",
+          "text": "さらに、もう一度。",
+          "sourceRef": "ep01-s02-p027"
+        },
+        {
+          "id": "ep01-s02-e032",
+          "type": "narration",
+          "style": "prose",
+          "text": "繰り返すうちに、バルドの額には汗が浮かび始めた。",
+          "sourceRef": "ep01-s02-p028"
+        },
+        {
+          "id": "ep01-s02-e033",
+          "type": "narration",
+          "style": "prose",
+          "text": "操作はむしろ不安定になっていった。",
+          "sourceRef": "ep01-s02-p029"
+        },
+        {
+          "id": "ep01-s02-e034",
+          "type": "dialogue",
+          "speakerId": "engineer",
+          "expression": "serious",
+          "text": "「今日はこのくらいにしましょう」",
+          "sourceRef": "ep01-s02-p030"
+        },
+        {
+          "id": "ep01-s02-e035",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導技師が言った。",
+          "sourceRef": "ep01-s02-p031"
+        },
+        {
+          "id": "ep01-s02-e036",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "angry",
+          "text": "「まだできる！」",
+          "sourceRef": "ep01-s02-p032"
+        },
+        {
+          "id": "ep01-s02-e037",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドの声が工房に響いた。",
+          "sourceRef": "ep01-s02-p033"
+        },
+        {
+          "id": "ep01-s02-e038",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "angry",
+          "text": "「昔はこんなもの、目をつぶっていてもできたんだ！」",
+          "sourceRef": "ep01-s02-p034"
+        },
+        {
+          "id": "ep01-s02-e039",
+          "type": "narration",
+          "style": "prose",
+          "text": "誰も返事をしなかった。",
+          "sourceRef": "ep01-s02-p035"
+        },
+        {
+          "id": "ep01-s02-e040",
+          "type": "narration",
+          "style": "prose",
+          "text": "しばらくして、魔導車の唸りが止まった。",
+          "sourceRef": "ep01-s02-p036"
+        },
+        {
+          "id": "ep01-s02-e041",
+          "type": "narration",
+          "style": "prose",
+          "text": "静かになった車内で、バルドは操作輪に手を置いたまま、動こうとしなかった。",
+          "sourceRef": "ep01-s02-p037"
+        },
+        {
+          "id": "ep01-s02-e042",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は何か声を掛けようとした。",
+          "sourceRef": "ep01-s02-p038"
+        },
+        {
+          "id": "ep01-s02-e043",
+          "type": "narration",
+          "style": "prose",
+          "text": "けれど、どんな言葉も、その場にはふさわしくない気がした。",
+          "sourceRef": "ep01-s02-p039"
+        }
+      ]
+    },
+    "ep01-s03": {
+      "sceneId": "ep01-s03",
+      "episodeId": "ep01",
+      "locationId": "guild",
+      "events": [
+        {
+          "id": "ep01-s03-e001",
+          "type": "background",
+          "assetId": "bg_guild_interior",
+          "locationId": "guild",
+          "ambient": "guild_dusk"
+        },
+        {
+          "id": "ep01-s03-e002",
+          "type": "character",
+          "characterId": "receptionist",
+          "position": "center",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s03-e003",
+          "type": "narration",
+          "style": "prose",
+          "text": "それから何度か練習を続けた。",
+          "sourceRef": "ep01-s03-p001"
+        },
+        {
+          "id": "ep01-s03-e004",
+          "type": "narration",
+          "style": "prose",
+          "text": "改善したこともあった。",
+          "sourceRef": "ep01-s03-p002"
+        },
+        {
+          "id": "ep01-s03-e005",
+          "type": "narration",
+          "style": "prose",
+          "text": "しかし、すべてが解決したわけではなかった。",
+          "sourceRef": "ep01-s03-p003"
+        },
+        {
+          "id": "ep01-s03-e006",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は新しい魔導具を調べ、魔導技師に相談し、治癒術師のもとにも足を運んだ。",
+          "sourceRef": "ep01-s03-p004"
+        },
+        {
+          "id": "ep01-s03-e007",
+          "type": "narration",
+          "style": "prose",
+          "text": "何か方法があるはずだった。",
+          "sourceRef": "ep01-s03-p005"
+        },
+        {
+          "id": "ep01-s03-e008",
+          "type": "narration",
+          "style": "prose",
+          "text": "方法を見つけることが、僕の仕事だと思っていた。",
+          "sourceRef": "ep01-s03-p006"
+        },
+        {
+          "id": "ep01-s03-e009",
+          "type": "narration",
+          "style": "prose",
+          "text": "そんなある日、受付嬢が言った。",
+          "sourceRef": "ep01-s03-p007"
+        },
+        {
+          "id": "ep01-s03-e010",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "normal",
+          "text": "「バルドさんのお家には行ったことがありますか？」",
+          "sourceRef": "ep01-s03-p008"
+        },
+        {
+          "id": "ep01-s03-e011",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "confused",
+          "text": "「いえ。魔導車なら工房にありますから」",
+          "sourceRef": "ep01-s03-p009"
+        },
+        {
+          "id": "ep01-s03-e012",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "normal",
+          "text": "「そうですか」",
+          "sourceRef": "ep01-s03-p010"
+        },
+        {
+          "id": "ep01-s03-e013",
+          "type": "narration",
+          "style": "prose",
+          "text": "彼女はそれ以上何も言わなかった。",
+          "sourceRef": "ep01-s03-p011"
+        },
+        {
+          "id": "ep01-s03-e014",
+          "type": "character",
+          "characterId": "receptionist",
+          "visible": false
+        },
+        {
+          "id": "ep01-s03-e015",
+          "type": "background",
+          "assetId": "bg_baldo_home",
+          "locationId": "residential",
+          "ambient": null
+        },
+        {
+          "id": "ep01-s03-e016",
+          "type": "character",
+          "characterId": "mira",
+          "position": "center",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s03-e017",
+          "type": "narration",
+          "style": "prose",
+          "text": "翌日、僕はバルドの家を訪ねた。",
+          "sourceRef": "ep01-s03-p012"
+        },
+        {
+          "id": "ep01-s03-e018",
+          "type": "narration",
+          "style": "prose",
+          "text": "街の外れにある、小さな石造りの家だった。",
+          "sourceRef": "ep01-s03-p013"
+        },
+        {
+          "id": "ep01-s03-e019",
+          "type": "narration",
+          "style": "prose",
+          "text": "玄関には泥のついた長靴が並び、壁にはいくつもの釣り竿が掛けられていた。",
+          "sourceRef": "ep01-s03-p014"
+        },
+        {
+          "id": "ep01-s03-e020",
+          "type": "narration",
+          "style": "prose",
+          "text": "棚には魔導写し絵が飾られている。",
+          "sourceRef": "ep01-s03-p015"
+        },
+        {
+          "id": "ep01-s03-e021",
+          "type": "narration",
+          "style": "prose",
+          "text": "海辺で笑うバルド。",
+          "sourceRef": "ep01-s03-p016"
+        },
+        {
+          "id": "ep01-s03-e022",
+          "type": "narration",
+          "style": "prose",
+          "text": "大きな魚を抱えた少年。",
+          "sourceRef": "ep01-s03-p017"
+        },
+        {
+          "id": "ep01-s03-e023",
+          "type": "narration",
+          "style": "prose",
+          "text": "焚き火を囲む男たち。",
+          "sourceRef": "ep01-s03-p018"
+        },
+        {
+          "id": "ep01-s03-e024",
+          "type": "narration",
+          "style": "prose",
+          "text": "夕焼けを背景に停められた、深緑色の魔導車。",
+          "sourceRef": "ep01-s03-p019"
+        },
+        {
+          "id": "ep01-s03-e025",
+          "type": "dialogue",
+          "speakerId": "mira",
+          "expression": "smile",
+          "text": "「昔の写真ばかりですけどね」",
+          "sourceRef": "ep01-s03-p020"
+        },
+        {
+          "id": "ep01-s03-e026",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドの妻、ミラが言った。",
+          "sourceRef": "ep01-s03-p021"
+        },
+        {
+          "id": "ep01-s03-e027",
+          "type": "dialogue",
+          "speakerId": "mira",
+          "expression": "smile",
+          "text": "「毎週のように海へ行っていたんですよ。朝早くに出て、魚を持って帰ってきて。釣れなかった日は、市場で買って帰ってきたこともありましたけど」",
+          "sourceRef": "ep01-s03-p022"
+        },
+        {
+          "id": "ep01-s03-e028",
+          "type": "narration",
+          "style": "prose",
+          "text": "彼女は小さく笑った。",
+          "sourceRef": "ep01-s03-p023"
+        },
+        {
+          "id": "ep01-s03-e029",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "normal",
+          "text": "「最近は行かないんですか？」",
+          "sourceRef": "ep01-s03-p024"
+        },
+        {
+          "id": "ep01-s03-e030",
+          "type": "dialogue",
+          "speakerId": "mira",
+          "expression": "sad",
+          "text": "「ええ。あの人、病気をしてからほとんど家を出なくなってしまって」",
+          "sourceRef": "ep01-s03-p025"
+        },
+        {
+          "id": "ep01-s03-e031",
+          "type": "narration",
+          "style": "prose",
+          "text": "居間の窓際には椅子が一脚置かれていた。",
+          "sourceRef": "ep01-s03-p026"
+        },
+        {
+          "id": "ep01-s03-e032",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドはそこで、一日の大半を過ごしているらしい。",
+          "sourceRef": "ep01-s03-p027"
+        },
+        {
+          "id": "ep01-s03-e033",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "normal",
+          "text": "「釣り仲間の方たちは？」",
+          "sourceRef": "ep01-s03-p028"
+        },
+        {
+          "id": "ep01-s03-e034",
+          "type": "dialogue",
+          "speakerId": "mira",
+          "expression": "anxious",
+          "text": "「何度か迎えに来てくれたんです。でも、本人が断ってしまって」",
+          "sourceRef": "ep01-s03-p029"
+        },
+        {
+          "id": "ep01-s03-e035",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "confused",
+          "text": "「どうして？」",
+          "sourceRef": "ep01-s03-p030"
+        },
+        {
+          "id": "ep01-s03-e036",
+          "type": "dialogue",
+          "speakerId": "mira",
+          "expression": "sad",
+          "text": "「人に乗せてもらうのが嫌なんでしょうね」",
+          "sourceRef": "ep01-s03-p031"
+        },
+        {
+          "id": "ep01-s03-e037",
+          "type": "narration",
+          "style": "prose",
+          "text": "ミラはお茶を注ぎながら、少し声を落とした。",
+          "sourceRef": "ep01-s03-p032"
+        },
+        {
+          "id": "ep01-s03-e038",
+          "type": "dialogue",
+          "speakerId": "mira",
+          "expression": "anxious",
+          "text": "「私だって、また出かけてくれたら嬉しいんです。でも、あの人が一人で車に乗るのは怖くて。止めると怒るし、黙っているのも心配で」",
+          "sourceRef": "ep01-s03-p033"
+        },
+        {
+          "id": "ep01-s03-e039",
+          "type": "narration",
+          "style": "prose",
+          "text": "彼女は窓の外を見た。",
+          "sourceRef": "ep01-s03-p034"
+        },
+        {
+          "id": "ep01-s03-e040",
+          "type": "dialogue",
+          "speakerId": "mira",
+          "expression": "sad",
+          "text": "「私も、どうしていいのかわからないんです」",
+          "sourceRef": "ep01-s03-p035"
+        },
+        {
+          "id": "ep01-s03-e041",
+          "type": "character",
+          "characterId": "mira",
+          "position": "left",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s03-e042",
+          "type": "character",
+          "characterId": "noah",
+          "position": "right",
+          "expression": "smile",
+          "visible": true,
+          "priority": 2
+        },
+        {
+          "id": "ep01-s03-e043",
+          "type": "narration",
+          "style": "prose",
+          "text": "そこへ、一人の少年が駆け込んできた。",
+          "sourceRef": "ep01-s03-p036"
+        },
+        {
+          "id": "ep01-s03-e044",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "smile",
+          "text": "「おじいちゃん！」",
+          "sourceRef": "ep01-s03-p037"
+        },
+        {
+          "id": "ep01-s03-e045",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドの孫、ノアだった。",
+          "sourceRef": "ep01-s03-p038"
+        },
+        {
+          "id": "ep01-s03-e046",
+          "type": "narration",
+          "style": "prose",
+          "text": "少年は僕に気づくと、少し恥ずかしそうに頭を下げた。",
+          "sourceRef": "ep01-s03-p039"
+        },
+        {
+          "id": "ep01-s03-e047",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "normal",
+          "text": "「おじいちゃんの車、直してくれる人？」",
+          "sourceRef": "ep01-s03-p040"
+        },
+        {
+          "id": "ep01-s03-e048",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "smile",
+          "text": "「まあ、そんなところかな」",
+          "sourceRef": "ep01-s03-p041"
+        },
+        {
+          "id": "ep01-s03-e049",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "smile",
+          "text": "「じゃあ、また海に行ける？」",
+          "sourceRef": "ep01-s03-p042"
+        },
+        {
+          "id": "ep01-s03-e050",
+          "type": "narration",
+          "style": "prose",
+          "text": "その言葉に、僕はすぐに答えることができなかった。",
+          "sourceRef": "ep01-s03-p043"
+        },
+        {
+          "id": "ep01-s03-e051",
+          "type": "narration",
+          "style": "prose",
+          "text": "少年は棚の写し絵を指さした。",
+          "sourceRef": "ep01-s03-p044"
+        },
+        {
+          "id": "ep01-s03-e052",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "smile",
+          "text": "「これ、僕が初めて魚を釣ったときのなんだ。おじいちゃんが教えてくれたんだよ」",
+          "sourceRef": "ep01-s03-p045"
+        },
+        {
+          "id": "ep01-s03-e053",
+          "type": "narration",
+          "style": "prose",
+          "text": "写真の中のバルドは、僕の知っているバルドとはまるで別人だった。",
+          "sourceRef": "ep01-s03-p046"
+        },
+        {
+          "id": "ep01-s03-e054",
+          "type": "narration",
+          "style": "prose",
+          "text": "大きな口を開け、誰よりも楽しそうに笑っていた。",
+          "sourceRef": "ep01-s03-p047"
+        },
+        {
+          "id": "ep01-s03-e055",
+          "type": "narration",
+          "style": "prose",
+          "text": "帰り際、僕は庭に停められた妻の小さな荷車と、使われなくなった釣り道具を見た。",
+          "sourceRef": "ep01-s03-p048"
+        },
+        {
+          "id": "ep01-s03-e056",
+          "type": "narration",
+          "style": "prose",
+          "text": "それまで僕が考えていたのは、バルドが魔導車をどう操作するかということばかりだった。",
+          "sourceRef": "ep01-s03-p049"
+        },
+        {
+          "id": "ep01-s03-e057",
+          "type": "narration",
+          "style": "prose",
+          "text": "彼が魔導車に乗って、何をしていたのか。",
+          "sourceRef": "ep01-s03-p050"
+        },
+        {
+          "id": "ep01-s03-e058",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は一度も尋ねていなかった。",
+          "sourceRef": "ep01-s03-p051"
+        }
+      ]
+    },
+    "ep01-s04": {
+      "sceneId": "ep01-s04",
+      "episodeId": "ep01",
+      "locationId": "canal_plaza",
+      "events": [
+        {
+          "id": "ep01-s04-e001",
+          "type": "background",
+          "assetId": "bg_canal_town",
+          "locationId": "canal_plaza",
+          "ambient": null
+        },
+        {
+          "id": "ep01-s04-e002",
+          "type": "character",
+          "characterId": "baldo",
+          "position": "center",
+          "expression": "serious",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s04-e003",
+          "type": "narration",
+          "style": "prose",
+          "text": "ある日の午後、僕とバルドは魔導技師の工房へ向かっていた。",
+          "sourceRef": "ep01-s04-p001"
+        },
+        {
+          "id": "ep01-s04-e004",
+          "type": "narration",
+          "style": "prose",
+          "text": "市場の近くを通りかかったとき、一台の魔導車が荷物を運ぶ手押し車に接近した。",
+          "sourceRef": "ep01-s04-p002"
+        },
+        {
+          "id": "ep01-s04-e005",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導車はしばらく進み、危ういところで停止した。",
+          "sourceRef": "ep01-s04-p003"
+        },
+        {
+          "id": "ep01-s04-e006",
+          "type": "narration",
+          "style": "prose",
+          "text": "周囲の人々が驚いて振り返る。",
+          "sourceRef": "ep01-s04-p004"
+        },
+        {
+          "id": "ep01-s04-e007",
+          "type": "narration",
+          "style": "prose",
+          "text": "運転席にいたのは、バルドと同じくらいの年齢の男だった。",
+          "sourceRef": "ep01-s04-p005"
+        },
+        {
+          "id": "ep01-s04-e008",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「危ねえな」",
+          "sourceRef": "ep01-s04-p006"
+        },
+        {
+          "id": "ep01-s04-e009",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドが呟いた。",
+          "sourceRef": "ep01-s04-p007"
+        },
+        {
+          "id": "ep01-s04-e010",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「あれじゃ、左から来たもんが見えてねえじゃないか」",
+          "sourceRef": "ep01-s04-p008"
+        },
+        {
+          "id": "ep01-s04-e011",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導車の乗り手は、慌てて周囲を確認していた。",
+          "sourceRef": "ep01-s04-p009"
+        },
+        {
+          "id": "ep01-s04-e012",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "anxious",
+          "text": "「本人はちゃんと見てるつもりなんだろうけどな。ああいうのが一番怖いんだ」",
+          "sourceRef": "ep01-s04-p010"
+        },
+        {
+          "id": "ep01-s04-e013",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は思わず、バルドの顔を見た。",
+          "sourceRef": "ep01-s04-p011"
+        },
+        {
+          "id": "ep01-s04-e014",
+          "type": "narration",
+          "style": "prose",
+          "text": "数日前の練習場での出来事が頭をよぎった。",
+          "sourceRef": "ep01-s04-p012"
+        },
+        {
+          "id": "ep01-s04-e015",
+          "type": "narration",
+          "style": "prose",
+          "text": "言うべきか。",
+          "sourceRef": "ep01-s04-p013"
+        },
+        {
+          "id": "ep01-s04-e016",
+          "type": "narration",
+          "style": "prose",
+          "text": "言わないべきか。",
+          "sourceRef": "ep01-s04-p014"
+        },
+        {
+          "id": "ep01-s04-e017",
+          "type": "narration",
+          "style": "prose",
+          "text": "迷った末に、僕は口を開いた。",
+          "sourceRef": "ep01-s04-p015"
+        },
+        {
+          "id": "ep01-s04-e018",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "anxious",
+          "text": "「この前の練習でも、少し似たことがありました」",
+          "sourceRef": "ep01-s04-p016"
+        },
+        {
+          "id": "ep01-s04-e019",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドの表情が変わった。",
+          "sourceRef": "ep01-s04-p017"
+        },
+        {
+          "id": "ep01-s04-e020",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "angry",
+          "text": "「俺と一緒にするな」",
+          "sourceRef": "ep01-s04-p018"
+        },
+        {
+          "id": "ep01-s04-e021",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "anxious",
+          "text": "「すみません」",
+          "sourceRef": "ep01-s04-p019"
+        },
+        {
+          "id": "ep01-s04-e022",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "angry",
+          "text": "「俺は何十年も運転してきたんだ。あんな奴とは違う」",
+          "sourceRef": "ep01-s04-p020"
+        },
+        {
+          "id": "ep01-s04-e023",
+          "type": "narration",
+          "style": "prose",
+          "text": "その日は、それ以上話さなかった。",
+          "sourceRef": "ep01-s04-p021"
+        },
+        {
+          "id": "ep01-s04-e024",
+          "type": "background",
+          "assetId": "bg_vehicle_course",
+          "locationId": "workshop",
+          "ambient": null
+        },
+        {
+          "id": "ep01-s04-e025",
+          "type": "character",
+          "characterId": "baldo",
+          "position": "left",
+          "expression": "serious",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s04-e026",
+          "type": "character",
+          "characterId": "engineer",
+          "position": "right",
+          "expression": "normal",
+          "visible": true,
+          "priority": 2
+        },
+        {
+          "id": "ep01-s04-e027",
+          "type": "narration",
+          "style": "prose",
+          "text": "数日後、魔導技師は練習場で記録した魔導写し絵を見せてくれた。",
+          "sourceRef": "ep01-s04-p022"
+        },
+        {
+          "id": "ep01-s04-e028",
+          "type": "narration",
+          "style": "prose",
+          "text": "淡い光の中に、魔導車を操作するバルドの姿が映し出される。",
+          "sourceRef": "ep01-s04-p023"
+        },
+        {
+          "id": "ep01-s04-e029",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは黙って見ていた。",
+          "sourceRef": "ep01-s04-p024"
+        },
+        {
+          "id": "ep01-s04-e030",
+          "type": "narration",
+          "style": "prose",
+          "text": "左側から合図が出る。",
+          "sourceRef": "ep01-s04-p025"
+        },
+        {
+          "id": "ep01-s04-e031",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導車は進み続ける。",
+          "sourceRef": "ep01-s04-p026"
+        },
+        {
+          "id": "ep01-s04-e032",
+          "type": "narration",
+          "style": "prose",
+          "text": "遅れて、操作輪が動く。",
+          "sourceRef": "ep01-s04-p027"
+        },
+        {
+          "id": "ep01-s04-e033",
+          "type": "narration",
+          "style": "prose",
+          "text": "映像が止まった。",
+          "sourceRef": "ep01-s04-p028"
+        },
+        {
+          "id": "ep01-s04-e034",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「……もう一度、見せてくれ」",
+          "sourceRef": "ep01-s04-p029"
+        },
+        {
+          "id": "ep01-s04-e035",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導技師は記録石を操作した。",
+          "sourceRef": "ep01-s04-p030"
+        },
+        {
+          "id": "ep01-s04-e036",
+          "type": "narration",
+          "style": "prose",
+          "text": "同じ場面が繰り返される。",
+          "sourceRef": "ep01-s04-p031"
+        },
+        {
+          "id": "ep01-s04-e037",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは自分の左手を見つめた。",
+          "sourceRef": "ep01-s04-p032"
+        },
+        {
+          "id": "ep01-s04-e038",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "surprised",
+          "text": "「こんなに遅かったのか」",
+          "sourceRef": "ep01-s04-p033"
+        },
+        {
+          "id": "ep01-s04-e039",
+          "type": "narration",
+          "style": "prose",
+          "text": "誰も答えなかった。",
+          "sourceRef": "ep01-s04-p034"
+        },
+        {
+          "id": "ep01-s04-e040",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「俺には、ちゃんとできているつもりだったんだがな」",
+          "sourceRef": "ep01-s04-p035"
+        },
+        {
+          "id": "ep01-s04-e041",
+          "type": "narration",
+          "style": "prose",
+          "text": "その声は、ひどく小さかった。",
+          "sourceRef": "ep01-s04-p036"
+        },
+        {
+          "id": "ep01-s04-e042",
+          "type": "character",
+          "characterId": "engineer",
+          "visible": false
+        },
+        {
+          "id": "ep01-s04-e043",
+          "type": "background",
+          "assetId": "bg_canal_town",
+          "locationId": "canal_plaza",
+          "ambient": null
+        },
+        {
+          "id": "ep01-s04-e044",
+          "type": "character",
+          "characterId": "baldo",
+          "position": "center",
+          "expression": "sad",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s04-e045",
+          "type": "narration",
+          "style": "prose",
+          "text": "帰り道、バルドはほとんど口を開かなかった。",
+          "sourceRef": "ep01-s04-p037"
+        },
+        {
+          "id": "ep01-s04-e046",
+          "type": "narration",
+          "style": "prose",
+          "text": "別れ際、彼は僕に言った。",
+          "sourceRef": "ep01-s04-p038"
+        },
+        {
+          "id": "ep01-s04-e047",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「悪かったな。この前は」",
+          "sourceRef": "ep01-s04-p039"
+        },
+        {
+          "id": "ep01-s04-e048",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "normal",
+          "text": "「いえ」",
+          "sourceRef": "ep01-s04-p040"
+        },
+        {
+          "id": "ep01-s04-e049",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「でもな」",
+          "sourceRef": "ep01-s04-p041"
+        },
+        {
+          "id": "ep01-s04-e050",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは少し間を置いた。",
+          "sourceRef": "ep01-s04-p042"
+        },
+        {
+          "id": "ep01-s04-e051",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「わかったからって、納得できるわけじゃねえんだよ」",
+          "sourceRef": "ep01-s04-p043"
+        },
+        {
+          "id": "ep01-s04-e052",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は、その言葉を忘れることができなかった。",
+          "sourceRef": "ep01-s04-p044"
+        }
+      ]
+    },
+    "ep01-s05": {
+      "sceneId": "ep01-s05",
+      "episodeId": "ep01",
+      "locationId": "guild",
+      "events": [
+        {
+          "id": "ep01-s05-e001",
+          "type": "background",
+          "assetId": "bg_guild_interior",
+          "locationId": "guild",
+          "ambient": "rain"
+        },
+        {
+          "id": "ep01-s05-e002",
+          "type": "character",
+          "characterId": "receptionist",
+          "position": "left",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s05-e003",
+          "type": "narration",
+          "style": "prose",
+          "text": "雨の降る日だった。",
+          "sourceRef": "ep01-s05-p001"
+        },
+        {
+          "id": "ep01-s05-e004",
+          "type": "narration",
+          "style": "prose",
+          "text": "ギルドの屋根を叩く雨音を聞きながら、僕は帳簿を眺めていた。",
+          "sourceRef": "ep01-s05-p002"
+        },
+        {
+          "id": "ep01-s05-e005",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドの依頼を引き受けてから、ひと月近くが経っていた。",
+          "sourceRef": "ep01-s05-p003"
+        },
+        {
+          "id": "ep01-s05-e006",
+          "type": "narration",
+          "style": "prose",
+          "text": "できるようになったこと。",
+          "sourceRef": "ep01-s05-p004"
+        },
+        {
+          "id": "ep01-s05-e007",
+          "type": "narration",
+          "style": "prose",
+          "text": "まだ難しいこと。",
+          "sourceRef": "ep01-s05-p005"
+        },
+        {
+          "id": "ep01-s05-e008",
+          "type": "narration",
+          "style": "prose",
+          "text": "試した魔導具。",
+          "sourceRef": "ep01-s05-p006"
+        },
+        {
+          "id": "ep01-s05-e009",
+          "type": "narration",
+          "style": "prose",
+          "text": "練習の記録。",
+          "sourceRef": "ep01-s05-p007"
+        },
+        {
+          "id": "ep01-s05-e010",
+          "type": "narration",
+          "style": "prose",
+          "text": "帳簿にはたくさんの文字が並んでいる。",
+          "sourceRef": "ep01-s05-p008"
+        },
+        {
+          "id": "ep01-s05-e011",
+          "type": "narration",
+          "style": "prose",
+          "text": "それなのに、依頼を解決できる見通しは立っていなかった。",
+          "sourceRef": "ep01-s05-p009"
+        },
+        {
+          "id": "ep01-s05-e012",
+          "type": "sound",
+          "assetId": "se_door"
+        },
+        {
+          "id": "ep01-s05-e013",
+          "type": "narration",
+          "style": "prose",
+          "text": "入り口の扉が開いた。",
+          "sourceRef": "ep01-s05-p010"
+        },
+        {
+          "id": "ep01-s05-e014",
+          "type": "character",
+          "characterId": "baldo",
+          "position": "right",
+          "expression": "sad",
+          "visible": true,
+          "priority": 2
+        },
+        {
+          "id": "ep01-s05-e015",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドだった。",
+          "sourceRef": "ep01-s05-p011"
+        },
+        {
+          "id": "ep01-s05-e016",
+          "type": "narration",
+          "style": "prose",
+          "text": "彼はいつもの席に座ると、青い起動石を机の上に置いた。",
+          "sourceRef": "ep01-s05-p012"
+        },
+        {
+          "id": "ep01-s05-e017",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「もう、いいんだ」",
+          "sourceRef": "ep01-s05-p013"
+        },
+        {
+          "id": "ep01-s05-e018",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "surprised",
+          "text": "「どうしたんですか？」",
+          "sourceRef": "ep01-s05-p014"
+        },
+        {
+          "id": "ep01-s05-e019",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「いろいろやってもらったからな。礼を言いに来た」",
+          "sourceRef": "ep01-s05-p015"
+        },
+        {
+          "id": "ep01-s05-e020",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "anxious",
+          "text": "「でも、まだ試していない方法が――」",
+          "sourceRef": "ep01-s05-p016"
+        },
+        {
+          "id": "ep01-s05-e021",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「いいんだよ」",
+          "sourceRef": "ep01-s05-p017"
+        },
+        {
+          "id": "ep01-s05-e022",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは窓の外に目を向けた。",
+          "sourceRef": "ep01-s05-p018"
+        },
+        {
+          "id": "ep01-s05-e023",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「潮時なんだろう。車も、釣りも、何もかも」",
+          "sourceRef": "ep01-s05-p019"
+        },
+        {
+          "id": "ep01-s05-e024",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は何も言えなかった。",
+          "sourceRef": "ep01-s05-p020"
+        },
+        {
+          "id": "ep01-s05-e025",
+          "type": "narration",
+          "style": "prose",
+          "text": "何かを直すことは得意だった。",
+          "sourceRef": "ep01-s05-p021"
+        },
+        {
+          "id": "ep01-s05-e026",
+          "type": "narration",
+          "style": "prose",
+          "text": "壊れたものを見つけ、原因を調べ、修理する。",
+          "sourceRef": "ep01-s05-p022"
+        },
+        {
+          "id": "ep01-s05-e027",
+          "type": "narration",
+          "style": "prose",
+          "text": "できないことがあれば、できるようにする。",
+          "sourceRef": "ep01-s05-p023"
+        },
+        {
+          "id": "ep01-s05-e028",
+          "type": "narration",
+          "style": "prose",
+          "text": "それが人を助けることだと思っていた。",
+          "sourceRef": "ep01-s05-p024"
+        },
+        {
+          "id": "ep01-s05-e029",
+          "type": "narration",
+          "style": "prose",
+          "text": "でも、直せなかったときは、どうすればいいのだろう。",
+          "sourceRef": "ep01-s05-p025"
+        },
+        {
+          "id": "ep01-s05-e030",
+          "type": "sound",
+          "assetId": "se_tea"
+        },
+        {
+          "id": "ep01-s05-e031",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢が湯気の立つお茶を運んできた。",
+          "sourceRef": "ep01-s05-p026"
+        },
+        {
+          "id": "ep01-s05-e032",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "normal",
+          "text": "「バルドさん」",
+          "sourceRef": "ep01-s05-p027"
+        },
+        {
+          "id": "ep01-s05-e033",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「ん？」",
+          "sourceRef": "ep01-s05-p028"
+        },
+        {
+          "id": "ep01-s05-e034",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "normal",
+          "text": "「その車で最後に行ったのは、どこだったんです？」",
+          "sourceRef": "ep01-s05-p029"
+        },
+        {
+          "id": "ep01-s05-e035",
+          "type": "narration",
+          "style": "prose",
+          "text": "唐突な質問だった。",
+          "sourceRef": "ep01-s05-p030"
+        },
+        {
+          "id": "ep01-s05-e036",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは少し考えた。",
+          "sourceRef": "ep01-s05-p031"
+        },
+        {
+          "id": "ep01-s05-e037",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「……海だよ」",
+          "sourceRef": "ep01-s05-p032"
+        },
+        {
+          "id": "ep01-s05-e038",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "normal",
+          "text": "「海ですか」",
+          "sourceRef": "ep01-s05-p033"
+        },
+        {
+          "id": "ep01-s05-e039",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「ああ。街道を南に抜けて、白い灯台のある岬までな」",
+          "sourceRef": "ep01-s05-p034"
+        },
+        {
+          "id": "ep01-s05-e040",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "smile",
+          "text": "「どんなところなんです？」",
+          "sourceRef": "ep01-s05-p035"
+        },
+        {
+          "id": "ep01-s05-e041",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「大した場所じゃねえよ。岩場ばっかりで、風も強い。魚だって、いつも釣れるわけじゃない」",
+          "sourceRef": "ep01-s05-p036"
+        },
+        {
+          "id": "ep01-s05-e042",
+          "type": "narration",
+          "style": "prose",
+          "text": "そう言いながら、バルドの表情が少しずつ変わっていった。",
+          "sourceRef": "ep01-s05-p037"
+        },
+        {
+          "id": "ep01-s05-e043",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「でもな、夜が明ける前に出ていくと、途中の丘から海が見えるんだ。まだ空が暗くてな。水平線のところだけ、細く光ってる」",
+          "sourceRef": "ep01-s05-p038"
+        },
+        {
+          "id": "ep01-s05-e044",
+          "type": "narration",
+          "style": "prose",
+          "text": "彼は両手を広げた。",
+          "sourceRef": "ep01-s05-p039"
+        },
+        {
+          "id": "ep01-s05-e045",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「それがだんだん明るくなって、海の色が変わっていく。あれは、何度見ても飽きねえんだ」",
+          "sourceRef": "ep01-s05-p040"
+        },
+        {
+          "id": "ep01-s05-e046",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢は黙って話を聞いていた。",
+          "sourceRef": "ep01-s05-p041"
+        },
+        {
+          "id": "ep01-s05-e047",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「仲間とくだらねえ話をしながら、竿を出してな。腹が減ったら、持ってきたパンを食う。帰りには港の食堂に寄る」",
+          "sourceRef": "ep01-s05-p042"
+        },
+        {
+          "id": "ep01-s05-e048",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "smile",
+          "text": "「お孫さんとも？」",
+          "sourceRef": "ep01-s05-p043"
+        },
+        {
+          "id": "ep01-s05-e049",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「ああ。あいつ、まだ魚の針もまともにつけられねえんだ」",
+          "sourceRef": "ep01-s05-p044"
+        },
+        {
+          "id": "ep01-s05-e050",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは笑った。",
+          "sourceRef": "ep01-s05-p045"
+        },
+        {
+          "id": "ep01-s05-e051",
+          "type": "narration",
+          "style": "prose",
+          "text": "しかし、その笑顔は長く続かなかった。",
+          "sourceRef": "ep01-s05-p046"
+        },
+        {
+          "id": "ep01-s05-e052",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「今度はもっと大きな魚を釣ろうって、約束してたんだけどな」",
+          "sourceRef": "ep01-s05-p047"
+        },
+        {
+          "id": "ep01-s05-e053",
+          "type": "narration",
+          "style": "prose",
+          "text": "雨音だけが聞こえた。",
+          "sourceRef": "ep01-s05-p048"
+        },
+        {
+          "id": "ep01-s05-e054",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「……守れなかったな」",
+          "sourceRef": "ep01-s05-p049"
+        },
+        {
+          "id": "ep01-s05-e055",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢は、バルドの前に置かれた起動石を眺めた。",
+          "sourceRef": "ep01-s05-p050"
+        },
+        {
+          "id": "ep01-s05-e056",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "serious",
+          "text": "「海に行きたいですか？」",
+          "sourceRef": "ep01-s05-p051"
+        },
+        {
+          "id": "ep01-s05-e057",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「そりゃあ、行きたいさ」",
+          "sourceRef": "ep01-s05-p052"
+        },
+        {
+          "id": "ep01-s05-e058",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "serious",
+          "text": "「今も？」",
+          "sourceRef": "ep01-s05-p053"
+        },
+        {
+          "id": "ep01-s05-e059",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドはしばらく黙っていた。",
+          "sourceRef": "ep01-s05-p054"
+        },
+        {
+          "id": "ep01-s05-e060",
+          "type": "narration",
+          "style": "prose",
+          "text": "やがて、小さく頷いた。",
+          "sourceRef": "ep01-s05-p055"
+        },
+        {
+          "id": "ep01-s05-e061",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「ああ」",
+          "sourceRef": "ep01-s05-p056"
+        },
+        {
+          "id": "ep01-s05-e062",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢はそれ以上、何も尋ねなかった。",
+          "sourceRef": "ep01-s05-p057"
+        }
+      ]
+    },
+    "ep01-s06": {
+      "sceneId": "ep01-s06",
+      "episodeId": "ep01",
+      "locationId": "guild",
+      "events": [
+        {
+          "id": "ep01-s06-e001",
+          "type": "background",
+          "assetId": "bg_guild_interior",
+          "locationId": "guild",
+          "ambient": "guild_dusk"
+        },
+        {
+          "id": "ep01-s06-e002",
+          "type": "narration",
+          "style": "prose",
+          "text": "その夜、僕はギルドに残っていた。",
+          "sourceRef": "ep01-s06-p001"
+        },
+        {
+          "id": "ep01-s06-e003",
+          "type": "narration",
+          "style": "prose",
+          "text": "机の上には、これまで集めた資料が散らばっていた。",
+          "sourceRef": "ep01-s06-p002"
+        },
+        {
+          "id": "ep01-s06-e004",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導車の設計図。",
+          "sourceRef": "ep01-s06-p003"
+        },
+        {
+          "id": "ep01-s06-e005",
+          "type": "narration",
+          "style": "prose",
+          "text": "治癒術師からの手紙。",
+          "sourceRef": "ep01-s06-p004"
+        },
+        {
+          "id": "ep01-s06-e006",
+          "type": "narration",
+          "style": "prose",
+          "text": "練習の記録。",
+          "sourceRef": "ep01-s06-p005"
+        },
+        {
+          "id": "ep01-s06-e007",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導技師の見積書。",
+          "sourceRef": "ep01-s06-p006"
+        },
+        {
+          "id": "ep01-s06-e008",
+          "type": "narration",
+          "style": "prose",
+          "text": "そして、バルドの家で聞いた話。",
+          "sourceRef": "ep01-s06-p007"
+        },
+        {
+          "id": "ep01-s06-e009",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は新しい紙を取り出した。",
+          "sourceRef": "ep01-s06-p008"
+        },
+        {
+          "id": "ep01-s06-e010",
+          "type": "narration",
+          "style": "prose",
+          "text": "そこに、一つずつ書いていった。",
+          "sourceRef": "ep01-s06-p009"
+        },
+        {
+          "id": "ep01-s06-e011",
+          "type": "narration",
+          "style": "prose",
+          "text": "海。",
+          "sourceRef": "ep01-s06-p010"
+        },
+        {
+          "id": "ep01-s06-e012",
+          "type": "narration",
+          "style": "prose",
+          "text": "釣り。",
+          "sourceRef": "ep01-s06-p011"
+        },
+        {
+          "id": "ep01-s06-e013",
+          "type": "narration",
+          "style": "prose",
+          "text": "孫。",
+          "sourceRef": "ep01-s06-p012"
+        },
+        {
+          "id": "ep01-s06-e014",
+          "type": "narration",
+          "style": "prose",
+          "text": "仲間。",
+          "sourceRef": "ep01-s06-p013"
+        },
+        {
+          "id": "ep01-s06-e015",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導車。",
+          "sourceRef": "ep01-s06-p014"
+        },
+        {
+          "id": "ep01-s06-e016",
+          "type": "narration",
+          "style": "prose",
+          "text": "どれも、バルドにとって大切なものだった。",
+          "sourceRef": "ep01-s06-p015"
+        },
+        {
+          "id": "ep01-s06-e017",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕はずっと、そのうちの一つだけを取り戻そうとしていた。",
+          "sourceRef": "ep01-s06-p016"
+        },
+        {
+          "id": "ep01-s06-e018",
+          "type": "character",
+          "characterId": "receptionist",
+          "position": "center",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s06-e019",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢が隣に座った。",
+          "sourceRef": "ep01-s06-p017"
+        },
+        {
+          "id": "ep01-s06-e020",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "normal",
+          "text": "「何を考えているんです？」",
+          "sourceRef": "ep01-s06-p018"
+        },
+        {
+          "id": "ep01-s06-e021",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "serious",
+          "text": "「バルドさんのことです」",
+          "sourceRef": "ep01-s06-p019"
+        },
+        {
+          "id": "ep01-s06-e022",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "normal",
+          "text": "「そうですか」",
+          "sourceRef": "ep01-s06-p020"
+        },
+        {
+          "id": "ep01-s06-e023",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "confused",
+          "text": "「魔導車に乗れないと、海に行けないんでしょうか」",
+          "sourceRef": "ep01-s06-p021"
+        },
+        {
+          "id": "ep01-s06-e024",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢は答えず、棚から街の地図を取り出した。",
+          "sourceRef": "ep01-s06-p022"
+        },
+        {
+          "id": "ep01-s06-e025",
+          "type": "narration",
+          "style": "prose",
+          "text": "机の上に広げる。",
+          "sourceRef": "ep01-s06-p023"
+        },
+        {
+          "id": "ep01-s06-e026",
+          "type": "narration",
+          "style": "prose",
+          "text": "街道。運河。港。小さな村々。",
+          "sourceRef": "ep01-s06-p024"
+        },
+        {
+          "id": "ep01-s06-e027",
+          "type": "narration",
+          "style": "prose",
+          "text": "南の端には、白い灯台の印が描かれていた。",
+          "sourceRef": "ep01-s06-p025"
+        },
+        {
+          "id": "ep01-s06-e028",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "smile",
+          "text": "「さて、ここからどうしましょうか」",
+          "sourceRef": "ep01-s06-p026"
+        },
+        {
+          "id": "ep01-s06-e029",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は地図を眺めた。",
+          "sourceRef": "ep01-s06-p027"
+        },
+        {
+          "id": "ep01-s06-e030",
+          "type": "narration",
+          "style": "prose",
+          "text": "港へ向かう乗合魔導車がある。",
+          "sourceRef": "ep01-s06-p028"
+        },
+        {
+          "id": "ep01-s06-e031",
+          "type": "narration",
+          "style": "prose",
+          "text": "近くまで運河を利用する方法もある。",
+          "sourceRef": "ep01-s06-p029"
+        },
+        {
+          "id": "ep01-s06-e032",
+          "type": "narration",
+          "style": "prose",
+          "text": "釣り仲間がいる。",
+          "sourceRef": "ep01-s06-p030"
+        },
+        {
+          "id": "ep01-s06-e033",
+          "type": "narration",
+          "style": "prose",
+          "text": "道具を調整してくれる魔導技師もいる。",
+          "sourceRef": "ep01-s06-p031"
+        },
+        {
+          "id": "ep01-s06-e034",
+          "type": "narration",
+          "style": "prose",
+          "text": "そして、海へ行きたがっている少年がいる。",
+          "sourceRef": "ep01-s06-p032"
+        },
+        {
+          "id": "ep01-s06-e035",
+          "type": "narration",
+          "style": "prose",
+          "text": "何もかも失われたわけではなかった。",
+          "sourceRef": "ep01-s06-p033"
+        },
+        {
+          "id": "ep01-s06-e036",
+          "type": "character",
+          "characterId": "receptionist",
+          "visible": false
+        },
+        {
+          "id": "ep01-s06-e037",
+          "type": "background",
+          "assetId": "bg_baldo_home",
+          "locationId": "residential",
+          "ambient": null
+        },
+        {
+          "id": "ep01-s06-e038",
+          "type": "character",
+          "characterId": "baldo",
+          "position": "center",
+          "expression": "confused",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s06-e039",
+          "type": "narration",
+          "style": "prose",
+          "text": "翌日、僕はバルドの家を訪れた。",
+          "sourceRef": "ep01-s06-p034"
+        },
+        {
+          "id": "ep01-s06-e040",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "normal",
+          "text": "「海へ行く方法を、一緒に考えてみませんか？」",
+          "sourceRef": "ep01-s06-p035"
+        },
+        {
+          "id": "ep01-s06-e041",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは怪訝そうな顔をした。",
+          "sourceRef": "ep01-s06-p036"
+        },
+        {
+          "id": "ep01-s06-e042",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "confused",
+          "text": "「車はどうするんだ」",
+          "sourceRef": "ep01-s06-p037"
+        },
+        {
+          "id": "ep01-s06-e043",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "serious",
+          "text": "「運転のことは、これからも必要な人たちと相談していきましょう。でも、海へ行くことまで、それを待つ必要はないんじゃないかと思って」",
+          "sourceRef": "ep01-s06-p038"
+        },
+        {
+          "id": "ep01-s06-e044",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "confused",
+          "text": "「人に乗せてもらえっていうのか」",
+          "sourceRef": "ep01-s06-p039"
+        },
+        {
+          "id": "ep01-s06-e045",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "normal",
+          "text": "「それも一つの方法です」",
+          "sourceRef": "ep01-s06-p040"
+        },
+        {
+          "id": "ep01-s06-e046",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "angry",
+          "text": "「情けねえだろ」",
+          "sourceRef": "ep01-s06-p041"
+        },
+        {
+          "id": "ep01-s06-e047",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは吐き捨てるように言った。",
+          "sourceRef": "ep01-s06-p042"
+        },
+        {
+          "id": "ep01-s06-e048",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「今までは俺がみんなを乗せていたんだ。それが今じゃ、迎えに来てもらわなきゃどこにも行けねえ」",
+          "sourceRef": "ep01-s06-p043"
+        },
+        {
+          "id": "ep01-s06-e049",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕には、返す言葉がなかった。",
+          "sourceRef": "ep01-s06-p044"
+        },
+        {
+          "id": "ep01-s06-e050",
+          "type": "narration",
+          "style": "prose",
+          "text": "そのとき、玄関から声がした。",
+          "sourceRef": "ep01-s06-p045"
+        },
+        {
+          "id": "ep01-s06-e051",
+          "type": "character",
+          "characterId": "baldo",
+          "position": "left",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s06-e052",
+          "type": "character",
+          "characterId": "fishing_friend",
+          "position": "right",
+          "expression": "smile",
+          "visible": true,
+          "priority": 2
+        },
+        {
+          "id": "ep01-s06-e053",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "smile",
+          "text": "「いるか、バルド！」",
+          "sourceRef": "ep01-s06-p046"
+        },
+        {
+          "id": "ep01-s06-e054",
+          "type": "narration",
+          "style": "prose",
+          "text": "入ってきたのは、背の高い老人だった。",
+          "sourceRef": "ep01-s06-p047"
+        },
+        {
+          "id": "ep01-s06-e055",
+          "type": "narration",
+          "style": "prose",
+          "text": "長年の釣り仲間だという。",
+          "sourceRef": "ep01-s06-p048"
+        },
+        {
+          "id": "ep01-s06-e056",
+          "type": "narration",
+          "style": "prose",
+          "text": "手には魚の入った籠を持っていた。",
+          "sourceRef": "ep01-s06-p049"
+        },
+        {
+          "id": "ep01-s06-e057",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「また魚なんか持ってきやがって」",
+          "sourceRef": "ep01-s06-p050"
+        },
+        {
+          "id": "ep01-s06-e058",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "smile",
+          "text": "「お前が来ねえから、釣れすぎちまってな」",
+          "sourceRef": "ep01-s06-p051"
+        },
+        {
+          "id": "ep01-s06-e059",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「嘘つけ」",
+          "sourceRef": "ep01-s06-p052"
+        },
+        {
+          "id": "ep01-s06-e060",
+          "type": "narration",
+          "style": "prose",
+          "text": "二人はしばらく、昔のように悪態をつき合っていた。",
+          "sourceRef": "ep01-s06-p053"
+        },
+        {
+          "id": "ep01-s06-e061",
+          "type": "narration",
+          "style": "prose",
+          "text": "やがて、釣り仲間が言った。",
+          "sourceRef": "ep01-s06-p054"
+        },
+        {
+          "id": "ep01-s06-e062",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "smile",
+          "text": "「来週、岬に行くんだ。お前も来るか？」",
+          "sourceRef": "ep01-s06-p055"
+        },
+        {
+          "id": "ep01-s06-e063",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "sad",
+          "text": "「……行かねえよ」",
+          "sourceRef": "ep01-s06-p056"
+        },
+        {
+          "id": "ep01-s06-e064",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "normal",
+          "text": "「そうか」",
+          "sourceRef": "ep01-s06-p057"
+        },
+        {
+          "id": "ep01-s06-e065",
+          "type": "narration",
+          "style": "prose",
+          "text": "釣り仲間は、あっさりと答えた。",
+          "sourceRef": "ep01-s06-p058"
+        },
+        {
+          "id": "ep01-s06-e066",
+          "type": "narration",
+          "style": "prose",
+          "text": "そして魚の籠を置いた。",
+          "sourceRef": "ep01-s06-p059"
+        },
+        {
+          "id": "ep01-s06-e067",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "smile",
+          "text": "「じゃあ、また誘うわ」",
+          "sourceRef": "ep01-s06-p060"
+        },
+        {
+          "id": "ep01-s06-e068",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「おい」",
+          "sourceRef": "ep01-s06-p061"
+        },
+        {
+          "id": "ep01-s06-e069",
+          "type": "narration",
+          "style": "prose",
+          "text": "帰ろうとする友人を、バルドが呼び止めた。",
+          "sourceRef": "ep01-s06-p062"
+        },
+        {
+          "id": "ep01-s06-e070",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "confused",
+          "text": "「なんで、何度も迎えに来るんだ」",
+          "sourceRef": "ep01-s06-p063"
+        },
+        {
+          "id": "ep01-s06-e071",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "confused",
+          "text": "「なんでって？」",
+          "sourceRef": "ep01-s06-p064"
+        },
+        {
+          "id": "ep01-s06-e072",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「俺がいなくたって、釣りくらいできるだろ」",
+          "sourceRef": "ep01-s06-p065"
+        },
+        {
+          "id": "ep01-s06-e073",
+          "type": "narration",
+          "style": "prose",
+          "text": "友人は少し不思議そうな顔をした。",
+          "sourceRef": "ep01-s06-p066"
+        },
+        {
+          "id": "ep01-s06-e074",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "normal",
+          "text": "「魚を釣るだけなら、一人で行くさ」",
+          "sourceRef": "ep01-s06-p067"
+        },
+        {
+          "id": "ep01-s06-e075",
+          "type": "narration",
+          "style": "prose",
+          "text": "そう言って、彼は肩をすくめた。",
+          "sourceRef": "ep01-s06-p068"
+        },
+        {
+          "id": "ep01-s06-e076",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "smile",
+          "text": "「お前と行きたいから誘ってるんだよ」",
+          "sourceRef": "ep01-s06-p069"
+        },
+        {
+          "id": "ep01-s06-e077",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは何も言わなかった。",
+          "sourceRef": "ep01-s06-p070"
+        },
+        {
+          "id": "ep01-s06-e078",
+          "type": "character",
+          "characterId": "fishing_friend",
+          "visible": false
+        },
+        {
+          "id": "ep01-s06-e079",
+          "type": "narration",
+          "style": "prose",
+          "text": "友人は手を振って帰っていった。",
+          "sourceRef": "ep01-s06-p071"
+        },
+        {
+          "id": "ep01-s06-e080",
+          "type": "narration",
+          "style": "prose",
+          "text": "窓の外では、庭の木々が風に揺れていた。",
+          "sourceRef": "ep01-s06-p072"
+        },
+        {
+          "id": "ep01-s06-e081",
+          "type": "narration",
+          "style": "prose",
+          "text": "しばらくして、バルドが呟いた。",
+          "sourceRef": "ep01-s06-p073"
+        },
+        {
+          "id": "ep01-s06-e082",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「あいつの運転、荒いんだよな」",
+          "sourceRef": "ep01-s06-p074"
+        },
+        {
+          "id": "ep01-s06-e083",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は笑った。",
+          "sourceRef": "ep01-s06-p075"
+        },
+        {
+          "id": "ep01-s06-e084",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドも、少し笑った。",
+          "sourceRef": "ep01-s06-p076"
+        },
+        {
+          "id": "ep01-s06-e085",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「……まあ、一度くらいならな」",
+          "sourceRef": "ep01-s06-p077"
+        },
+        {
+          "id": "ep01-s06-e086",
+          "type": "narration",
+          "style": "prose",
+          "text": "それから僕たちは、海へ行く準備を始めた。",
+          "sourceRef": "ep01-s06-p078"
+        },
+        {
+          "id": "ep01-s06-e087",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導技師には、釣り竿を片手でも扱いやすくする工夫を頼んだ。",
+          "sourceRef": "ep01-s06-p079"
+        },
+        {
+          "id": "ep01-s06-e088",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドと友人は、足場の安定した釣り場を選んだ。",
+          "sourceRef": "ep01-s06-p080"
+        },
+        {
+          "id": "ep01-s06-e089",
+          "type": "narration",
+          "style": "prose",
+          "text": "移動の途中で休める場所も、地図を見ながら確認した。",
+          "sourceRef": "ep01-s06-p081"
+        },
+        {
+          "id": "ep01-s06-e090",
+          "type": "character",
+          "characterId": "mira",
+          "position": "right",
+          "expression": "smile",
+          "visible": true,
+          "priority": 2
+        },
+        {
+          "id": "ep01-s06-e091",
+          "type": "narration",
+          "style": "prose",
+          "text": "妻のミラは、少し考えてから言った。",
+          "sourceRef": "ep01-s06-p082"
+        },
+        {
+          "id": "ep01-s06-e092",
+          "type": "dialogue",
+          "speakerId": "mira",
+          "expression": "smile",
+          "text": "「じゃあ、私は久しぶりに妹のところへ行こうかしら」",
+          "sourceRef": "ep01-s06-p083"
+        },
+        {
+          "id": "ep01-s06-e093",
+          "type": "character",
+          "characterId": "mira",
+          "visible": false
+        },
+        {
+          "id": "ep01-s06-e094",
+          "type": "character",
+          "characterId": "noah",
+          "position": "right",
+          "expression": "smile",
+          "visible": true,
+          "priority": 2
+        },
+        {
+          "id": "ep01-s06-e095",
+          "type": "narration",
+          "style": "prose",
+          "text": "ノアは大喜びだった。",
+          "sourceRef": "ep01-s06-p084"
+        },
+        {
+          "id": "ep01-s06-e096",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "smile",
+          "text": "「おじいちゃん！　今度こそ大きい魚、釣ろうね！」",
+          "sourceRef": "ep01-s06-p085"
+        },
+        {
+          "id": "ep01-s06-e097",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは少年の頭に手を置いた。",
+          "sourceRef": "ep01-s06-p086"
+        },
+        {
+          "id": "ep01-s06-e098",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「魚ってのはな、釣ろうと思って釣れるもんじゃねえんだ」",
+          "sourceRef": "ep01-s06-p087"
+        },
+        {
+          "id": "ep01-s06-e099",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "confused",
+          "text": "「じゃあ、どうするの？」",
+          "sourceRef": "ep01-s06-p088"
+        },
+        {
+          "id": "ep01-s06-e100",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「それを教えてやるんだよ」",
+          "sourceRef": "ep01-s06-p089"
+        },
+        {
+          "id": "ep01-s06-e101",
+          "type": "narration",
+          "style": "prose",
+          "text": "その日のバルドは、いつもより長く庭に出ていた。",
+          "sourceRef": "ep01-s06-p090"
+        }
+      ]
+    },
+    "ep01-s07": {
+      "sceneId": "ep01-s07",
+      "episodeId": "ep01",
+      "locationId": "residential",
+      "events": [
+        {
+          "id": "ep01-s07-e001",
+          "type": "background",
+          "assetId": "bg_baldo_home",
+          "locationId": "residential",
+          "ambient": null
+        },
+        {
+          "id": "ep01-s07-e002",
+          "type": "character",
+          "characterId": "baldo",
+          "position": "left",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s07-e003",
+          "type": "character",
+          "characterId": "noah",
+          "position": "right",
+          "expression": "normal",
+          "visible": true,
+          "priority": 2
+        },
+        {
+          "id": "ep01-s07-e004",
+          "type": "narration",
+          "style": "prose",
+          "text": "出発の朝。",
+          "sourceRef": "ep01-s07-p001"
+        },
+        {
+          "id": "ep01-s07-e005",
+          "type": "narration",
+          "style": "prose",
+          "text": "街にはまだ夜の色が残っていた。",
+          "sourceRef": "ep01-s07-p002"
+        },
+        {
+          "id": "ep01-s07-e006",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは厚手の上着を着込み、釣り竿を持って家の前に立っていた。",
+          "sourceRef": "ep01-s07-p003"
+        },
+        {
+          "id": "ep01-s07-e007",
+          "type": "narration",
+          "style": "prose",
+          "text": "ノアは眠そうな目をこすりながら、その隣にいる。",
+          "sourceRef": "ep01-s07-p004"
+        },
+        {
+          "id": "ep01-s07-e008",
+          "type": "narration",
+          "style": "prose",
+          "text": "やがて、街道の向こうから魔導車の光が近づいてきた。",
+          "sourceRef": "ep01-s07-p005"
+        },
+        {
+          "id": "ep01-s07-e009",
+          "type": "character",
+          "characterId": "fishing_friend",
+          "position": "center",
+          "expression": "smile",
+          "visible": true,
+          "priority": 3
+        },
+        {
+          "id": "ep01-s07-e010",
+          "type": "narration",
+          "style": "prose",
+          "text": "友人が窓を開けた。",
+          "sourceRef": "ep01-s07-p006"
+        },
+        {
+          "id": "ep01-s07-e011",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "smile",
+          "text": "「待たせたな！」",
+          "sourceRef": "ep01-s07-p007"
+        },
+        {
+          "id": "ep01-s07-e012",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「遅えよ」",
+          "sourceRef": "ep01-s07-p008"
+        },
+        {
+          "id": "ep01-s07-e013",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "smile",
+          "text": "「まだ約束の時間の前だぞ」",
+          "sourceRef": "ep01-s07-p009"
+        },
+        {
+          "id": "ep01-s07-e014",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「釣りに行く奴は早く来るもんだ」",
+          "sourceRef": "ep01-s07-p010"
+        },
+        {
+          "id": "ep01-s07-e015",
+          "type": "narration",
+          "style": "prose",
+          "text": "友人は笑いながら、助手席の扉を開けた。",
+          "sourceRef": "ep01-s07-p011"
+        },
+        {
+          "id": "ep01-s07-e016",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは一瞬、運転席を見た。",
+          "sourceRef": "ep01-s07-p012"
+        },
+        {
+          "id": "ep01-s07-e017",
+          "type": "narration",
+          "style": "prose",
+          "text": "使い慣れた操作輪。",
+          "sourceRef": "ep01-s07-p013"
+        },
+        {
+          "id": "ep01-s07-e018",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔力計の光。",
+          "sourceRef": "ep01-s07-p014"
+        },
+        {
+          "id": "ep01-s07-e019",
+          "type": "narration",
+          "style": "prose",
+          "text": "起動石を差し込むためのくぼみ。",
+          "sourceRef": "ep01-s07-p015"
+        },
+        {
+          "id": "ep01-s07-e020",
+          "type": "narration",
+          "style": "prose",
+          "text": "長い間、自分が座っていた場所。",
+          "sourceRef": "ep01-s07-p016"
+        },
+        {
+          "id": "ep01-s07-e021",
+          "type": "narration",
+          "style": "prose",
+          "text": "彼は何も言わず、助手席に腰を下ろした。",
+          "sourceRef": "ep01-s07-p017"
+        },
+        {
+          "id": "ep01-s07-e022",
+          "type": "background",
+          "assetId": "bg_canal_town",
+          "locationId": "canal_plaza",
+          "ambient": null
+        },
+        {
+          "id": "ep01-s07-e023",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導車が走り出す。",
+          "sourceRef": "ep01-s07-p018"
+        },
+        {
+          "id": "ep01-s07-e024",
+          "type": "narration",
+          "style": "prose",
+          "text": "石畳の街を抜け、草原を越え、南へと続く街道を進んでいく。",
+          "sourceRef": "ep01-s07-p019"
+        },
+        {
+          "id": "ep01-s07-e025",
+          "type": "narration",
+          "style": "prose",
+          "text": "車内では友人がくだらない話をし、ノアが笑っていた。",
+          "sourceRef": "ep01-s07-p020"
+        },
+        {
+          "id": "ep01-s07-e026",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは時折、運転に口を出した。",
+          "sourceRef": "ep01-s07-p021"
+        },
+        {
+          "id": "ep01-s07-e027",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「そこはもう少し手前から曲がれ」",
+          "sourceRef": "ep01-s07-p022"
+        },
+        {
+          "id": "ep01-s07-e028",
+          "type": "dialogue",
+          "speakerId": "fishing_friend",
+          "expression": "smile",
+          "text": "「うるせえな。今日は俺が運転手だ」",
+          "sourceRef": "ep01-s07-p023"
+        },
+        {
+          "id": "ep01-s07-e029",
+          "type": "narration",
+          "style": "prose",
+          "text": "そんなやり取りを繰り返しているうちに、魔導車は丘の上に差しかかった。",
+          "sourceRef": "ep01-s07-p024"
+        },
+        {
+          "id": "ep01-s07-e030",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは窓の外を見た。",
+          "sourceRef": "ep01-s07-p025"
+        },
+        {
+          "id": "ep01-s07-e031",
+          "type": "background",
+          "assetId": "bg_seaside",
+          "locationId": "sea",
+          "ambient": "seaside"
+        },
+        {
+          "id": "ep01-s07-e032",
+          "type": "narration",
+          "style": "prose",
+          "text": "水平線の向こうが、淡い金色に染まり始めていた。",
+          "sourceRef": "ep01-s07-p026"
+        },
+        {
+          "id": "ep01-s07-e033",
+          "type": "narration",
+          "style": "prose",
+          "text": "海だった。",
+          "sourceRef": "ep01-s07-p027"
+        },
+        {
+          "id": "ep01-s07-e034",
+          "type": "narration",
+          "style": "prose",
+          "text": "暗い青が、少しずつ明るさを増していく。",
+          "sourceRef": "ep01-s07-p028"
+        },
+        {
+          "id": "ep01-s07-e035",
+          "type": "narration",
+          "style": "prose",
+          "text": "遠くには白い灯台が見える。",
+          "sourceRef": "ep01-s07-p029"
+        },
+        {
+          "id": "ep01-s07-e036",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "smile",
+          "text": "「おじいちゃん！　海だよ！」",
+          "sourceRef": "ep01-s07-p030"
+        },
+        {
+          "id": "ep01-s07-e037",
+          "type": "narration",
+          "style": "prose",
+          "text": "ノアが身を乗り出した。",
+          "sourceRef": "ep01-s07-p031"
+        },
+        {
+          "id": "ep01-s07-e038",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「……ああ」",
+          "sourceRef": "ep01-s07-p032"
+        },
+        {
+          "id": "ep01-s07-e039",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは窓を少し開けた。",
+          "sourceRef": "ep01-s07-p033"
+        },
+        {
+          "id": "ep01-s07-e040",
+          "type": "narration",
+          "style": "prose",
+          "text": "潮の匂いがした。",
+          "sourceRef": "ep01-s07-p034"
+        },
+        {
+          "id": "ep01-s07-e041",
+          "type": "narration",
+          "style": "prose",
+          "text": "目を閉じると、これまで何度も通ってきた朝の記憶が蘇った。",
+          "sourceRef": "ep01-s07-p035"
+        },
+        {
+          "id": "ep01-s07-e042",
+          "type": "narration",
+          "style": "prose",
+          "text": "初めて自分の魔導車を買った日。",
+          "sourceRef": "ep01-s07-p036"
+        },
+        {
+          "id": "ep01-s07-e043",
+          "type": "narration",
+          "style": "prose",
+          "text": "妻と二人で海へ来た日。",
+          "sourceRef": "ep01-s07-p037"
+        },
+        {
+          "id": "ep01-s07-e044",
+          "type": "narration",
+          "style": "prose",
+          "text": "仲間と夜が明けるまで語り合った日。",
+          "sourceRef": "ep01-s07-p038"
+        },
+        {
+          "id": "ep01-s07-e045",
+          "type": "narration",
+          "style": "prose",
+          "text": "小さな孫に、初めて釣り竿を握らせた日。",
+          "sourceRef": "ep01-s07-p039"
+        },
+        {
+          "id": "ep01-s07-e046",
+          "type": "narration",
+          "style": "prose",
+          "text": "もう戻れない時間だった。",
+          "sourceRef": "ep01-s07-p040"
+        },
+        {
+          "id": "ep01-s07-e047",
+          "type": "narration",
+          "style": "prose",
+          "text": "今日もまた、あの頃とは違う一日だった。",
+          "sourceRef": "ep01-s07-p041"
+        },
+        {
+          "id": "ep01-s07-e048",
+          "type": "narration",
+          "style": "prose",
+          "text": "けれど、潮風は変わらなかった。",
+          "sourceRef": "ep01-s07-p042"
+        },
+        {
+          "id": "ep01-s07-e049",
+          "type": "narration",
+          "style": "prose",
+          "text": "岬に着くと、バルドはゆっくりと魔導車を降りた。",
+          "sourceRef": "ep01-s07-p043"
+        },
+        {
+          "id": "ep01-s07-e050",
+          "type": "narration",
+          "style": "prose",
+          "text": "久しぶりの海だった。",
+          "sourceRef": "ep01-s07-p044"
+        },
+        {
+          "id": "ep01-s07-e051",
+          "type": "narration",
+          "style": "prose",
+          "text": "歩く速度は以前より遅い。",
+          "sourceRef": "ep01-s07-p045"
+        },
+        {
+          "id": "ep01-s07-e052",
+          "type": "narration",
+          "style": "prose",
+          "text": "道具を運ぶにも、友人の手を借りた。",
+          "sourceRef": "ep01-s07-p046"
+        },
+        {
+          "id": "ep01-s07-e053",
+          "type": "narration",
+          "style": "prose",
+          "text": "昔なら一人でできたことに、ずいぶん時間がかかった。",
+          "sourceRef": "ep01-s07-p047"
+        },
+        {
+          "id": "ep01-s07-e054",
+          "type": "narration",
+          "style": "prose",
+          "text": "それでも、海辺に椅子を置き、釣り竿を手にした。",
+          "sourceRef": "ep01-s07-p048"
+        },
+        {
+          "id": "ep01-s07-e055",
+          "type": "narration",
+          "style": "prose",
+          "text": "魔導技師が作ってくれた固定具のおかげで、竿は以前より扱いやすくなっていた。",
+          "sourceRef": "ep01-s07-p049"
+        },
+        {
+          "id": "ep01-s07-e056",
+          "type": "narration",
+          "style": "prose",
+          "text": "ノアが隣に座った。",
+          "sourceRef": "ep01-s07-p050"
+        },
+        {
+          "id": "ep01-s07-e057",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "confused",
+          "text": "「おじいちゃん、どうやるの？」",
+          "sourceRef": "ep01-s07-p051"
+        },
+        {
+          "id": "ep01-s07-e058",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「まず、糸をこうしてだな」",
+          "sourceRef": "ep01-s07-p052"
+        },
+        {
+          "id": "ep01-s07-e059",
+          "type": "narration",
+          "style": "prose",
+          "text": "少年は何度も失敗した。",
+          "sourceRef": "ep01-s07-p053"
+        },
+        {
+          "id": "ep01-s07-e060",
+          "type": "narration",
+          "style": "prose",
+          "text": "糸は絡まり、餌は落ち、針はうまく結べなかった。",
+          "sourceRef": "ep01-s07-p054"
+        },
+        {
+          "id": "ep01-s07-e061",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドはそのたびに、ゆっくりと教えた。",
+          "sourceRef": "ep01-s07-p055"
+        },
+        {
+          "id": "ep01-s07-e062",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「焦るな。魚は逃げても、海は逃げねえから」",
+          "sourceRef": "ep01-s07-p056"
+        },
+        {
+          "id": "ep01-s07-e063",
+          "type": "narration",
+          "style": "prose",
+          "text": "昼近くになった頃、ノアの竿が大きくしなった。",
+          "sourceRef": "ep01-s07-p057"
+        },
+        {
+          "id": "ep01-s07-e064",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "surprised",
+          "text": "「おじいちゃん！　来た！　来たよ！」",
+          "sourceRef": "ep01-s07-p058"
+        },
+        {
+          "id": "ep01-s07-e065",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「慌てるな！　ゆっくり巻け！」",
+          "sourceRef": "ep01-s07-p059"
+        },
+        {
+          "id": "ep01-s07-e066",
+          "type": "character",
+          "characterId": "fishing_friend",
+          "position": "center",
+          "expression": "smile",
+          "visible": true,
+          "priority": 3
+        },
+        {
+          "id": "ep01-s07-e067",
+          "type": "narration",
+          "style": "prose",
+          "text": "友人も駆け寄った。",
+          "sourceRef": "ep01-s07-p060"
+        },
+        {
+          "id": "ep01-s07-e068",
+          "type": "narration",
+          "style": "prose",
+          "text": "三人がかりで引き上げた魚は、驚くほど小さかった。",
+          "sourceRef": "ep01-s07-p061"
+        },
+        {
+          "id": "ep01-s07-e069",
+          "type": "narration",
+          "style": "prose",
+          "text": "ノアは、それを宝物のように掲げた。",
+          "sourceRef": "ep01-s07-p062"
+        },
+        {
+          "id": "ep01-s07-e070",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは声を上げて笑った。",
+          "sourceRef": "ep01-s07-p063"
+        },
+        {
+          "id": "ep01-s07-e071",
+          "type": "narration",
+          "style": "prose",
+          "text": "腹を抱えて、涙が出るほど笑った。",
+          "sourceRef": "ep01-s07-p064"
+        },
+        {
+          "id": "ep01-s07-e072",
+          "type": "narration",
+          "style": "prose",
+          "text": "こんなふうに笑ったのは、いつ以来だっただろう。",
+          "sourceRef": "ep01-s07-p065"
+        },
+        {
+          "id": "ep01-s07-e073",
+          "type": "narration",
+          "style": "prose",
+          "text": "魚を逃がした後、ノアはもう一度、釣り糸を海へ垂らした。",
+          "sourceRef": "ep01-s07-p066"
+        },
+        {
+          "id": "ep01-s07-e074",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "smile",
+          "text": "「ねえ、おじいちゃん」",
+          "sourceRef": "ep01-s07-p067"
+        },
+        {
+          "id": "ep01-s07-e075",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「なんだ」",
+          "sourceRef": "ep01-s07-p068"
+        },
+        {
+          "id": "ep01-s07-e076",
+          "type": "dialogue",
+          "speakerId": "noah",
+          "expression": "smile",
+          "text": "「また来ようね」",
+          "sourceRef": "ep01-s07-p069"
+        },
+        {
+          "id": "ep01-s07-e077",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは海を眺めた。",
+          "sourceRef": "ep01-s07-p070"
+        },
+        {
+          "id": "ep01-s07-e078",
+          "type": "narration",
+          "style": "prose",
+          "text": "自分で魔導車を運転して来たわけではない。",
+          "sourceRef": "ep01-s07-p071"
+        },
+        {
+          "id": "ep01-s07-e079",
+          "type": "narration",
+          "style": "prose",
+          "text": "誰かに乗せてもらい、荷物を運んでもらい、道具にも工夫が必要だった。",
+          "sourceRef": "ep01-s07-p072"
+        },
+        {
+          "id": "ep01-s07-e080",
+          "type": "narration",
+          "style": "prose",
+          "text": "それでも。",
+          "sourceRef": "ep01-s07-p073"
+        },
+        {
+          "id": "ep01-s07-e081",
+          "type": "narration",
+          "style": "prose",
+          "text": "目の前には、海があった。",
+          "sourceRef": "ep01-s07-p074"
+        },
+        {
+          "id": "ep01-s07-e082",
+          "type": "narration",
+          "style": "prose",
+          "text": "隣には、孫がいた。",
+          "sourceRef": "ep01-s07-p075"
+        },
+        {
+          "id": "ep01-s07-e083",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「……そうだな」",
+          "sourceRef": "ep01-s07-p076"
+        },
+        {
+          "id": "ep01-s07-e084",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは、静かに答えた。",
+          "sourceRef": "ep01-s07-p077"
+        },
+        {
+          "id": "ep01-s07-e085",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「また来よう」",
+          "sourceRef": "ep01-s07-p078"
+        }
+      ]
+    },
+    "ep01-s08": {
+      "sceneId": "ep01-s08",
+      "episodeId": "ep01",
+      "locationId": "guild",
+      "events": [
+        {
+          "id": "ep01-s08-e001",
+          "type": "background",
+          "assetId": "bg_guild_interior",
+          "locationId": "guild",
+          "ambient": "guild_dusk"
+        },
+        {
+          "id": "ep01-s08-e002",
+          "type": "character",
+          "characterId": "receptionist",
+          "position": "left",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s08-e003",
+          "type": "character",
+          "characterId": "baldo",
+          "position": "right",
+          "expression": "smile",
+          "visible": true,
+          "priority": 2
+        },
+        {
+          "id": "ep01-s08-e004",
+          "type": "narration",
+          "style": "prose",
+          "text": "数日後、バルドがギルドを訪れた。",
+          "sourceRef": "ep01-s08-p001"
+        },
+        {
+          "id": "ep01-s08-e005",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「おう、新米」",
+          "sourceRef": "ep01-s08-p002"
+        },
+        {
+          "id": "ep01-s08-e006",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "smile",
+          "text": "「バルドさん！」",
+          "sourceRef": "ep01-s08-p003"
+        },
+        {
+          "id": "ep01-s08-e007",
+          "type": "narration",
+          "style": "prose",
+          "text": "以前と変わらず、杖をついていた。",
+          "sourceRef": "ep01-s08-p004"
+        },
+        {
+          "id": "ep01-s08-e008",
+          "type": "narration",
+          "style": "prose",
+          "text": "左足を引きずる歩き方も、そのままだった。",
+          "sourceRef": "ep01-s08-p005"
+        },
+        {
+          "id": "ep01-s08-e009",
+          "type": "narration",
+          "style": "prose",
+          "text": "けれど、どこか雰囲気が違っていた。",
+          "sourceRef": "ep01-s08-p006"
+        },
+        {
+          "id": "ep01-s08-e010",
+          "type": "narration",
+          "style": "prose",
+          "text": "彼は椅子に座ると、革袋から小さな白い貝殻を取り出した。",
+          "sourceRef": "ep01-s08-p007"
+        },
+        {
+          "id": "ep01-s08-e011",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「土産だ」",
+          "sourceRef": "ep01-s08-p008"
+        },
+        {
+          "id": "ep01-s08-e012",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は貝殻を受け取った。",
+          "sourceRef": "ep01-s08-p009"
+        },
+        {
+          "id": "ep01-s08-e013",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "normal",
+          "text": "「海は、どうでしたか？」",
+          "sourceRef": "ep01-s08-p010"
+        },
+        {
+          "id": "ep01-s08-e014",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「魚はほとんど釣れなかった」",
+          "sourceRef": "ep01-s08-p011"
+        },
+        {
+          "id": "ep01-s08-e015",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "confused",
+          "text": "「そうですか」",
+          "sourceRef": "ep01-s08-p012"
+        },
+        {
+          "id": "ep01-s08-e016",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「あいつの運転は相変わらず下手だったしな。帰りは腰も痛くなった」",
+          "sourceRef": "ep01-s08-p013"
+        },
+        {
+          "id": "ep01-s08-e017",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドは笑った。",
+          "sourceRef": "ep01-s08-p014"
+        },
+        {
+          "id": "ep01-s08-e018",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「でも、まあ……悪くなかったよ」",
+          "sourceRef": "ep01-s08-p015"
+        },
+        {
+          "id": "ep01-s08-e019",
+          "type": "narration",
+          "style": "prose",
+          "text": "そして、少し照れくさそうに続けた。",
+          "sourceRef": "ep01-s08-p016"
+        },
+        {
+          "id": "ep01-s08-e020",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「次はな、孫に仕掛けの作り方を教えてやろうと思ってるんだ。あいつ、自分の釣り道具が欲しいって言うもんだから」",
+          "sourceRef": "ep01-s08-p017"
+        },
+        {
+          "id": "ep01-s08-e021",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "smile",
+          "text": "「いいですね」",
+          "sourceRef": "ep01-s08-p018"
+        },
+        {
+          "id": "ep01-s08-e022",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "serious",
+          "text": "「車のことも、まだ諦めたわけじゃねえぞ」",
+          "sourceRef": "ep01-s08-p019"
+        },
+        {
+          "id": "ep01-s08-e023",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "normal",
+          "text": "「はい」",
+          "sourceRef": "ep01-s08-p020"
+        },
+        {
+          "id": "ep01-s08-e024",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "normal",
+          "text": "「いつか、また乗れるかもしれねえからな」",
+          "sourceRef": "ep01-s08-p021"
+        },
+        {
+          "id": "ep01-s08-e025",
+          "type": "narration",
+          "style": "prose",
+          "text": "バルドはポケットから青い起動石を取り出した。",
+          "sourceRef": "ep01-s08-p022"
+        },
+        {
+          "id": "ep01-s08-e026",
+          "type": "narration",
+          "style": "prose",
+          "text": "以前と同じ、古びた石だった。",
+          "sourceRef": "ep01-s08-p023"
+        },
+        {
+          "id": "ep01-s08-e027",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「でも、乗れるようになるまで、ずっと家で待ってる必要もねえんだよな」",
+          "sourceRef": "ep01-s08-p024"
+        },
+        {
+          "id": "ep01-s08-e028",
+          "type": "narration",
+          "style": "prose",
+          "text": "そう言って、起動石を再びポケットにしまった。",
+          "sourceRef": "ep01-s08-p025"
+        },
+        {
+          "id": "ep01-s08-e029",
+          "type": "dialogue",
+          "speakerId": "baldo",
+          "expression": "smile",
+          "text": "「じゃあな、新米。また来るよ」",
+          "sourceRef": "ep01-s08-p026"
+        },
+        {
+          "id": "ep01-s08-e030",
+          "type": "sound",
+          "assetId": "se_door"
+        },
+        {
+          "id": "ep01-s08-e031",
+          "type": "character",
+          "characterId": "baldo",
+          "visible": false
+        },
+        {
+          "id": "ep01-s08-e032",
+          "type": "character",
+          "characterId": "receptionist",
+          "position": "center",
+          "expression": "normal",
+          "visible": true,
+          "priority": 1
+        },
+        {
+          "id": "ep01-s08-e033",
+          "type": "narration",
+          "style": "prose",
+          "text": "扉が閉まり、ギルドは静かになった。",
+          "sourceRef": "ep01-s08-p027"
+        },
+        {
+          "id": "ep01-s08-e034",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は帳簿を開いた。",
+          "sourceRef": "ep01-s08-p028"
+        },
+        {
+          "id": "ep01-s08-e035",
+          "type": "narration",
+          "style": "prose",
+          "text": "最初に書いた依頼内容が目に入った。",
+          "sourceRef": "ep01-s08-p029"
+        },
+        {
+          "id": "ep01-s08-e036",
+          "type": "narration",
+          "style": "inscription",
+          "text": "『魔導車の運転再開』",
+          "sourceRef": "ep01-s08-p030"
+        },
+        {
+          "id": "ep01-s08-e037",
+          "type": "narration",
+          "style": "prose",
+          "text": "結局、バルドは魔導車を運転できるようにはならなかった。",
+          "sourceRef": "ep01-s08-p031"
+        },
+        {
+          "id": "ep01-s08-e038",
+          "type": "narration",
+          "style": "prose",
+          "text": "依頼を達成したとは言えない。",
+          "sourceRef": "ep01-s08-p032"
+        },
+        {
+          "id": "ep01-s08-e039",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は達成と未達成、どちらの欄にも印をつけることができなかった。",
+          "sourceRef": "ep01-s08-p033"
+        },
+        {
+          "id": "ep01-s08-e040",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "normal",
+          "text": "「何を悩んでいるんです？」",
+          "sourceRef": "ep01-s08-p034"
+        },
+        {
+          "id": "ep01-s08-e041",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢が尋ねた。",
+          "sourceRef": "ep01-s08-p035"
+        },
+        {
+          "id": "ep01-s08-e042",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "confused",
+          "text": "「結局、僕たちはあの人の依頼を叶えられたんでしょうか」",
+          "sourceRef": "ep01-s08-p036"
+        },
+        {
+          "id": "ep01-s08-e043",
+          "type": "narration",
+          "style": "prose",
+          "text": "彼女は帳簿を覗き込んだ。",
+          "sourceRef": "ep01-s08-p037"
+        },
+        {
+          "id": "ep01-s08-e044",
+          "type": "narration",
+          "style": "prose",
+          "text": "そして、机の上に置かれた小さな貝殻を手に取った。",
+          "sourceRef": "ep01-s08-p038"
+        },
+        {
+          "id": "ep01-s08-e045",
+          "type": "narration",
+          "style": "prose",
+          "text": "窓から差し込む光にかざすと、貝殻の内側が淡く輝いた。",
+          "sourceRef": "ep01-s08-p039"
+        },
+        {
+          "id": "ep01-s08-e046",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "smile",
+          "text": "「どうでしょうね」",
+          "sourceRef": "ep01-s08-p040"
+        },
+        {
+          "id": "ep01-s08-e047",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢は貝殻を机に戻し、窓の外を眺めた。",
+          "sourceRef": "ep01-s08-p041"
+        },
+        {
+          "id": "ep01-s08-e048",
+          "type": "dialogue",
+          "speakerId": "receptionist",
+          "expression": "smile",
+          "text": "「まだ、つづきがありますから」",
+          "sourceRef": "ep01-s08-p042"
+        },
+        {
+          "id": "ep01-s08-e049",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕はもう一度、帳簿に目を落とした。",
+          "sourceRef": "ep01-s08-p043"
+        },
+        {
+          "id": "ep01-s08-e050",
+          "type": "narration",
+          "style": "prose",
+          "text": "依頼内容の下に、新しい一行を書き加えた。",
+          "sourceRef": "ep01-s08-p044"
+        },
+        {
+          "id": "ep01-s08-e051",
+          "type": "narration",
+          "style": "inscription",
+          "text": "『次の予定――孫に釣りの仕掛けを教えること』",
+          "sourceRef": "ep01-s08-p045"
+        },
+        {
+          "id": "ep01-s08-e052",
+          "type": "narration",
+          "style": "prose",
+          "text": "それから帳簿を閉じた。",
+          "sourceRef": "ep01-s08-p046"
+        },
+        {
+          "id": "ep01-s08-e053",
+          "type": "narration",
+          "style": "prose",
+          "text": "窓の外では、人々が行き交っている。",
+          "sourceRef": "ep01-s08-p047"
+        },
+        {
+          "id": "ep01-s08-e054",
+          "type": "narration",
+          "style": "prose",
+          "text": "仕事へ向かう者。",
+          "sourceRef": "ep01-s08-p048"
+        },
+        {
+          "id": "ep01-s08-e055",
+          "type": "narration",
+          "style": "prose",
+          "text": "家族のもとへ帰る者。",
+          "sourceRef": "ep01-s08-p049"
+        },
+        {
+          "id": "ep01-s08-e056",
+          "type": "narration",
+          "style": "prose",
+          "text": "重い荷物を運ぶ者。",
+          "sourceRef": "ep01-s08-p050"
+        },
+        {
+          "id": "ep01-s08-e057",
+          "type": "narration",
+          "style": "prose",
+          "text": "誰かの手を借りながら歩く者。",
+          "sourceRef": "ep01-s08-p051"
+        },
+        {
+          "id": "ep01-s08-e058",
+          "type": "narration",
+          "style": "prose",
+          "text": "それぞれに、僕の知らない昨日がある。",
+          "sourceRef": "ep01-s08-p052"
+        },
+        {
+          "id": "ep01-s08-e059",
+          "type": "narration",
+          "style": "prose",
+          "text": "そして、僕の知らない明日がある。",
+          "sourceRef": "ep01-s08-p053"
+        },
+        {
+          "id": "ep01-s08-e060",
+          "type": "narration",
+          "style": "prose",
+          "text": "机の上の小さな貝殻から、かすかに潮の匂いがした。",
+          "sourceRef": "ep01-s08-p054"
+        },
+        {
+          "id": "ep01-s08-e061",
+          "type": "sound",
+          "assetId": "se_door"
+        },
+        {
+          "id": "ep01-s08-e062",
+          "type": "narration",
+          "style": "prose",
+          "text": "そのとき、ギルドの扉を叩く音がした。",
+          "sourceRef": "ep01-s08-p055"
+        },
+        {
+          "id": "ep01-s08-e063",
+          "type": "dialogue",
+          "speakerId": "visitor",
+          "expression": "normal",
+          "text": "「ごめんください。ここは、暮らしの相談を聞いてくれるところでしょうか？」",
+          "sourceRef": "ep01-s08-p056"
+        },
+        {
+          "id": "ep01-s08-e064",
+          "type": "narration",
+          "style": "prose",
+          "text": "受付嬢が僕を見た。",
+          "sourceRef": "ep01-s08-p057"
+        },
+        {
+          "id": "ep01-s08-e065",
+          "type": "narration",
+          "style": "prose",
+          "text": "僕は椅子から立ち上がった。",
+          "sourceRef": "ep01-s08-p058"
+        },
+        {
+          "id": "ep01-s08-e066",
+          "type": "dialogue",
+          "speakerId": "protagonist",
+          "expression": "smile",
+          "text": "「はい。どうぞ、お入りください」",
+          "sourceRef": "ep01-s08-p059"
+        },
+        {
+          "id": "ep01-s08-e067",
+          "type": "narration",
+          "style": "prose",
+          "text": "扉を開ける。",
+          "sourceRef": "ep01-s08-p060"
+        },
+        {
+          "id": "ep01-s08-e068",
+          "type": "narration",
+          "style": "prose",
+          "text": "そこには、まだ僕の知らない誰かの人生があった。",
+          "sourceRef": "ep01-s08-p061"
+        },
+        {
+          "id": "ep01-s08-e069",
+          "type": "narration",
+          "style": "prose",
+          "text": "**第1話「もう一度、海へ。」　了**",
+          "sourceRef": "ep01-s08-p062"
+        },
+        {
+          "id": "ep01-s08-e070",
+          "type": "episodeEnd",
+          "episodeId": "ep01"
+        }
+      ]
+    }
+  }
+}

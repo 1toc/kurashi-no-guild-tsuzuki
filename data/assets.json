@@ -1,0 +1,597 @@
+{
+  "schema_version": 2,
+  "assets": {
+    "bg_guild_interior": {
+      "type": "background",
+      "path": "assets/backgrounds/guild_interior.webp",
+      "alt": "夕暮れ時の暮らしのギルド「つづき」の室内。木製の机に帳簿と温かいお茶が置かれ、窓から運河の街が見える。",
+      "fallbackTheme": "guild"
+    },
+    "bg_guild_exterior": {
+      "type": "background",
+      "path": "assets/backgrounds/guild_exterior.webp",
+      "alt": "運河の流れる街の商店街外れに建つ、木造の暮らしのギルド「つづき」の外観。",
+      "fallbackTheme": "shopping_street"
+    },
+    "bg_canal_town": {
+      "type": "background",
+      "path": "assets/backgrounds/canal_town.webp",
+      "alt": "石畳の道と運河、魔導灯が並ぶ穏やかな地方都市の風景。",
+      "fallbackTheme": "canal_plaza"
+    },
+    "bg_baldo_home": {
+      "type": "background",
+      "path": "assets/backgrounds/baldo_home.webp",
+      "alt": "バルドの自宅。壁には釣り竿が掛けられ、棚には海や魔導車の写し絵が飾られている。",
+      "fallbackTheme": "residential"
+    },
+    "bg_vehicle_course": {
+      "type": "background",
+      "path": "assets/backgrounds/vehicle_course.webp",
+      "alt": "魔導技師の工房裏にある練習場。深緑色の魔導車と光の標識が並んでいる。",
+      "fallbackTheme": "workshop"
+    },
+    "bg_seaside": {
+      "type": "background",
+      "path": "assets/backgrounds/seaside.webp",
+      "alt": "白い灯台の見える静かな海辺。夜明けの水平線が淡い金色に染まっている。",
+      "fallbackTheme": "sea"
+    },
+    "bg_sea": {
+      "type": "background",
+      "path": "assets/backgrounds/seaside.webp",
+      "alt": "穏やかな海辺の風景",
+      "fallbackTheme": "sea"
+    },
+    "bg_workshop": {
+      "type": "background",
+      "path": null,
+      "alt": "魔導技師・共同工房の風景",
+      "fallbackTheme": "workshop"
+    },
+    "bg_hospital": {
+      "type": "background",
+      "path": null,
+      "alt": "街の療養院の風景",
+      "fallbackTheme": "hospital"
+    },
+    "bg_adventurer_guild": {
+      "type": "background",
+      "path": null,
+      "alt": "冒険者ギルドの訓練場",
+      "fallbackTheme": "adventurer_guild"
+    },
+    "bg_government_office": {
+      "type": "background",
+      "path": null,
+      "alt": "行政庁舎の風景",
+      "fallbackTheme": "government_office"
+    },
+    "bg_community_center": {
+      "type": "background",
+      "path": null,
+      "alt": "地域の交流所の風景",
+      "fallbackTheme": "community_center"
+    },
+    "bg_temporary_housing": {
+      "type": "background",
+      "path": null,
+      "alt": "仮住居地区の風景",
+      "fallbackTheme": "temporary_housing"
+    },
+    "bg_forest": {
+      "type": "background",
+      "path": null,
+      "alt": "街道の先にある静かな森",
+      "fallbackTheme": "forest"
+    },
+    "char_receptionist": {
+      "type": "character",
+      "path": "assets/characters/receptionist.png",
+      "alt": "暮らしのギルドの受付嬢",
+      "fallbackTheme": "receptionist"
+    },
+    "char_baldo": {
+      "type": "character",
+      "path": "assets/characters/baldo.png",
+      "alt": "バルド（元・魔導車の運転手）",
+      "fallbackTheme": "baldo"
+    },
+    "char_mira": {
+      "type": "character",
+      "path": "assets/characters/mira.png",
+      "alt": "ミラ（バルドの妻）",
+      "fallbackTheme": "mira"
+    },
+    "char_noah": {
+      "type": "character",
+      "path": "assets/characters/noah.png",
+      "alt": "ノア（バルドの孫）",
+      "fallbackTheme": "noah"
+    },
+    "char_fishing_friend": {
+      "type": "character",
+      "path": "assets/ep01/friend_normal.webp",
+      "alt": "バルドの釣り仲間"
+    },
+    "char_visitor": {
+      "type": "character",
+      "path": null,
+      "alt": "新しい来訪者",
+      "fallbackTheme": "visitor"
+    },
+    "char_elena": {
+      "type": "character",
+      "path": null,
+      "alt": "エレナ",
+      "fallbackTheme": "elena"
+    },
+    "char_oldo": {
+      "type": "character",
+      "path": null,
+      "alt": "オルド",
+      "fallbackTheme": "oldo"
+    },
+    "char_kyle": {
+      "type": "character",
+      "path": null,
+      "alt": "カイル",
+      "fallbackTheme": "kyle"
+    },
+    "char_lucia": {
+      "type": "character",
+      "path": null,
+      "alt": "ルーシア",
+      "fallbackTheme": "lucia"
+    },
+    "char_leon": {
+      "type": "character",
+      "path": null,
+      "alt": "レオン",
+      "fallbackTheme": "leon"
+    },
+    "char_victor": {
+      "type": "character",
+      "path": null,
+      "alt": "ヴィクトル",
+      "fallbackTheme": "victor"
+    },
+    "char_ilia": {
+      "type": "character",
+      "path": null,
+      "alt": "イリア",
+      "fallbackTheme": "ilia"
+    },
+    "char_gray": {
+      "type": "character",
+      "path": null,
+      "alt": "グレイ",
+      "fallbackTheme": "gray"
+    },
+    "char_fine_rosa": {
+      "type": "character",
+      "path": null,
+      "alt": "フィーネとロザ",
+      "fallbackTheme": "fine_rosa"
+    },
+    "char_ruben": {
+      "type": "character",
+      "path": null,
+      "alt": "ルーベン",
+      "fallbackTheme": "ruben"
+    },
+    "char_engineer": {
+      "type": "character",
+      "path": "assets/characters/engineer.png",
+      "alt": "街の魔導技師",
+      "fallbackTheme": "engineer"
+    },
+    "char_healer": {
+      "type": "character",
+      "path": null,
+      "alt": "治癒術師",
+      "fallbackTheme": "healer"
+    },
+    "item_old_ledger": {
+      "type": "item",
+      "path": "assets/items/old_ledger.png",
+      "alt": "革表紙の古い帳簿",
+      "fallbackTheme": "ledger"
+    },
+    "item_white_shell": {
+      "type": "item",
+      "path": "assets/items/white_shell.png",
+      "alt": "白い貝殻",
+      "fallbackTheme": "shell"
+    },
+    "item_activation_stone": {
+      "type": "item",
+      "path": null,
+      "alt": "魔導車の青い起動石",
+      "fallbackTheme": "stone"
+    },
+    "item_fishing_gear": {
+      "type": "item",
+      "path": null,
+      "alt": "木製の釣り竿と釣り道具",
+      "fallbackTheme": "fishing"
+    },
+    "item_small_painting": {
+      "type": "item",
+      "path": null,
+      "alt": "小さな絵",
+      "fallbackTheme": "painting"
+    },
+    "item_table_clock": {
+      "type": "item",
+      "path": null,
+      "alt": "置き時計",
+      "fallbackTheme": "clock"
+    },
+    "item_unfinished_map": {
+      "type": "item",
+      "path": null,
+      "alt": "未完成の地図",
+      "fallbackTheme": "map"
+    },
+    "item_blue_mat": {
+      "type": "item",
+      "path": null,
+      "alt": "青い敷物",
+      "fallbackTheme": "mat"
+    },
+    "item_open_house": {
+      "type": "item",
+      "path": null,
+      "alt": "扉のない小さな家",
+      "fallbackTheme": "house"
+    },
+    "item_leather_bookmark": {
+      "type": "item",
+      "path": null,
+      "alt": "革の栞",
+      "fallbackTheme": "bookmark"
+    },
+    "item_silver_emblem": {
+      "type": "item",
+      "path": null,
+      "alt": "銀色の紋章",
+      "fallbackTheme": "emblem"
+    },
+    "item_old_postcard": {
+      "type": "item",
+      "path": null,
+      "alt": "古い絵葉書",
+      "fallbackTheme": "postcard"
+    },
+    "item_magic_lamp": {
+      "type": "item",
+      "path": null,
+      "alt": "小さな魔導灯",
+      "fallbackTheme": "lamp"
+    },
+    "item_old_key": {
+      "type": "item",
+      "path": null,
+      "alt": "古い鍵",
+      "fallbackTheme": "key"
+    },
+    "item_wooden_boat": {
+      "type": "item",
+      "path": null,
+      "alt": "小さな木の船",
+      "fallbackTheme": "boat"
+    },
+    "bgm_guild": {
+      "type": "bgm",
+      "path": "assets/audio/bgm_guild.wav",
+      "available": true,
+      "label": "ギルドの午後"
+    },
+    "ep01_workshop_sound": {
+      "type": "ambient", "path": "assets/audio/workshop.wav", "available": true, "label": "工房の歯車"
+    },
+    "ep01_reel": {
+      "type": "se", "path": "assets/audio/reel.wav", "available": true, "label": "リールを巻く音"
+    },
+    "amb_canal": {
+      "type": "ambient",
+      "path": "assets/audio/amb_canal.wav",
+      "available": true,
+      "label": "運河の水音"
+    },
+    "amb_clock": {
+      "type": "ambient",
+      "path": "assets/audio/amb_clock.mp3",
+      "available": false,
+      "label": "時計の音（未収録）"
+    },
+    "amb_rain": {
+      "type": "ambient",
+      "path": "assets/audio/amb_rain.wav",
+      "available": true,
+      "label": "雨音"
+    },
+    "amb_waves": {
+      "type": "ambient",
+      "path": "assets/audio/amb_waves.wav",
+      "available": true,
+      "label": "海辺の波音"
+    },
+    "amb_magic_vehicle": {
+      "type": "ambient",
+      "path": "assets/audio/amb_magic_vehicle.mp3",
+      "available": false,
+      "label": "魔導車の動作音（未収録）"
+    },
+    "se_page": {
+      "type": "se",
+      "path": "assets/audio/se_page.wav",
+      "available": true,
+      "label": "紙をめくる音"
+    },
+    "se_quill": {
+      "type": "se",
+      "path": "assets/audio/se_quill.wav",
+      "available": true,
+      "label": "羽根ペンで書く音"
+    },
+    "se_door": {
+      "type": "se",
+      "path": "assets/audio/se_door.wav",
+      "available": true,
+      "label": "扉を開く音"
+    },
+    "se_tea": {
+      "type": "se",
+      "path": "assets/audio/se_tea.wav",
+      "available": true,
+      "label": "お茶を注ぐ音"
+    },
+    "se_lamp": {
+      "type": "se",
+      "path": "assets/audio/se_lamp.mp3",
+      "available": false,
+      "label": "魔導灯の駆動音（未収録）"
+    },
+    "char_receptionist_smile": {
+      "type": "character",
+      "path": "assets/characters/faces/receptionist_smile.webp",
+      "alt": "受付嬢"
+    },
+    "char_receptionist_serious": {
+      "type": "character",
+      "path": "assets/characters/faces/receptionist_serious.webp",
+      "alt": "受付嬢"
+    },
+    "char_receptionist_sad": {
+      "type": "character",
+      "path": "assets/characters/faces/receptionist_sad.webp",
+      "alt": "受付嬢"
+    },
+    "char_receptionist_surprised": {
+      "type": "character",
+      "path": "assets/characters/faces/receptionist_surprised.webp",
+      "alt": "受付嬢"
+    },
+    "char_receptionist_confused": {
+      "type": "character",
+      "path": "assets/characters/faces/receptionist_confused.webp",
+      "alt": "受付嬢"
+    },
+    "char_receptionist_anxious": {
+      "type": "character",
+      "path": "assets/characters/faces/receptionist_anxious.webp",
+      "alt": "受付嬢"
+    },
+    "char_receptionist_angry": {
+      "type": "character",
+      "path": "assets/characters/faces/receptionist_angry.webp",
+      "alt": "受付嬢"
+    },
+    "char_receptionist_blink": {
+      "type": "character",
+      "path": "assets/characters/faces/receptionist_blink.webp",
+      "alt": "受付嬢"
+    },
+    "char_baldo_smile": {
+      "type": "character",
+      "path": "assets/characters/faces/baldo_smile.webp",
+      "alt": "バルド"
+    },
+    "char_baldo_serious": {
+      "type": "character",
+      "path": "assets/characters/faces/baldo_serious.webp",
+      "alt": "バルド"
+    },
+    "char_baldo_sad": {
+      "type": "character",
+      "path": "assets/characters/faces/baldo_sad.webp",
+      "alt": "バルド"
+    },
+    "char_baldo_surprised": {
+      "type": "character",
+      "path": "assets/characters/faces/baldo_surprised.webp",
+      "alt": "バルド"
+    },
+    "char_baldo_confused": {
+      "type": "character",
+      "path": "assets/characters/faces/baldo_confused.webp",
+      "alt": "バルド"
+    },
+    "char_baldo_anxious": {
+      "type": "character",
+      "path": "assets/characters/faces/baldo_anxious.webp",
+      "alt": "バルド"
+    },
+    "char_baldo_angry": {
+      "type": "character",
+      "path": "assets/characters/faces/baldo_angry.webp",
+      "alt": "バルド"
+    },
+    "char_baldo_blink": {
+      "type": "character",
+      "path": "assets/characters/faces/baldo_blink.webp",
+      "alt": "バルド"
+    },
+    "char_mira_smile": {
+      "type": "character",
+      "path": "assets/characters/faces/mira_smile.webp",
+      "alt": "ミラ"
+    },
+    "char_mira_serious": {
+      "type": "character",
+      "path": "assets/characters/faces/mira_serious.webp",
+      "alt": "ミラ"
+    },
+    "char_mira_sad": {
+      "type": "character",
+      "path": "assets/characters/faces/mira_sad.webp",
+      "alt": "ミラ"
+    },
+    "char_mira_surprised": {
+      "type": "character",
+      "path": "assets/characters/faces/mira_surprised.webp",
+      "alt": "ミラ"
+    },
+    "char_mira_confused": {
+      "type": "character",
+      "path": "assets/characters/faces/mira_confused.webp",
+      "alt": "ミラ"
+    },
+    "char_mira_anxious": {
+      "type": "character",
+      "path": "assets/characters/faces/mira_anxious.webp",
+      "alt": "ミラ"
+    },
+    "char_mira_angry": {
+      "type": "character",
+      "path": "assets/characters/faces/mira_angry.webp",
+      "alt": "ミラ"
+    },
+    "char_mira_blink": {
+      "type": "character",
+      "path": "assets/characters/faces/mira_blink.webp",
+      "alt": "ミラ"
+    },
+    "char_noah_smile": {
+      "type": "character",
+      "path": "assets/characters/faces/noah_smile.webp",
+      "alt": "ノア"
+    },
+    "char_noah_serious": {
+      "type": "character",
+      "path": "assets/characters/faces/noah_serious.webp",
+      "alt": "ノア"
+    },
+    "char_noah_sad": {
+      "type": "character",
+      "path": "assets/characters/faces/noah_sad.webp",
+      "alt": "ノア"
+    },
+    "char_noah_surprised": {
+      "type": "character",
+      "path": "assets/characters/faces/noah_surprised.webp",
+      "alt": "ノア"
+    },
+    "char_noah_confused": {
+      "type": "character",
+      "path": "assets/characters/faces/noah_confused.webp",
+      "alt": "ノア"
+    },
+    "char_noah_anxious": {
+      "type": "character",
+      "path": "assets/characters/faces/noah_anxious.webp",
+      "alt": "ノア"
+    },
+    "char_noah_angry": {
+      "type": "character",
+      "path": "assets/characters/faces/noah_angry.webp",
+      "alt": "ノア"
+    },
+    "char_noah_blink": {
+      "type": "character",
+      "path": "assets/characters/faces/noah_blink.webp",
+      "alt": "ノア"
+    },
+    "char_engineer_smile": {
+      "type": "character",
+      "path": "assets/characters/faces/engineer_smile.webp",
+      "alt": "魔導技師"
+    },
+    "char_engineer_serious": {
+      "type": "character",
+      "path": "assets/characters/faces/engineer_serious.webp",
+      "alt": "魔導技師"
+    },
+    "char_engineer_sad": {
+      "type": "character",
+      "path": "assets/characters/faces/engineer_sad.webp",
+      "alt": "魔導技師"
+    },
+    "char_engineer_surprised": {
+      "type": "character",
+      "path": "assets/characters/faces/engineer_surprised.webp",
+      "alt": "魔導技師"
+    },
+    "char_engineer_confused": {
+      "type": "character",
+      "path": "assets/characters/faces/engineer_confused.webp",
+      "alt": "魔導技師"
+    },
+    "char_engineer_anxious": {
+      "type": "character",
+      "path": "assets/characters/faces/engineer_anxious.webp",
+      "alt": "魔導技師"
+    },
+    "char_engineer_angry": {
+      "type": "character",
+      "path": "assets/characters/faces/engineer_angry.webp",
+      "alt": "魔導技師"
+    },
+    "char_engineer_blink": {
+      "type": "character",
+      "path": "assets/characters/faces/engineer_blink.webp",
+      "alt": "魔導技師"
+    },
+    "char_fishing_friend_smile": {
+      "type": "character",
+      "path": "assets/ep01/friend_smile.webp",
+      "alt": "バルドの釣り仲間"
+    },
+    "char_fishing_friend_confused": {
+      "type": "character",
+      "path": "assets/ep01/friend_confused.webp",
+      "alt": "バルドの釣り仲間"
+    },
+    "ep01_workshop": {
+      "type": "background",
+      "path": "assets/ep01/workshop.webp",
+      "alt": "浮遊灯が照らす工房と深緑の魔導車"
+    },
+    "ep01_trial": {"type": "background", "path": "assets/ep01/trial.webp", "available": true, "alt": "静まった魔導車で操作輪を握ったままのバルドと、見守る魔導技師", "label": "静まった魔導車で操作輪を握ったままのバルドと、見守る魔導技師"},
+    "ep01_fish": {"type": "background", "path": "assets/ep01/fish.webp", "available": true, "alt": "小さな魚を掲げるノアと笑い合うバルド", "label": "小さな魚を掲げるノアと笑い合うバルド"},
+    "ep01_shell": {"type": "background", "path": "assets/ep01/shell.webp", "available": true, "alt": "起動石を置いた机に、バルドが小さな白い貝殻を置く", "label": "起動石を置いた机に、バルドが小さな白い貝殻を置く"},
+    "ep01_coda": {"type": "ambient", "path": "assets/audio/ep01_coda.wav", "available": true, "label": "白い貝殻（第1話終幕）"},
+    "ep01_stone": {
+      "type": "background",
+      "path": "assets/ep01/stone.webp",
+      "alt": "革袋から取り出した青い起動石"
+    },
+    "ep01_craft": {
+      "type": "background",
+      "path": "assets/ep01/craft.webp",
+      "alt": "工房で図面を囲むバルドと魔導技師"
+    },
+    "ep01_sea": {
+      "type": "background",
+      "path": "assets/ep01/sea.webp",
+      "alt": "海辺で釣りをするバルドとノア"
+    },
+    "ep01_pause": {
+      "type": "background",
+      "path": "assets/ep01/pause.webp",
+      "alt": "夕暮れの窓辺で起動石を見つめるバルド"
+    }
+  }
+}

@@ -1,0 +1,693 @@
+{
+  "schema_version": 3,
+  "episodeId": "ep01",
+  "title": "第1話「もう一度、海へ。」体験モード",
+  "supervisionStatus": "author_review_pending",
+  "initialInformationIds": ["info_wish_drive"],
+  "resources": {
+    "client_preference": {
+      "resourceId": "client_preference",
+      "label": "本人の海・釣りへの意思",
+      "sourceType": "clientReport",
+      "defaultAvailability": "unknown",
+      "defaultVerificationStatus": "unverified",
+      "defaultPreference": "unknown"
+    },
+    "safety_considerations": {
+      "resourceId": "safety_considerations",
+      "label": "運転に関する安全上の評価と環境配慮",
+      "sourceType": "professionalAssessment",
+      "defaultAvailability": "unknown",
+      "defaultVerificationStatus": "unverified",
+      "defaultPreference": "neutral"
+    },
+    "alternative_transport": {
+      "resourceId": "alternative_transport",
+      "label": "仲間の車への同乗・代替移動手段",
+      "sourceType": "resourceCandidate",
+      "defaultAvailability": "unknown",
+      "defaultVerificationStatus": "unverified",
+      "defaultPreference": "hesitant"
+    },
+    "companion_support": {
+      "resourceId": "companion_support",
+      "label": "釣り仲間の送迎・乗り降り介助",
+      "sourceType": "familyReport",
+      "defaultAvailability": "unknown",
+      "defaultVerificationStatus": "unverified",
+      "defaultPreference": "unknown"
+    },
+    "adapted_tools": {
+      "resourceId": "adapted_tools",
+      "label": "片手操作を助ける釣り竿固定具",
+      "sourceType": "resourceCandidate",
+      "defaultAvailability": "unknown",
+      "defaultVerificationStatus": "unverified",
+      "defaultPreference": "unknown"
+    },
+    "activity_location": {
+      "resourceId": "activity_location",
+      "label": "足場が安定した釣り場・途中の休憩所",
+      "sourceType": "resourceCandidate",
+      "defaultAvailability": "unknown",
+      "defaultVerificationStatus": "unverified",
+      "defaultPreference": "unknown"
+    }
+  },
+  "informationCards": {
+    "info_wish_drive": {
+      "id": "info_wish_drive",
+      "category": "本人の言葉",
+      "categoryCode": "wish",
+      "sourceType": "clientReport",
+      "sourceId": "baldo",
+      "sourceDescription": "ギルドでの本人発言（初回依頼）",
+      "evidenceStatus": "recorded",
+      "title": "魔導車の運転を再開したい",
+      "detail": "バルドさんが古い青い起動石を机に置き、「もう一度、こいつに乗れるようにしてほしい」と語った。"
+    },
+    "info_wish_sea_hint": {
+      "id": "info_wish_sea_hint",
+      "category": "本人の言葉",
+      "categoryCode": "client",
+      "sourceType": "clientReport",
+      "sourceId": "baldo",
+      "sourceDescription": "初回面談での本人発言",
+      "evidenceStatus": "recorded",
+      "title": "海と岬の記憶",
+      "detail": "どこへ行きたいのか尋ねると、バルドさんは南の街道の先にある白い灯台の岬を思い浮かべた様子だった。"
+    },
+    "info_body_left_leg": {
+      "id": "info_body_left_leg",
+      "category": "本人の言葉",
+      "categoryCode": "client",
+      "sourceType": "clientReport",
+      "sourceId": "baldo",
+      "sourceDescription": "初回面談での自己申告・様子",
+      "evidenceStatus": "recorded",
+      "title": "左足の動かしにくさと疲れやすさ",
+      "detail": "半年前の病の後、杖をつき左足を引きずって歩いている。「疲れやすくなった」と本人も語っている。"
+    },
+    "info_safety_attention": {
+      "id": "info_safety_attention",
+      "category": "評価記録",
+      "categoryCode": "assessment",
+      "sourceType": "professionalAssessment",
+      "sourceId": "engineer_course_record",
+      "sourceDescription": "魔導技師・練習場の記録石",
+      "evidenceStatus": "corroborated",
+      "title": "注意配分と反応の遅れ（試運転記録）",
+      "detail": "練習場での試運転では、左側の合図への反応が遅れたり、複数課題が重なると操作が乱れたりする様子が記録されていた。"
+    },
+    "info_family_hint": {
+      "id": "info_family_hint",
+      "category": "本人の言葉",
+      "categoryCode": "client",
+      "sourceType": "clientReport",
+      "sourceId": "baldo",
+      "sourceDescription": "初回面談での本人発言",
+      "evidenceStatus": "recorded",
+      "title": "妻への気がかり",
+      "detail": "家族のことを尋ねると、「ばあさんは心配ばかりしてる」と妻ミラさんへの思いを口にした。"
+    },
+    "info_rods_fact": {
+      "id": "info_rods_fact",
+      "category": "観察した事実",
+      "categoryCode": "fact",
+      "sourceType": "observation",
+      "sourceId": "baldo_home_rods",
+      "sourceDescription": "バルド宅の室内観察",
+      "evidenceStatus": "unverified",
+      "title": "壁に掛けられた釣り竿",
+      "detail": "自宅の壁に複数の釣り竿が並んでいるが、しばらく使われていない様子。（※本人が今も釣りを望んでいるかは未確認）"
+    },
+    "info_photos_fact": {
+      "id": "info_photos_fact",
+      "category": "観察した事実",
+      "categoryCode": "fact",
+      "sourceType": "observation",
+      "sourceId": "baldo_home_photos",
+      "sourceDescription": "バルド宅の棚の観察",
+      "evidenceStatus": "recorded",
+      "title": "海と仲間・孫の魔導写し絵",
+      "detail": "棚に、海辺で笑うバルドさん、大きな魚を抱えた少年、焚き火の仲間、深緑色の魔導車の写し絵が飾られている。"
+    },
+    "info_fishing_confirmed": {
+      "id": "info_fishing_confirmed",
+      "category": "本人の言葉",
+      "categoryCode": "client",
+      "sourceType": "clientReport",
+      "sourceId": "baldo",
+      "sourceDescription": "自宅での本人への直接確認",
+      "evidenceStatus": "corroborated",
+      "title": "今も海へ行きたいという本音",
+      "detail": "本人に直接確認したところ、「そりゃあ、行きたいさ。孫と大きな魚を釣る約束をしてたんだ」と海への思いを認めた。"
+    },
+    "info_family_worry": {
+      "id": "info_family_worry",
+      "category": "家族の言葉",
+      "categoryCode": "family",
+      "sourceType": "familyReport",
+      "sourceId": "mira",
+      "sourceDescription": "妻・ミラさんからの聞き取り",
+      "evidenceStatus": "recorded",
+      "title": "妻ミラの不安と願い",
+      "detail": "ミラさんは「また出かけてくれたら嬉しいが、一人で車に乗るのは怖い。止めることも黙っていることもつらい」と話した。"
+    },
+    "info_friend_invites": {
+      "id": "info_friend_invites",
+      "category": "家族の言葉",
+      "categoryCode": "family",
+      "sourceType": "familyReport",
+      "sourceId": "mira",
+      "sourceDescription": "妻・ミラさんからの聞き取り",
+      "evidenceStatus": "recorded",
+      "title": "釣り仲間からの迎え",
+      "detail": "釣り仲間が何度も車を出して迎えに来てくれているが、バルドさんが「人に乗せてもらうのは嫌だ」と断っているという。"
+    },
+    "info_grandson_time": {
+      "id": "info_grandson_time",
+      "category": "家族の言葉",
+      "categoryCode": "family",
+      "sourceType": "familyReport",
+      "sourceId": "noah",
+      "sourceDescription": "孫・ノアからの聞き取り",
+      "evidenceStatus": "recorded",
+      "title": "孫ノアの楽しみ",
+      "detail": "孫のノアは初めて魚を釣った写し絵を大切にしており、またおじいちゃんと海へ行ける日を楽しみにしている。"
+    },
+    "info_alt_transport": {
+      "id": "info_alt_transport",
+      "category": "利用可能な資源",
+      "categoryCode": "resource",
+      "sourceType": "resourceCandidate",
+      "sourceId": "transport_check",
+      "sourceDescription": "移動手段の候補（仲間への同乗・乗合魔導車）",
+      "evidenceStatus": "unverified",
+      "title": "仲間の車や乗合魔導車の可能性",
+      "detail": "自分で運転する以外にも、釣り仲間の車への同乗や乗合魔導車、途中の休憩場所を組み合わせれば海辺へ行ける可能性がある。"
+    },
+    "info_tool_adapt": {
+      "id": "info_tool_adapt",
+      "category": "利用可能な資源",
+      "categoryCode": "resource",
+      "sourceType": "resourceCandidate",
+      "sourceId": "gear_check",
+      "sourceDescription": "釣り道具・足場の調整候補",
+      "evidenceStatus": "unverified",
+      "title": "釣り道具と釣り場の工夫",
+      "detail": "魔導技師に相談すれば、片手でも扱いやすい釣り竿の固定具を調整し、足場の安定した場所を選べる可能性がある。"
+    }
+  },
+  "interviewQuestions": [
+    {
+      "id": "q_purpose",
+      "label": "「魔導車に乗れたら、どこへ行きたいのですか？」",
+      "flag": "askedDrivingPurpose",
+      "unlockInfoIds": ["info_wish_sea_hint"],
+      "baldoExpression": "normal",
+      "baldoReply": "「どこって……そうだな。南の街道を抜けて、白い灯台のある岬まで、よく走っていたもんだ。……もっとも、まずは車に乗れなきゃ話にならんがな」"
+    },
+    {
+      "id": "q_safety",
+      "label": "「病の後、お身体や動きで気になっていることはありますか？」",
+      "flag": "reportedBodyDifficulty",
+      "unlockInfoIds": ["info_body_left_leg"],
+      "baldoExpression": "serious",
+      "baldoReply": "「左足が思うように動かんでな。前より疲れやすくもなった。……もっとも、実際の運転の様子は、工房の練習場でも試してみねえとな」"
+    },
+    {
+      "id": "q_family",
+      "label": "「ご家族は、運転の再開についてどうおっしゃっていますか？」",
+      "flag": "askedAboutFamily",
+      "unlockInfoIds": ["info_family_hint"],
+      "baldoExpression": "sad",
+      "baldoReply": "「ばあさんは心配ばかりしてる。まあ、無理もねえが……俺だって、いつまでも家の中でじっとしてるのは性分に合わねえんだ」"
+    }
+  ],
+  "followUpQuestions": [
+    {
+      "id": "q_meaning_drive_vs_sea",
+      "label": "「自分で運転することと、ノアくんや仲間と海へ行くこと。それぞれどんな意味がありますか？」",
+      "requiredAny": ["info_wish_drive"],
+      "pairedWithAny": ["info_rods_fact", "info_photos_fact", "info_grandson_time", "info_wish_sea_hint"],
+      "flag": "askedMeaningDriveVsSea",
+      "unlockInfoIds": ["info_fishing_confirmed"],
+      "upgradeInfoIds": ["info_rods_fact"],
+      "resourceUpdates": {
+        "client_preference": {
+          "availability": "available",
+          "verificationStatus": "corroborated",
+          "clientPreference": "positive"
+        }
+      },
+      "baldoReply": "「……どっちも俺の暮らしなんだよ。自分の手で運転して風を切るのも大事だが、その先でノアと並んで竿を振る時間も、ずっと心に引っかかってたんだ」"
+    },
+    {
+      "id": "q_rely_on_friend_feeling",
+      "label": "「仲間の誘いを断っていたのは、どんな気持ちからでしたか？」",
+      "requiredAny": ["info_friend_invites", "info_alt_transport"],
+      "pairedWithAny": ["info_wish_drive", "info_family_worry"],
+      "flag": "askedFriendReluctance",
+      "unlockInfoIds": [],
+      "resourceUpdates": {
+        "alternative_transport": {
+          "clientPreference": "conditional"
+        }
+      },
+      "baldoReply": "「……情けねえ姿を見せるみてえでな。それに、あいつに気を使わせるのも性に合わねえ。だが、ずっと家で腐ってるのをあいつが嫌がるってのも、わかってはいるんだ」"
+    }
+  ],
+  "investigationObjects": [
+    {
+      "id": "obj_workshop_record",
+      "label": "工房・練習場の記録石",
+      "hotspotPos": { "x": 16, "y": 58 },
+      "title": "魔導技師と行った試運転の記録",
+      "note": "練習場の記録石を確認した。発進・停止は長年の経験通りだったが、左側からの合図への反応が遅れ、複数課題が重なると操作が乱れる場面があった。バルドさんも映像を見て「わかったからって、納得できるわけじゃねえんだよ」と呟いていた。",
+      "separationNote": "【専門家の評価・客観記録】自己申告ではなく、実際の練習場で確認された安全上の課題。",
+      "unlockInfoIds": ["info_safety_attention"],
+      "flag": "confirmedSafetyConcerns",
+      "confirmedByClient": false,
+      "resourceUpdates": {
+        "safety_considerations": {
+          "availability": "evaluated",
+          "verificationStatus": "corroborated",
+          "clientPreference": "reluctant_but_aware"
+        }
+      }
+    },
+    {
+      "id": "obj_rods",
+      "label": "壁の釣り竿",
+      "hotspotPos": { "x": 28, "y": 42 },
+      "title": "壁に掛けられた釣り竿と長靴",
+      "note": "玄関の泥のついた長靴の近くに、いくつもの釣り竿が整然と掛けられている。しばらく使われていないようだが、丁寧に手入れされていた跡がある。",
+      "separationNote": "【観察と解釈の区別】釣り竿がある事実だけでは、本人が「今も海へ行きたい」と望んでいるとは確定できない。本人に直接確かめる必要がある。",
+      "unlockInfoIds": ["info_rods_fact"],
+      "flag": null,
+      "confirmedByClient": false
+    },
+    {
+      "id": "obj_photos",
+      "label": "棚の魔導写し絵",
+      "hotspotPos": { "x": 54, "y": 36 },
+      "title": "棚に飾られた魔導写し絵",
+      "note": "海辺で大きく口を開けて笑うバルドさん、魚を抱えた少年、焚き火を囲む仲間たち、そして夕焼けの深緑色の魔導車。",
+      "separationNote": "【観察事実】かつての暮らしの大切な記憶が見える。今の気持ちはバルドさんや家族の言葉から確かめよう。",
+      "unlockInfoIds": ["info_photos_fact"],
+      "flag": null,
+      "confirmedByClient": false
+    },
+    {
+      "id": "obj_mira",
+      "label": "妻のミラさん",
+      "hotspotPos": { "x": 76, "y": 52 },
+      "title": "妻・ミラさんとの会話",
+      "note": "「毎週のように海へ行っていたんですよ。釣り仲間の方たちも何度か迎えに来てくれたんですけど、本人が人に乗せてもらうのが嫌みたいで……。私だって出かけてくれたら嬉しいんです。でも、一人で車に乗るのは怖くて」",
+      "separationNote": "【家族の聞き取り】家族の不安と、迎えに来てくれる仲間の存在が聞こえてきた。",
+      "unlockInfoIds": ["info_family_worry", "info_friend_invites"],
+      "flag": "heardFamilyConcerns",
+      "confirmedByClient": false
+    },
+    {
+      "id": "obj_noah",
+      "label": "孫のノア",
+      "hotspotPos": { "x": 65, "y": 64 },
+      "title": "孫・ノアとの会話",
+      "note": "「これ、僕が初めて魚を釣ったときの写真なんだ。おじいちゃんが教えてくれたんだよ。ねえ、おじいちゃん、また海に行ける？」",
+      "separationNote": "【家族の聞き取り】ノアにとって、祖父と海へ行く時間はかけがえのない約束になっている。",
+      "unlockInfoIds": ["info_grandson_time"],
+      "flag": null,
+      "confirmedByClient": false
+    },
+    {
+      "id": "obj_baldo",
+      "label": "バルドさんに尋ねる",
+      "hotspotPos": { "x": 85, "y": 68 },
+      "title": "バルドさん本人への直接確認",
+      "note": "改めてバルドさんに「今も海へ行きたいですか」と尋ねた。バルドさんは少し黙ってから小さく頷いた。「……そりゃあ、行きたいさ。あいつらと、孫と約束してたんだ」",
+      "separationNote": "【本人確認】本人の言葉として「今も海へ行きたい」という希望が確認できた。",
+      "unlockInfoIds": ["info_fishing_confirmed"],
+      "upgradeInfoIds": ["info_rods_fact"],
+      "flag": "confirmedFishingInterest",
+      "confirmedByClient": true,
+      "resourceUpdates": {
+        "client_preference": {
+          "availability": "available",
+          "verificationStatus": "corroborated",
+          "clientPreference": "positive"
+        }
+      }
+    },
+    {
+      "id": "obj_transport_notes",
+      "label": "庭と移動・道具のメモ",
+      "hotspotPos": { "x": 32, "y": 75 },
+      "title": "移動手段と道具のアイデアメモ",
+      "note": "街の地図を思い浮かべると、仲間の車への同乗や乗合魔導車を使う方法もある。さらに魔導技師に頼めば、片手でも扱いやすい釣り竿や固定具の調整もできるかもしれない。",
+      "separationNote": "【資源候補（未確認）】思いついた段階の候補。実際に仲間や魔導技師が協力できるか、本人が使えるかを確認する必要がある。",
+      "unlockInfoIds": ["info_alt_transport", "info_tool_adapt"],
+      "flag": "discoveredAlternativeTransport",
+      "confirmedByClient": false,
+      "resourceUpdates": {
+        "alternative_transport": { "availability": "candidate", "verificationStatus": "unverified" },
+        "adapted_tools": { "availability": "candidate", "verificationStatus": "unverified" }
+      }
+    },
+    {
+      "id": "obj_verify_resources",
+      "label": "仲間・魔導技師に実現性を確認",
+      "hotspotPos": { "x": 62, "y": 83 },
+      "requiresAnyFlags": ["discoveredAlternativeTransport", "heardFamilyConcerns"],
+      "title": "資源の実現性と安全配慮の確認",
+      "note": "釣り仲間に送迎と乗り降りの介助を相談したところ、「魚を釣るだけなら一人で行くさ。お前と行きたいから誘ってるんだよ」と快諾を得た。さらに魔導技師は片手向けの釣り竿固定具を引き受け、地図上で休憩所と足場の安定した釣り場も確認できた。",
+      "separationNote": "【確認済み資源】送迎の実現性・安全配慮・道具調整がいずれも具体的に利用可能と確認できた。",
+      "unlockInfoIds": ["info_alt_transport", "info_tool_adapt"],
+      "upgradeInfoIds": ["info_alt_transport", "info_tool_adapt"],
+      "flag": "verifiedAlternativeTransport",
+      "confirmedByClient": false,
+      "resourceUpdates": {
+        "alternative_transport": { "availability": "available", "verificationStatus": "corroborated" },
+        "companion_support": { "availability": "available", "verificationStatus": "corroborated", "clientPreference": "welcomed" },
+        "adapted_tools": { "availability": "available", "verificationStatus": "corroborated", "clientPreference": "positive" },
+        "activity_location": { "availability": "available", "verificationStatus": "corroborated", "clientPreference": "positive" }
+      }
+    }
+  ],
+  "claimCatalog": {
+    "drive_safety_consult": {
+      "claim": {
+        "subjectId": "baldo",
+        "occupation": "driving",
+        "value": "autonomy",
+        "interpretation": "drive_safety_consult"
+      },
+      "title": "運転再開に向けた評価・調整を専門家と続ける",
+      "description": "本人の「また乗りたい」という思いを大切にしながら、安全面の記録を共有し、魔導技師・治癒術師との相談を継続する。",
+      "questionId": "q_hyp_safety_continue",
+      "questionToClient": "「試運転で安全面の課題も見えましたが、専門家との評価や操作の相談を続けながら考える形でよいでしょうか？」"
+    },
+    "sea_core_meaning": {
+      "claim": {
+        "subjectId": "baldo",
+        "occupation": "fishing",
+        "value": "family_and_friends",
+        "interpretation": "sea_core_meaning"
+      },
+      "title": "「運転」の先にある海・釣り・孫や仲間との時間が暮らしの核かもしれない",
+      "description": "魔導車は手段であり、その先にあった海や釣り、孫ノアや仲間とのつながりこそがバルドさんの日常を支えていたのではないか。",
+      "questionId": "q_hyp_purpose_sea",
+      "questionToClient": "「バルドさんにとって、魔導車に乗ることは海で仲間やノアくんと過ごす時間とつながっているのでしょうか？」"
+    },
+    "alternative_participation": {
+      "claim": {
+        "subjectId": "baldo",
+        "occupation": "fishing",
+        "value": "family_and_friends",
+        "interpretation": "alternative_participation"
+      },
+      "title": "運転の相談を続けつつ、仲間の車や道具の工夫で「今の海」も開けるかもしれない",
+      "description": "運転できる日まで家で待ち続けるのではなく、仲間の送迎や釣り道具の工夫によって、今できる海への道も一緒に探れる可能性がある。",
+      "questionId": "q_hyp_alt_and_tools",
+      "questionToClient": "「車の相談を続けながら、その間に仲間の車や調整した道具で一度海へ行くことも考えてみませんか？」"
+    },
+    "no_sea_interest": {
+      "claim": {
+        "subjectId": "baldo",
+        "occupation": "fishing",
+        "value": "past_only",
+        "interpretation": "no_sea_interest"
+      },
+      "title": "バルドさんはもう海や釣りへ行く気はないかもしれない",
+      "description": "壁の釣り竿もしまったままなので、海や釣りは過去の思い出として終わらせたいのではないか。",
+      "questionId": "q_hyp_no_sea",
+      "questionToClient": "「釣り竿もしばらく使われていないようですが、今は海へ行くこと自体は望んでおられませんか？」"
+    },
+    "give_up_driving": {
+      "claim": {
+        "subjectId": "baldo",
+        "occupation": "driving",
+        "value": "safety_only",
+        "interpretation": "give_up_driving"
+      },
+      "title": "安全のため、魔導車の運転は諦めてもらうべきだ",
+      "description": "試運転や家族の心配を踏まえると、本人が望んでいても運転再開は早々に断念した方がよい。",
+      "questionId": "q_hyp_give_up",
+      "questionToClient": "「ご家族も心配されていますし、安全のために運転はもう諦めていただく方がよいのではないでしょうか？」"
+    },
+    "pause_decision": {
+      "claim": {
+        "subjectId": "baldo",
+        "occupation": "planning",
+        "value": "self_pace",
+        "interpretation": "pause_decision"
+      },
+      "title": "今は結論を急がず、本人のペースで考えを整理する時間が必要かもしれない",
+      "description": "運転への思いと家族への気がかりの間で、本人が納得するまで余白を持って待つことも大切な選択肢だ。",
+      "questionId": "q_hyp_pause",
+      "questionToClient": "「今日すぐに答えを決めなくても、もう少しお時間をかけてご家族と話す形にしてもよろしいですか？」"
+    }
+  },
+  "hypothesisTemplates": [
+    {
+      "id": "hyp_safety_continue",
+      "claim": {
+        "subjectId": "baldo",
+        "occupation": "driving",
+        "value": "autonomy",
+        "interpretation": "drive_safety_consult"
+      },
+      "questionId": "q_hyp_safety_continue",
+      "title": "運転再開に向けた評価・調整を専門家と続ける",
+      "description": "本人の「また乗りたい」という思いを大切にしながら、安全面の記録を共有し、魔導技師・治癒術師との相談を継続する。",
+      "questionToClient": "「試運転で安全面の課題も見えましたが、専門家との評価や操作の相談を続けながら考える形でよいでしょうか？」",
+      "requiredAny": ["info_wish_drive"],
+      "pairedWithAny": ["info_safety_attention", "info_body_left_leg", "info_family_worry"],
+      "counterEvidenceIds": ["info_safety_attention", "info_family_worry"],
+      "unknownHints": "安全への納得と、家の中で待ち続ける時間との折り合いをどうつけるか。"
+    },
+    {
+      "id": "hyp_purpose_sea",
+      "claim": {
+        "subjectId": "baldo",
+        "occupation": "fishing",
+        "value": "family_and_friends",
+        "interpretation": "sea_core_meaning"
+      },
+      "questionId": "q_hyp_purpose_sea",
+      "title": "「運転」の先にある海・釣り・孫や仲間との時間が暮らしの核かもしれない",
+      "description": "魔導車は手段であり、その先にあった海や釣り、孫ノアや仲間とのつながりこそがバルドさんの日常を支えていたのではないか。",
+      "questionToClient": "「バルドさんにとって、魔導車に乗ることは海で仲間やノアくんと過ごす時間とつながっているのでしょうか？」",
+      "requiredAny": ["info_rods_fact", "info_photos_fact", "info_fishing_confirmed", "info_wish_sea_hint"],
+      "pairedWithAny": ["info_grandson_time", "info_friend_invites", "info_fishing_confirmed"],
+      "counterEvidenceIds": ["info_wish_drive"],
+      "unknownHints": "本人が今も海を望んでいるか、過去の思い出に留めたいのかの確認。"
+    },
+    {
+      "id": "hyp_alt_and_tools",
+      "claim": {
+        "subjectId": "baldo",
+        "occupation": "fishing",
+        "value": "family_and_friends",
+        "interpretation": "alternative_participation"
+      },
+      "questionId": "q_hyp_alt_and_tools",
+      "title": "運転の相談を続けつつ、仲間の車や道具の工夫で「今の海」も開けるかもしれない",
+      "description": "運転できる日まで家で待ち続けるのではなく、仲間の送迎や釣り道具の工夫によって、今できる海への道も一緒に探れる可能性がある。",
+      "questionToClient": "「車の相談を続けながら、その間に仲間の車や調整した道具で一度海へ行くことも考えてみませんか？」",
+      "requiredAny": ["info_alt_transport", "info_tool_adapt"],
+      "pairedWithAny": ["info_friend_invites", "info_fishing_confirmed", "info_family_worry", "info_grandson_time"],
+      "counterEvidenceIds": ["info_wish_drive", "info_family_worry"],
+      "unknownHints": "人に乗せてもらうことへの抵抗感や、移動中の安全性・疲労への配慮。"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "proposal_a",
+      "label": "「安全の記録も確かめながら、魔導技師と治癒術師のもとで車の相談を続けてみませんか」",
+      "spokenLine": "「バルドさんの『もう一度乗りたい』という気持ちに向き合うために、試運転の記録をもとに、魔導技師や治癒術師と操作の調整・評価を続けていきませんか」",
+      "summary": "今の段階では別の手段へ広げず、専門家のもとで運転評価・身体調整の相談を継続する。",
+      "intentSummary": "専門家との運転相談・環境評価の継続",
+      "allowedEpilogueIds": ["epilogue_workshop_a"],
+      "allowedResponseStatuses": ["合意（専門家との相談継続）", "accepted", "partiallyAccepted"],
+      "requiredConditions": {
+        "requiresSafety": true,
+        "requiresSeaPreference": false,
+        "requiresSeasideResources": false
+      }
+    },
+    {
+      "id": "proposal_b",
+      "label": "「車そのものだけでなく、今の身体のまま海へ行ける移動手段と道具の工夫を相談しませんか」",
+      "spokenLine": "「車のことは急いで結論を出さずにおきつつ、まずは仲間の送迎や乗合魔導車、片手でも扱いやすい釣り竿の工夫で、いま海へ行く道を試してみませんか」",
+      "summary": "ご自身の運転可否は保留しつつ、確認できた移動手段と道具・足場の工夫で海への参加を探る。",
+      "intentSummary": "代替移動手段と道具・環境の工夫による海への参加",
+      "allowedEpilogueIds": ["epilogue_seaside_b"],
+      "allowedResponseStatuses": ["合意（代替移動手段の活用）", "accepted", "partiallyAccepted"],
+      "requiredConditions": {
+        "requiresSafety": false,
+        "requiresSeaPreference": true,
+        "requiresSeasideResources": true
+      }
+    },
+    {
+      "id": "proposal_c",
+      "label": "「運転の相談も諦めずに続けながら、待っている間に仲間と海へ行く道も一緒に探りませんか」",
+      "spokenLine": "「魔導車の相談はそのまま続けます。そのうえで、乗れる日まで家で待つのではなく、今のうちに仲間の車や調整した道具を使って一度海へ出かけてみませんか」",
+      "summary": "運転再開に向けた相談を継続しつつ、並行して今の状態で可能な海と釣りへの参加を検討する。",
+      "intentSummary": "運転相談の継続と、現在可能な海への外出の両立",
+      "allowedEpilogueIds": ["epilogue_seaside_c"],
+      "allowedResponseStatuses": ["合意・条件付き承認", "accepted", "partiallyAccepted"],
+      "requiredConditions": {
+        "requiresSafety": true,
+        "requiresSeaPreference": true,
+        "requiresSeasideResources": true
+      }
+    },
+    {
+      "id": "proposal_d",
+      "label": "「今日すぐには決めず、バルドさんが納得できるまで少し時間を置いて考えてみませんか」",
+      "spokenLine": "「今日はまだどれにするか決めなくても大丈夫です。青い起動石を持ったまま、ミラさんともお話しして、気持ちが落ち着いてからまた相談しませんか」",
+      "summary": "無理に計画を確定せず、本人が立ち止まって考える余白と保留を尊重する。",
+      "intentSummary": "本人の意思に応じた判断の保留",
+      "allowedEpilogueIds": ["epilogue_pause_d"],
+      "allowedResponseStatuses": ["保留", "deferred"],
+      "requiredConditions": {
+        "requiresSafety": false,
+        "requiresSeaPreference": false,
+        "requiresSeasideResources": false
+      }
+    },
+    {
+      "id": "unilateral_give_up",
+      "label": "「危ないですから、魔導車の運転はもう諦めたほうがいいと思います」",
+      "spokenLine": "「安全のことを考えると事故が心配です。もう魔導車を自分で運転するのは諦めて、別の方法に切り替えましょう」",
+      "summary": "本人の思いや納得を待たず、支援者の判断で運転を諦めるよう勧める。",
+      "intentSummary": "支援者側からの一方的な運転断念の提案",
+      "isUnilateral": true,
+      "allowedEpilogueIds": [],
+      "allowedResponseStatuses": [],
+      "requiredConditions": {
+        "alwaysRejected": true
+      }
+    }
+  ],
+  "epilogues": {
+    "epilogue_seaside_c": {
+      "id": "epilogue_seaside_c",
+      "title": "第1話 体験版エンディング ― もう一度、海へ。",
+      "supervisionStatus": "author_review_pending",
+      "place": "海辺",
+      "backgroundAssetId": "bg_seaside",
+      "ambient": "seaside",
+      "nextPlans": ["孫に釣りの仕掛けを教えること"],
+      "itemId": "item_ep01",
+      "steps": [
+        { "speakerId": null, "text": "数日後の朝。バルドさんは仲間の魔導車の助手席に腰を下ろし、ノアと一緒に南の岬へ向かった。" },
+        { "speakerId": null, "text": "自分で操作輪を握っているわけではない。歩く速度も以前より遅く、道具を運ぶのにも仲間の手を借りた。それでも、目の前には朝の海が広がっていた。" },
+        { "speakerId": "noah", "text": "「おじいちゃん！　海だよ！」" },
+        { "speakerId": "baldo", "text": "「……ああ。焦るな。魚は逃げても、海は逃げねえから」" },
+        { "speakerId": null, "text": "魔導技師が調整してくれた固定具つきの釣り竿を手に取り、バルドさんはノアと糸を垂らした。やがて、二人は声を上げて笑い合った。" },
+        {
+          "speakerId": "baldo",
+          "place": "暮らしのギルド「つづき」",
+          "backgroundAssetId": "bg_guild_interior",
+          "ambient": "guild_dusk",
+          "characters": [
+            { "characterId": "receptionist", "position": "left", "expression": "smile" },
+            { "characterId": "baldo", "position": "right", "expression": "smile" }
+          ],
+          "text": "数日後、バルドさんはギルドの机に小さな白い貝殻を置いた。「車のことも、まだ諦めたわけじゃねえぞ。でも、乗れるようになるまで、ずっと家で待ってる必要もねえんだよな」"
+        },
+        {
+          "speakerId": null,
+          "place": "暮らしのギルド「つづき」",
+          "backgroundAssetId": "bg_guild_interior",
+          "ambient": "guild_dusk",
+          "characters": [
+            { "characterId": "receptionist", "position": "left", "expression": "normal" },
+            { "characterId": "baldo", "position": "right", "expression": "normal" }
+          ],
+          "text": "僕は帳簿を開き、相談の記録の下に一行を書き加えた。――体験版・条件付き合意（海辺への外出と相談の継続）。"
+        }
+      ]
+    },
+    "epilogue_seaside_b": {
+      "id": "epilogue_seaside_b",
+      "title": "第1話 体験版エンディング ― 潮風のそばで",
+      "supervisionStatus": "author_review_pending",
+      "place": "海辺",
+      "backgroundAssetId": "bg_seaside",
+      "ambient": "seaside",
+      "nextPlans": ["孫に釣りの仕掛けを教えること", "今後の移動手段について仲間と相談すること"],
+      "itemId": "item_ep01",
+      "steps": [
+        { "speakerId": null, "text": "まずは行ける方法から試してみようと話し合い、バルドさんは仲間の魔導車で海辺へ向かうことにした。" },
+        { "speakerId": "baldo", "text": "「あいつの運転は相変わらず荒いんだよな。……だが、こうして潮風に当たるのも悪くねえもんだ」" },
+        { "speakerId": "noah", "text": "「ねえ、おじいちゃん。また来ようね！」" },
+        { "speakerId": null, "text": "運転への思いが消えたわけではない。けれど、誰かの力を借りることで、バルドさんは再び孫の隣で竿を握ることができた。" },
+        {
+          "speakerId": null,
+          "place": "暮らしのギルド「つづき」",
+          "backgroundAssetId": "bg_guild_interior",
+          "ambient": "guild_dusk",
+          "characters": [
+            { "characterId": "receptionist", "position": "left", "expression": "smile" },
+            { "characterId": "baldo", "position": "right", "expression": "normal" }
+          ],
+          "text": "ギルドへ戻った夕方、机に置かれた白い貝殻のそばで、帳簿には新しい予定がそっと書き残された。"
+        }
+      ]
+    },
+    "epilogue_workshop_a": {
+      "id": "epilogue_workshop_a",
+      "title": "第1話 体験版エンディング ― 工房での相談をつづける",
+      "supervisionStatus": "author_review_pending",
+      "place": "魔導技師の工房",
+      "backgroundAssetId": "bg_vehicle_course",
+      "ambient": null,
+      "nextPlans": ["魔導技師・治癒術師と操作装置と安全確認の相談を続けること"],
+      "itemId": null,
+      "steps": [
+        { "speakerId": null, "text": "バルドさんの「もう一度自分の手で運転したい」という願いを正面から受け止め、まずは専門家との相談と環境調整を続ける道を選んだ。" },
+        { "speakerId": "engineer", "text": "「左側の反応の遅れは、操作盤の配置や合図の出し方でどこまで補えるか、一つずつ確かめていきましょう。焦らず、安全を置き去りにしない形で」" },
+        { "speakerId": "baldo", "text": "「すぐに乗れるようになるとは思っちゃいねえ。だが、あんたたちが俺の話を切り捨てずに付き合ってくれるのは、ありがてえよ」" },
+        {
+          "speakerId": null,
+          "place": "暮らしのギルド「つづき」",
+          "backgroundAssetId": "bg_guild_interior",
+          "ambient": "guild_dusk",
+          "characters": [
+            { "characterId": "receptionist", "position": "left", "expression": "normal" },
+            { "characterId": "baldo", "position": "right", "expression": "normal" }
+          ],
+          "text": "夕暮れのギルドに戻り、帳簿を開く。勝手な判断で公道へ出すことはせず、治癒術師と魔導技師を交えた話し合いを続ける予定が静かに記された。"
+        }
+      ]
+    },
+    "epilogue_pause_d": {
+      "id": "epilogue_pause_d",
+      "title": "第1話 体験版エンディング ― 答えを急がない時間",
+      "supervisionStatus": "author_review_pending",
+      "place": "暮らしのギルド「つづき」",
+      "backgroundAssetId": "bg_guild_interior",
+      "ambient": "guild_dusk",
+      "nextPlans": [],
+      "itemId": null,
+      "steps": [
+        { "speakerId": null, "text": "夕方、バルドさんは青い起動石をそっと革袋にしまい、静かに立ち上がった。" },
+        { "speakerId": "baldo", "text": "「今日はまだ、どれにするか決められねえな。だが、急かさないでくれて助かったよ。もう少し、ばあさんとも話してみる」" },
+        { "speakerId": "receptionist", "text": "「決まらないまま帰られるのも、立派なお返事ですよ。また話したくなったら、いつでもいらっしゃってくださいね」" },
+        {
+          "speakerId": null,
+          "place": "商店街の夕暮れ",
+          "backgroundAssetId": "bg_guild_exterior",
+          "ambient": "guild_dusk",
+          "characters": [],
+          "text": "窓の外、運河沿いの商店街を歩いていく背中はゆっくりとしていた。帳簿の『次の予定』の欄は、本人の希望どおり空欄のまま残された。無理に埋めない余白もまた、暮らしのつづきの一部だった。"
+        }
+      ]
+    }
+  }
+}

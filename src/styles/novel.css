@@ -1,0 +1,510 @@
+/* ===========================
+   SCREEN 03: 会話・ノベル画面（フルスクリーン16:9ゲームステージ）
+   =========================== */
+.novel-shell {
+  min-height: 100dvh;
+  width: 100%;
+  background-color: #16110e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .novel-shell {
+    padding: 0;
+    align-items: stretch;
+  }
+}
+
+.novel-stage {
+  position: relative;
+  width: 100%;
+  max-width: 76rem;
+  aspect-ratio: 16 / 9;
+  max-height: calc(100dvh - 1rem);
+  min-height: 430px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 2px solid var(--border-gold);
+  background-color: var(--bg-wood-deep);
+  box-shadow: var(--shadow-deep);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* 画面上部：話数・幕・場所・操作（控えめな半透明バー） */
+.novel-top-bar {
+  position: relative;
+  z-index: 15;
+  background-color: rgba(34, 26, 20, 0.84);
+  color: #F5EEDF;
+  padding: 0.4rem 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  border-bottom: 1px solid rgba(180, 154, 99, 0.38);
+}
+
+.novel-location-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  font-size: 0.84rem;
+}
+
+.novel-ep-badge {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: #F5EEDF;
+}
+
+.novel-act-label {
+  color: #B49A63;
+  font-weight: 700;
+}
+
+.novel-place-label {
+  font-size: 0.76rem;
+  padding: 0.08rem 0.48rem;
+  border-radius: 3px;
+  border: 1px solid rgba(101, 148, 170, 0.65);
+  background-color: rgba(101, 148, 170, 0.18);
+  color: #E8DCC2;
+}
+
+.novel-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.28rem;
+  flex-wrap: wrap;
+}
+
+.hud-btn {
+  min-height: 32px;
+  padding: 0.2rem 0.54rem;
+  border-radius: 3px;
+  border: 1px solid rgba(180, 154, 99, 0.45);
+  background-color: rgba(48, 38, 31, 0.75);
+  color: #F5EEDF;
+  font-size: 0.76rem;
+  cursor: pointer;
+}
+
+.hud-btn:hover {
+  background-color: rgba(121, 88, 63, 0.85);
+}
+
+.hud-btn[aria-pressed="true"] {
+  background-color: var(--accent-canal);
+  color: #ffffff;
+  border-color: #F5EEDF;
+  font-weight: 700;
+}
+
+/* 中央：背景と立ち絵 */
+.novel-media-frame {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.novel-visual-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.novel-bg-media,
+.novel-visual-layer .fallback-bg-svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: opacity var(--anim-speed) ease;
+}
+
+.novel-visual-layer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(24, 18, 14, 0.28) 0%,
+    rgba(24, 18, 14, 0.06) 45%,
+    rgba(24, 18, 14, 0.6) 100%
+  );
+  pointer-events: none;
+}
+
+.novel-character-slot {
+  position: absolute;
+  bottom: 24%;
+  left: 0;
+  right: 0;
+  height: 62%;
+  z-index: 4;
+  pointer-events: none;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(1rem, 5vw, 4rem);
+  padding: 0 1.5rem;
+}
+
+.novel-portrait-frame {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  transition: opacity var(--anim-speed) ease, filter var(--anim-speed) ease, transform var(--anim-speed) ease;
+}
+
+.novel-portrait-frame.pos-left {
+  order: 1;
+}
+.novel-portrait-frame.pos-center {
+  order: 2;
+}
+.novel-portrait-frame.pos-right {
+  order: 3;
+}
+
+.novel-portrait-frame.is-speaking {
+  filter: brightness(1.06) drop-shadow(0 6px 18px rgba(0, 0, 0, 0.65));
+  transform: translateY(-4px);
+}
+
+.novel-portrait-frame.is-dimmed {
+  opacity: 1;
+  filter: brightness(0.82);
+}
+
+.novel-portrait-frame img,
+.novel-portrait-frame svg {
+  height: 100%;
+  width: auto;
+  display: block;
+  border-radius: 8px 8px 0 0;
+}
+
+/* 下部会話ウィンドウ（深いブラウン半透明＋アンティークゴールド枠） */
+.novel-dialogue-dock {
+  position: relative;
+  z-index: 14;
+  margin: auto 1.15rem 0.85rem;
+  background-color: rgba(48, 38, 31, 0.92);
+  color: #F5EEDF;
+  border: 1px solid #B49A63;
+  box-shadow: 0 0 0 1px rgba(180, 154, 99, 0.25), var(--shadow-deep);
+  border-radius: 5px;
+  padding: 0.9rem 1.2rem 0.72rem;
+}
+
+[data-theme="high-contrast"] .novel-dialogue-dock {
+  background-color: #0b0907;
+  color: #ffffff;
+  border-width: 2px;
+}
+
+.novel-speaker-row {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.35rem;
+}
+
+.novel-speaker-plate {
+  display: inline-block;
+  padding: 0.14rem 0.72rem;
+  border-radius: 3px;
+  background-color: #1f1712;
+  color: #F5EEDF;
+  border: 1px solid #B49A63;
+  font-family: var(--font-serif);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.novel-speaker-plate.is-protagonist {
+  border-color: #6594AA;
+  color: #E8DCC2;
+}
+
+.novel-expression-badge {
+  font-size: 0.72rem;
+  color: #E8DCC2;
+  opacity: 0.82;
+}
+
+.novel-text-area {
+  font-family: var(--font-serif);
+  font-size: var(--novel-font-size);
+  line-height: var(--novel-line-height);
+  min-height: 4.3em;
+  max-height: 8.8em;
+  overflow-y: auto;
+  color: #F5EEDF;
+  cursor: pointer;
+}
+
+.novel-text-area.is-dialogue {
+  padding-left: 0.6rem;
+  border-left: 2px solid #6594AA;
+}
+
+.novel-text-area.is-inscription {
+  background-color: rgba(232, 220, 194, 0.12);
+  padding: 0.4rem 0.7rem;
+  border-radius: 4px;
+  border: 1px dashed rgba(180, 154, 99, 0.6);
+  color: #E8DCC2;
+}
+
+.novel-bottom-controls {
+  margin-top: 0.55rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid rgba(180, 154, 99, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.novel-progress-counter {
+  font-size: 0.77rem;
+  color: #E8DCC2;
+}
+
+.novel-advance-hint {
+  color: #6594AA;
+  font-size: 0.8rem;
+  margin-left: 0.35rem;
+}
+
+.novel-nav-btns {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.novel-nav-btns .btn {
+  background-color: rgba(31, 23, 18, 0.85);
+  color: #F5EEDF;
+  border-color: rgba(180, 154, 99, 0.65);
+}
+
+.novel-nav-btns .btn-primary {
+  background-color: #79583F;
+  border-color: #B49A63;
+}
+
+/* サウンドノベル（NVL）表示モード */
+.novel-stage.is-sound-novel .novel-character-slot {
+  opacity: 0.25;
+}
+
+.novel-stage.is-sound-novel .novel-dialogue-dock {
+  flex: 1;
+  margin: 0.7rem 1.25rem;
+  background-color: rgba(34, 26, 20, 0.91);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.novel-stage.is-sound-novel .novel-text-area {
+  flex: 1;
+  max-height: none;
+  max-width: 42em;
+  margin: 0.35rem auto;
+  width: 100%;
+}
+
+/* 選択肢・インタラクティブ質問バー */
+.novel-choices-box {
+  margin-top: 0.6rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.novel-choice-btn {
+  width: 100%;
+  text-align: left;
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  border: 1px solid #B49A63;
+  background-color: rgba(121, 88, 63, 0.45);
+  color: #F5EEDF;
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.novel-choice-btn:hover {
+  background-color: rgba(101, 148, 170, 0.38);
+  border-color: #F5EEDF;
+}
+
+/* 章末完了カード */
+.episode-end-card {
+  text-align: center;
+  padding: 0.55rem 0.4rem;
+}
+
+.episode-end-title {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  margin: 0 0 0.45rem;
+  color: #F5EEDF;
+}
+
+.episode-end-unlock {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 4px;
+  border: 1px solid #B49A63;
+  background-color: rgba(245, 238, 223, 0.1);
+  margin: 0.25rem 0 0.85rem;
+  font-size: 0.88rem;
+  color: #E8DCC2;
+}
+
+.episode-end-unlock img,
+.episode-end-unlock svg {
+  width: 28px;
+  height: 28px;
+}
+
+@media (max-width: 768px) {
+  .hud-desktop-only {
+    display: none;
+  }
+
+  .novel-stage {
+    aspect-ratio: auto;
+    max-height: none;
+    min-height: 100dvh;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+  }
+
+  .novel-media-frame {
+    position: relative;
+    height: 205px;
+    flex-shrink: 0;
+  }
+
+  .novel-visual-layer {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+  }
+
+  .novel-character-slot {
+    top: auto;
+    bottom: 0;
+    height: 185px;
+  }
+
+  .novel-dialogue-dock {
+    margin: 0;
+    flex: 1;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .novel-text-area {
+    max-height: none;
+    min-height: 8em;
+  }
+
+  .novel-stage.is-sound-novel .novel-media-frame {
+    position: absolute;
+    inset: 0;
+    height: auto;
+  }
+
+  .novel-stage.is-sound-novel .novel-dialogue-dock {
+    margin: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #B49A63;
+  }
+}
+
+.story-object {
+  position:absolute; z-index:5; top:39%; left:50%; transform:translate(-50%,-50%);
+  width:auto; max-width:60%; height:46%; object-fit:contain;
+  border:1px solid #ecc38b; box-shadow:0 0 0 5px #392116,0 0 0 6px #b99362; border-radius:5px; pointer-events:none;
+  filter:drop-shadow(0 10px 15px #1a0d08ae);
+}
+.novel-media-frame:has(.story-object:not([hidden])) .novel-visual-layer { filter:brightness(.66) blur(2px); }
+@media(max-width:640px) { .story-object { top:50%; height:68%; } }
+
+/* 共通の立ち絵。目元と立ち絵を同じ座標で動かす。 */
+.actor {
+  display:block;
+  position:relative;
+  height:100%;
+  aspect-ratio:896/1200;
+  transform-origin:50% 100%;
+}
+.actor > img, .hub-receptionist-wrap .actor > img {
+  width:100%; height:100%; display:block; filter:none;
+}
+.actor > img.leaving { position:absolute; inset:0; opacity:0; }
+.hub-receptionist-wrap .actor { filter:drop-shadow(0 6px 16px #0008); }
+@media (prefers-reduced-motion: no-preference) {
+  [data-animations="on"] .actor {
+    animation: breathe var(--inhale) ease-in-out var(--offset) infinite;
+  }
+  [data-animations="on"] .actor::after {
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background:var(--eyelids,none) center/100% 100% no-repeat;
+    opacity:0; animation: blink var(--cycle) linear var(--offset) infinite;
+  }
+  [data-animations="on"] .actor > img.leaving { animation: release-face 150ms ease-out; }
+}
+@keyframes release-face { from { opacity:1; } to { opacity:0; } }
+@keyframes breathe {
+  0%, 100% { transform:translateY(0); }
+  42% { transform:translateY(-.7%); }
+  54% { transform:translateY(-.66%); }
+}
+@keyframes blink {
+  0%,23%,24.15%,61%,62.15%,94%,95.15%,100% { opacity:0; }
+  23.26%,23.86%,61.26%,61.86%,94.26%,94.86% { opacity:1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .novel-portrait-frame { transition:none; }
+  .novel-portrait-frame.is-speaking { transform:none; }
+}
+[data-animations="off"] .novel-portrait-frame.is-speaking { transform:none; }
+
+@media (max-width:480px) {
+  .novel-character-slot:has(.novel-portrait-frame:nth-child(2)) {
+    gap:0; padding:0;
+  }
+  .novel-character-slot:has(.novel-portrait-frame:nth-child(2)) .novel-portrait-frame {
+    height:min(100%, 66vw); flex:none;
+  }
+  .novel-character-slot:has(.novel-portrait-frame:nth-child(3)) .novel-portrait-frame {
+    height:min(100%, 44vw);
+  }
+}

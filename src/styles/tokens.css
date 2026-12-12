@@ -1,0 +1,161 @@
+:root {
+  /* セクション5 指定カラーパレット */
+  --palette-dark-brown: #30261F;
+  --palette-warm-brown: #79583F;
+  --palette-parchment: #E8DCC2;
+  --palette-ivory: #F5EEDF;
+  --palette-moss-green: #526450;
+  --palette-canal-blue: #6594AA;
+  --palette-antique-gold: #B49A63;
+  --palette-dark-ink: #302B26;
+
+  /* タイポグラフィ */
+  --font-serif: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "Noto Serif CJK JP", "Noto Serif JP", "MS PMincho", Georgia, serif;
+  --font-sans: "Yu Gothic", "YuGothic", "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", "Meiryo", system-ui, -apple-system, sans-serif;
+
+  --novel-font-size: 1.0625rem;
+  --novel-line-height: 1.92;
+
+  /* テーマトークン（ライト：パーチメント＆アイボリー基調） */
+  --bg-backdrop: #231b16;
+  --bg-page: #E8DCC2;
+  --bg-surface: #F5EEDF;
+  --bg-surface-alt: #efe5cf;
+  --bg-wood: #79583F;
+  --bg-wood-deep: #30261F;
+
+  --text-primary: #302B26;
+  --text-secondary: #5a4c40;
+  --text-muted: #706052;
+  --text-on-wood: #F5EEDF;
+
+  --accent-primary: #457185; /* #6594AA のコントラスト調整版（文字視認性確保） */
+  --accent-canal: #6594AA;
+  --accent-moss: #526450;
+  --accent-gold: #B49A63;
+  --accent-warn: #8c3d2b;
+  --accent-warn-bg: #f6e6e2;
+
+  --border-subtle: rgba(121, 88, 63, 0.28);
+  --border-strong: #79583F;
+  --border-gold: #B49A63;
+  --ledger-rule: rgba(121, 88, 63, 0.18);
+
+  --novel-window-bg: rgba(245, 238, 223, 0.94);
+  --novel-overlay-bg: rgba(245, 238, 223, 0.93);
+  --novel-hud-bg: rgba(48, 38, 31, 0.88);
+  --novel-hud-text: #F5EEDF;
+
+  --focus-ring: #457185;
+  --shadow-soft: 0 4px 16px rgba(48, 38, 31, 0.16);
+  --shadow-deep: 0 10px 30px rgba(24, 18, 14, 0.32);
+
+  --anim-speed: 220ms;
+}
+
+[data-theme="dark"] {
+  --bg-backdrop: #16110e;
+  --bg-page: #211a15;
+  --bg-surface: #30261F;
+  --bg-surface-alt: #3a2e26;
+  --bg-wood: #5a412e;
+  --bg-wood-deep: #1b1511;
+
+  --text-primary: #F5EEDF;
+  --text-secondary: #E8DCC2;
+  --text-muted: #bfb199;
+  --text-on-wood: #F5EEDF;
+
+  --accent-primary: #7eb0c7;
+  --accent-canal: #6594AA;
+  --accent-moss: #728c6f;
+  --accent-gold: #c9ae74;
+  --accent-warn: #e69280;
+  --accent-warn-bg: #452822;
+
+  --border-subtle: rgba(232, 220, 194, 0.2);
+  --border-strong: #B49A63;
+  --border-gold: #B49A63;
+  --ledger-rule: rgba(232, 220, 194, 0.12);
+
+  --novel-window-bg: rgba(48, 38, 31, 0.94);
+  --novel-overlay-bg: rgba(34, 27, 22, 0.93);
+  --novel-hud-bg: rgba(24, 18, 14, 0.9);
+  --novel-hud-text: #F5EEDF;
+
+  --focus-ring: #8dc5df;
+  --shadow-soft: 0 6px 20px rgba(0, 0, 0, 0.45);
+  --shadow-deep: 0 12px 34px rgba(0, 0, 0, 0.65);
+}
+
+[data-theme="high-contrast"] {
+  --bg-backdrop: #000000;
+  --bg-page: #12100e;
+  --bg-surface: #1b1815;
+  --bg-surface-alt: #26221e;
+  --bg-wood: #000000;
+  --bg-wood-deep: #000000;
+
+  --text-primary: #ffffff;
+  --text-secondary: #f5eedf;
+  --text-muted: #e8dcc2;
+  --text-on-wood: #ffffff;
+
+  --accent-primary: #9ad8f5;
+  --accent-canal: #9ad8f5;
+  --accent-moss: #a8d9a3;
+  --accent-gold: #ffd97d;
+  --accent-warn: #ff9e8a;
+  --accent-warn-bg: #3b130d;
+
+  --border-subtle: #c9b998;
+  --border-strong: #ffd97d;
+  --border-gold: #ffd97d;
+  --ledger-rule: rgba(255, 255, 255, 0.2);
+
+  --novel-window-bg: rgba(12, 10, 8, 0.97);
+  --novel-overlay-bg: rgba(12, 10, 8, 0.97);
+  --novel-hud-bg: #000000;
+  --novel-hud-text: #ffffff;
+
+  --focus-ring: #ffd97d;
+}
+
+/* 動きの低減・アニメーション無効 */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --anim-speed: 0ms;
+  }
+}
+
+[data-animations="off"],
+[data-animations="off"] *,
+[data-animations="off"] *::before,
+[data-animations="off"] *::after {
+  --anim-speed: 0ms;
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}
+
+/* 控えめな環境アニメーション */
+@keyframes tea-steam {
+  0% { transform: translateY(0) scaleX(1); opacity: 0; }
+  35% { opacity: 0.45; }
+  100% { transform: translateY(-22px) scaleX(1.25); opacity: 0; }
+}
+
+@keyframes lamp-glow {
+  0%, 100% { opacity: 0.65; transform: scale(1); }
+  50% { opacity: 0.9; transform: scale(1.06); }
+}
+
+@keyframes canal-shimmer {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+@keyframes screen-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
